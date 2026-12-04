@@ -1,0 +1,806 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2125186989804941450",
+    "created_at": "2026-11-24T11:17:17.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T12:17:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125186989804941450"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kitlangton/sta…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/kitlangton/status/2124934583296917525",
+          "start": 33,
+          "url": "https://t.co/aHao4QxGoB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125186989804941450",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124934583296917525",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Why you guys are still on MacOS? https://t.co/aHao4QxGoB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2125186989804941450",
+        "created_at": "2026-11-24T11:17:17.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T12:17:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125186989804941450"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kitlangton/sta…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/kitlangton/status/2124934583296917525",
+              "start": 33,
+              "url": "https://t.co/aHao4QxGoB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125186989804941450",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124934583296917525",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Why you guys are still on MacOS? https://t.co/aHao4QxGoB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1189403228766556160",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2124934583296917525",
+        "created_at": "2026-11-23T18:34:18.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T19:34:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124934583296917525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "380749300",
+              "start": 9,
+              "username": "Apple"
+            },
+            {
+              "end": 31,
+              "id": "380749300",
+              "start": 25,
+              "username": "Apple"
+            },
+            {
+              "end": 47,
+              "id": "380749300",
+              "start": 41,
+              "username": "Apple"
+            },
+            {
+              "end": 63,
+              "id": "380749300",
+              "start": 57,
+              "username": "Apple"
+            },
+            {
+              "end": 79,
+              "id": "380749300",
+              "start": 73,
+              "username": "Apple"
+            },
+            {
+              "end": 95,
+              "id": "380749300",
+              "start": 89,
+              "username": "Apple"
+            },
+            {
+              "end": 111,
+              "id": "380749300",
+              "start": 105,
+              "username": "Apple"
+            },
+            {
+              "end": 127,
+              "id": "380749300",
+              "start": 121,
+              "username": "Apple"
+            },
+            {
+              "end": 143,
+              "id": "380749300",
+              "start": 137,
+              "username": "Apple"
+            },
+            {
+              "end": 159,
+              "id": "380749300",
+              "start": 153,
+              "username": "Apple"
+            },
+            {
+              "end": 175,
+              "id": "380749300",
+              "start": 169,
+              "username": "Apple"
+            },
+            {
+              "end": 191,
+              "id": "380749300",
+              "start": 185,
+              "username": "Apple"
+            },
+            {
+              "end": 207,
+              "id": "380749300",
+              "start": 201,
+              "username": "Apple"
+            },
+            {
+              "end": 223,
+              "id": "380749300",
+              "start": 217,
+              "username": "Apple"
+            },
+            {
+              "end": 239,
+              "id": "380749300",
+              "start": 233,
+              "username": "Apple"
+            },
+            {
+              "end": 255,
+              "id": "380749300",
+              "start": 249,
+              "username": "Apple"
+            },
+            {
+              "end": 271,
+              "id": "380749300",
+              "start": 265,
+              "username": "Apple"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/luisrudge/stat…",
+              "end": 304,
+              "expanded_url": "https://twitter.com/luisrudge/status/2124932418692141093",
+              "start": 281,
+              "url": "https://t.co/J7LS1fNM08"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124934583296917525",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 15,
+                "id": "380749300",
+                "start": 9,
+                "username": "Apple"
+              },
+              {
+                "end": 31,
+                "id": "380749300",
+                "start": 25,
+                "username": "Apple"
+              },
+              {
+                "end": 47,
+                "id": "380749300",
+                "start": 41,
+                "username": "Apple"
+              },
+              {
+                "end": 63,
+                "id": "380749300",
+                "start": 57,
+                "username": "Apple"
+              },
+              {
+                "end": 79,
+                "id": "380749300",
+                "start": 73,
+                "username": "Apple"
+              },
+              {
+                "end": 95,
+                "id": "380749300",
+                "start": 89,
+                "username": "Apple"
+              },
+              {
+                "end": 111,
+                "id": "380749300",
+                "start": 105,
+                "username": "Apple"
+              },
+              {
+                "end": 127,
+                "id": "380749300",
+                "start": 121,
+                "username": "Apple"
+              },
+              {
+                "end": 143,
+                "id": "380749300",
+                "start": 137,
+                "username": "Apple"
+              },
+              {
+                "end": 159,
+                "id": "380749300",
+                "start": 153,
+                "username": "Apple"
+              },
+              {
+                "end": 175,
+                "id": "380749300",
+                "start": 169,
+                "username": "Apple"
+              },
+              {
+                "end": 191,
+                "id": "380749300",
+                "start": 185,
+                "username": "Apple"
+              },
+              {
+                "end": 207,
+                "id": "380749300",
+                "start": 201,
+                "username": "Apple"
+              },
+              {
+                "end": 223,
+                "id": "380749300",
+                "start": 217,
+                "username": "Apple"
+              },
+              {
+                "end": 239,
+                "id": "380749300",
+                "start": 233,
+                "username": "Apple"
+              },
+              {
+                "end": 255,
+                "id": "380749300",
+                "start": 249,
+                "username": "Apple"
+              },
+              {
+                "end": 271,
+                "id": "380749300",
+                "start": 265,
+                "username": "Apple"
+              },
+              {
+                "end": 287,
+                "id": "380749300",
+                "start": 281,
+                "username": "Apple"
+              },
+              {
+                "end": 303,
+                "id": "380749300",
+                "start": 297,
+                "username": "Apple"
+              },
+              {
+                "end": 319,
+                "id": "380749300",
+                "start": 313,
+                "username": "Apple"
+              },
+              {
+                "end": 335,
+                "id": "380749300",
+                "start": 329,
+                "username": "Apple"
+              },
+              {
+                "end": 351,
+                "id": "380749300",
+                "start": 345,
+                "username": "Apple"
+              },
+              {
+                "end": 367,
+                "id": "380749300",
+                "start": 361,
+                "username": "Apple"
+              },
+              {
+                "end": 383,
+                "id": "380749300",
+                "start": 377,
+                "username": "Apple"
+              },
+              {
+                "end": 399,
+                "id": "380749300",
+                "start": 393,
+                "username": "Apple"
+              },
+              {
+                "end": 415,
+                "id": "380749300",
+                "start": 409,
+                "username": "Apple"
+              },
+              {
+                "end": 431,
+                "id": "380749300",
+                "start": 425,
+                "username": "Apple"
+              },
+              {
+                "end": 447,
+                "id": "380749300",
+                "start": 441,
+                "username": "Apple"
+              },
+              {
+                "end": 463,
+                "id": "380749300",
+                "start": 457,
+                "username": "Apple"
+              },
+              {
+                "end": 479,
+                "id": "380749300",
+                "start": 473,
+                "username": "Apple"
+              },
+              {
+                "end": 495,
+                "id": "380749300",
+                "start": 489,
+                "username": "Apple"
+              },
+              {
+                "end": 511,
+                "id": "380749300",
+                "start": 505,
+                "username": "Apple"
+              },
+              {
+                "end": 527,
+                "id": "380749300",
+                "start": 521,
+                "username": "Apple"
+              },
+              {
+                "end": 543,
+                "id": "380749300",
+                "start": 537,
+                "username": "Apple"
+              },
+              {
+                "end": 559,
+                "id": "380749300",
+                "start": 553,
+                "username": "Apple"
+              },
+              {
+                "end": 575,
+                "id": "380749300",
+                "start": 569,
+                "username": "Apple"
+              },
+              {
+                "end": 591,
+                "id": "380749300",
+                "start": 585,
+                "username": "Apple"
+              },
+              {
+                "end": 607,
+                "id": "380749300",
+                "start": 601,
+                "username": "Apple"
+              },
+              {
+                "end": 623,
+                "id": "380749300",
+                "start": 617,
+                "username": "Apple"
+              },
+              {
+                "end": 639,
+                "id": "380749300",
+                "start": 633,
+                "username": "Apple"
+              },
+              {
+                "end": 655,
+                "id": "380749300",
+                "start": 649,
+                "username": "Apple"
+              },
+              {
+                "end": 671,
+                "id": "380749300",
+                "start": 665,
+                "username": "Apple"
+              },
+              {
+                "end": 687,
+                "id": "380749300",
+                "start": 681,
+                "username": "Apple"
+              },
+              {
+                "end": 703,
+                "id": "380749300",
+                "start": 697,
+                "username": "Apple"
+              }
+            ]
+          },
+          "text": "FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 127435,
+          "like_count": 998,
+          "quote_count": 20,
+          "reply_count": 53,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124932418692141093",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU @Apple FUCK YOU https://t.co/J7LS1fNM08"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2125186989804941450",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2298,
+          "following_count": 2653,
+          "like_count": 175585,
+          "listed_count": 6,
+          "media_count": 855,
+          "tweet_count": 14389
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2086904083462426624/x7sGmBWz_bigger.jpg",
+          "description": "Anomaly",
+          "url": "https://twitter.com/anomalyco",
+          "user_id": [
+            "18323344"
+          ]
+        },
+        "created_at": "2019-10-30T04:46:46.000Z",
+        "description": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ https://t.co/YIWUfa4RSA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "effect.institute",
+                "end": 58,
+                "expanded_url": "http://effect.institute",
+                "start": 35,
+                "url": "https://t.co/YIWUfa4RSA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kitlangton.com",
+                "end": 23,
+                "expanded_url": "https://kitlangton.com",
+                "start": 0,
+                "url": "https://t.co/6wrNWkZu2m"
+              }
+            ]
+          }
+        },
+        "id": "1189403228766556160",
+        "is_identity_verified": false,
+        "location": "SF",
+        "most_recent_tweet_id": "2125137848680780010",
+        "name": "Kit Langton",
+        "pinned_tweet_id": "2111955962781384846",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101948952249794560/-lVMeh7H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29580,
+          "following_count": 644,
+          "like_count": 56432,
+          "listed_count": 285,
+          "media_count": 957,
+          "tweet_count": 5469
+        },
+        "url": "https://t.co/6wrNWkZu2m",
+        "username": "kitlangton",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2106761864105664949",
+    "created_at": "2026-10-05T06:57:28.000Z",
+    "display_text_range": [
+      10,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T07:57:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107002214980243536"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "42352056",
+          "start": 0,
+          "username": "turingou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107002214980243536",
+    "in_reply_to_user_id": "42352056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106761864105664949",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@turingou 这玩意儿没有官方的TUI\n然后就是你把这玩意儿自己接飞书里不得了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2106761864105664949",
+        "created_at": "2026-10-05T06:57:28.000Z",
+        "display_text_range": [
+          10,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T07:57:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107002214980243536"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "42352056",
+              "start": 0,
+              "username": "turingou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107002214980243536",
+        "in_reply_to_user_id": "42352056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106761864105664949",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@turingou 这玩意儿没有官方的TUI\n然后就是你把这玩意儿自己接飞书里不得了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "42352056",
+        "conversation_id": "2106761864105664949",
+        "created_at": "2026-10-04T15:02:24.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T16:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106761864105664949"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106761864105664949",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 41175,
+          "like_count": 60,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "突然想到，怎么现在还没出现基于 deepseek/dsh 的 personal agent app，还是我还没注意到？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2107002214980243536",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2041,
+          "following_count": 2390,
+          "like_count": 140164,
+          "listed_count": 6,
+          "media_count": 696,
+          "tweet_count": 12285
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-05-25T04:50:07.000Z",
+        "description": "Retired. 只活一次等于没活。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/guo-yu",
+                "end": 23,
+                "expanded_url": "https://github.com/guo-yu",
+                "start": 0,
+                "url": "https://t.co/9AjwM56cw4"
+              }
+            ]
+          }
+        },
+        "id": "42352056",
+        "is_identity_verified": false,
+        "location": "東京 港区",
+        "most_recent_tweet_id": "2106992425604706480",
+        "name": "郭宇 guoyu.eth",
+        "pinned_tweet_id": "1969813348872335431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/42352056/1651418512",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1870511184761483265/QO7R0Ow3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187456,
+          "following_count": 567,
+          "like_count": 7330,
+          "listed_count": 1635,
+          "media_count": 3070,
+          "tweet_count": 10591
+        },
+        "url": "https://t.co/9AjwM56cw4",
+        "username": "turingou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

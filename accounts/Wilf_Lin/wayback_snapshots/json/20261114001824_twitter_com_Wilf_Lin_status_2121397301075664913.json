@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2121254114403508448",
+    "created_at": "2026-11-14T00:18:24.000Z",
+    "display_text_range": [
+      17,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T01:18:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121397301075664913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "62644757",
+          "start": 0,
+          "username": "fernandotvieira"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121397301075664913",
+    "in_reply_to_user_id": "62644757",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121254114403508448",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fernandotvieira 你使用one drive的话，它必须要联网才能使用的，如果你的文档是共享的，那么它也肯定要联网才能使用，你只需要选择另存为，然后存到本地"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2121254114403508448",
+        "created_at": "2026-11-14T00:18:24.000Z",
+        "display_text_range": [
+          17,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T01:18:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121397301075664913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "62644757",
+              "start": 0,
+              "username": "fernandotvieira"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121397301075664913",
+        "in_reply_to_user_id": "62644757",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121254114403508448",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fernandotvieira 你使用one drive的话，它必须要联网才能使用的，如果你的文档是共享的，那么它也肯定要联网才能使用，你只需要选择另存为，然后存到本地"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "62644757",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10043689816",
+              "name": "Microsoft Office"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Enterprise software",
+              "id": "848959158082617344",
+              "name": "Enterprise software"
+            }
+          }
+        ],
+        "conversation_id": "2121254114403508448",
+        "created_at": "2026-11-13T14:49:26.000Z",
+        "display_text_range": [
+          0,
+          263
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:49:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121254114403508448"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121254114403508448",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 158,
+          "impression_count": 108581,
+          "like_count": 8022,
+          "quote_count": 41,
+          "reply_count": 120,
+          "retweet_count": 715
+        },
+        "reply_settings": "everyone",
+        "text": "Esse apagão da Microsoft só mostra uma coisa: Programas devem funcionar offline. Não existe nenhum motivo pelo qual Word e Excel precisem de internet pra funcionar. Você deve ser capaz de fazer uma planilha do seu inventário de comida em Marte sem ter internet lá"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2121397301075664913",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2291,
+          "following_count": 2585,
+          "like_count": 169303,
+          "listed_count": 7,
+          "media_count": 826,
+          "tweet_count": 13981
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-08-03T22:49:26.000Z",
+        "description": "Engenheiro mecânico, gosta de tudo que tem motor, se voa melhor ainda, mas dá pitaco em tudo.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ftvieira.wordpress.com",
+                "end": 23,
+                "expanded_url": "http://www.ftvieira.wordpress.com",
+                "start": 0,
+                "url": "https://t.co/MpdIiuq54v"
+              }
+            ]
+          }
+        },
+        "id": "62644757",
+        "is_identity_verified": false,
+        "location": "Brazil",
+        "most_recent_tweet_id": "2121395604710654008",
+        "name": "Fernando Vieira",
+        "pinned_tweet_id": "1854541404107686152",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1555574375050526721/FTnnnqCf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 484,
+          "like_count": 134,
+          "listed_count": 7,
+          "media_count": 6766,
+          "tweet_count": 159131
+        },
+        "url": "https://t.co/MpdIiuq54v",
+        "username": "fernandotvieira",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

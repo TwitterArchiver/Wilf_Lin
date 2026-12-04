@@ -1,0 +1,560 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110143670624428032"
+      ],
+      "media_source_tweet_id": [
+        "2110144056869392388"
+      ]
+    },
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1838998617064878080",
+          "name": "developers"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2110166974923788405",
+    "created_at": "2026-10-14T00:33:06.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T01:33:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110166974923788405"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "786375418685165568",
+          "start": 3,
+          "username": "theo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0qyMuQjgVS",
+          "end": 127,
+          "expanded_url": "https://x.com/theo/status/2110144056869392388/photo/1",
+          "media_key": "3_2110143670624428032",
+          "start": 104,
+          "url": "https://t.co/0qyMuQjgVS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110166974923788405",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2110143670624428032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110144056869392388",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @theo: BREAKING: Engineer who bugged OpenAI office identified as GPT-3 pretraining lead Dario Amodei https://t.co/0qyMuQjgVS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2110143670624428032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUi8fQiboAA8Zie.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110143670624428032"
+          ],
+          "media_source_tweet_id": [
+            "2110144056869392388"
+          ]
+        },
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2110166974923788405",
+        "created_at": "2026-10-14T00:33:06.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T01:33:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110166974923788405"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "786375418685165568",
+              "start": 3,
+              "username": "theo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0qyMuQjgVS",
+              "end": 127,
+              "expanded_url": "https://x.com/theo/status/2110144056869392388/photo/1",
+              "media_key": "3_2110143670624428032",
+              "start": 104,
+              "url": "https://t.co/0qyMuQjgVS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110166974923788405",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110143670624428032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110144056869392388",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @theo: BREAKING: Engineer who bugged OpenAI office identified as GPT-3 pretraining lead Dario Amodei https://t.co/0qyMuQjgVS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110143670624428032"
+          ]
+        },
+        "author_id": "786375418685165568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2110144056869392388",
+        "created_at": "2026-10-13T23:02:02.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T00:02:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110144056869392388"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0qyMuQjgVS",
+              "end": 117,
+              "expanded_url": "https://x.com/theo/status/2110144056869392388/photo/1",
+              "media_key": "3_2110143670624428032",
+              "start": 94,
+              "url": "https://t.co/0qyMuQjgVS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110144056869392388",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110143670624428032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 33620,
+          "like_count": 1138,
+          "quote_count": 2,
+          "reply_count": 53,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "BREAKING: Engineer who bugged OpenAI office identified as GPT-3 pretraining lead Dario Amodei https://t.co/0qyMuQjgVS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2110166974923788405",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2157,
+          "following_count": 2440,
+          "like_count": 147774,
+          "listed_count": 6,
+          "media_count": 745,
+          "tweet_count": 12836
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-13T01:18:04.000Z",
+        "description": "Full time CEO @t3dotcodes & @t3dotchat. Part time YouTuber, investor, and developer",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 14,
+                "username": "t3dotcodes"
+              },
+              {
+                "end": 38,
+                "start": 28,
+                "username": "t3dotchat"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t3.gg",
+                "end": 23,
+                "expanded_url": "https://t3.gg",
+                "start": 0,
+                "url": "https://t.co/RIvNYtJp61"
+              }
+            ]
+          }
+        },
+        "id": "786375418685165568",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2110161441361973361",
+        "name": "Theo - t3.gg",
+        "pinned_tweet_id": "2109973219793096780",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/786375418685165568/1777524726",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106484435382333440/vXOVE8EX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404532,
+          "following_count": 4293,
+          "like_count": 388329,
+          "listed_count": 3062,
+          "media_count": 9383,
+          "tweet_count": 68918
+        },
+        "url": "https://t.co/RIvNYtJp61",
+        "username": "theo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2108621421668938084",
+    "created_at": "2026-10-10T03:55:37.000Z",
+    "display_text_range": [
+      5,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T04:55:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108768389225189624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 4,
+          "id": "80153284",
+          "start": 0,
+          "username": "7id"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108768389225189624",
+    "in_reply_to_user_id": "80153284",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108767384165351806",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7id 基于共享内存的视频流传输已经完成了，但是初始实现还是有几次拷贝，延迟没有达到我所预期的，所以让他继续优化了，目前用的是ivshmem，暂时不清楚astra接下来打算怎么做"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2108621421668938084",
+        "created_at": "2026-10-10T03:55:37.000Z",
+        "display_text_range": [
+          5,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:55:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108768389225189624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 4,
+              "id": "80153284",
+              "start": 0,
+              "username": "7id"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108768389225189624",
+        "in_reply_to_user_id": "80153284",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108767384165351806",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7id 基于共享内存的视频流传输已经完成了，但是初始实现还是有几次拷贝，延迟没有达到我所预期的，所以让他继续优化了，目前用的是ivshmem，暂时不清楚astra接下来打算怎么做"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "80153284",
+        "conversation_id": "2108621421668938084",
+        "created_at": "2026-10-10T03:51:38.000Z",
+        "display_text_range": [
+          10,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:51:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108767384165351806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108767384165351806",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108760777989423451",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin 如果你指的是基于 viewflow 的方案，那可以保留解耦渲染和合成的逻辑，然后把编码网络传输替换掉，这里可选的是 dma-buf 和 lg 那个 ivshmem，后者能够跨内核。\n\n如果要再 dma 对接到 vram，nv 有商用 p2p 方案，lg 有个 p2p 补丁，但这个东西受限于原理很难用，主要是 vram 和内存不是一个抽象。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2108768389225189624",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2106,
+          "following_count": 2422,
+          "like_count": 144217,
+          "listed_count": 6,
+          "media_count": 726,
+          "tweet_count": 12629
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-05T23:18:27.000Z",
+        "description": "Perception without comprehension is a dangerous combination.",
+        "id": "80153284",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108767384165351806",
+        "name": "唐僧",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/920959843/avatar_normal.JPG",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1923,
+          "following_count": 321,
+          "like_count": 923,
+          "listed_count": 37,
+          "media_count": 476,
+          "tweet_count": 18565
+        },
+        "url": "",
+        "username": "7id",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

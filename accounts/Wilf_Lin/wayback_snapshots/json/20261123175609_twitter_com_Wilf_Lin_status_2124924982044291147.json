@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2124858485255098522",
+    "created_at": "2026-11-23T17:56:09.000Z",
+    "display_text_range": [
+      12,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T18:56:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124924982044291147"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1767117398988206080",
+          "start": 0,
+          "username": "oldfrog123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124924982044291147",
+    "in_reply_to_user_id": "1767117398988206080",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124858485255098522",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oldfrog123 gpt 6/6.1/6.2sol 都是循环transformer的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2124858485255098522",
+        "created_at": "2026-11-23T17:56:09.000Z",
+        "display_text_range": [
+          12,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:56:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124924982044291147"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1767117398988206080",
+              "start": 0,
+              "username": "oldfrog123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124924982044291147",
+        "in_reply_to_user_id": "1767117398988206080",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124858485255098522",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oldfrog123 gpt 6/6.1/6.2sol 都是循环transformer的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1767117398988206080",
+        "conversation_id": "2124858485255098522",
+        "created_at": "2026-11-23T13:31:55.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:31:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124858485255098522"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124858485255098522",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "大部分人都严重低估了智谱这次搞出来的 Loop Transformer，这东西对整个 AI 大模型行业的冲击，可能比当年的 DeepSeek R1 还要大。\n\n放眼全球，真正在千亿甚至万亿参数规模上把 Loop Transformer 跑通落地的，全行业只有智谱 GLM 这一家。\n\n这东西到底为什么影响很大？\n\n过去几年大家卷大模型，用的是 Scaling Law 那一套。想让模型变聪明，就拼命堆参数、砸数据、卷算力。结果参数越堆越大，训练和推理成本已经高得离谱，想获得之前幅度的性能提升，需要付出的成本比以前高得多。\n\n后来大家发现即使模型已经完成训练，参数不动也能变聪明，只要让模型在推理的时候增加点计算量，也就是所谓的思维链（CoT）。这就好比做一道难算的数学题，直接做可能错，但让它拿草稿纸一步步推导再检查，正确率立马就上来了。\n\n但传统思维链全靠往外吐废话来思考，既慢又费 Token。而智谱这次跑通的 Loop Transformer（循环深度），相当于直接让模型在脑子里把同一层网络反复循环算好几遍！\n\n不需要再把模型参数堆到几万亿去吃算力，用一套精简的架构反复循环思考，就能拥有超大模型的能力。以前大家都觉得谁算力强、参数大谁的优势就更大，现在智谱这个玩法，以后靠无脑堆算力卷参数的旧时代怕是要丢进垃圾桶了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 36578,
+          "like_count": 157,
+          "quote_count": 1,
+          "reply_count": 34,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "大部分人都严重低估了智谱这次搞出来的 Loop Transformer，这东西对整个 AI 大模型行业的冲击，可能比当年的 DeepSeek R1 还要大。\n\n放眼全球，真正在千亿甚至万亿参数规模上把 Loop Transformer 跑通落地的，全行业只有智谱 GLM 这一家。\n\n这东西到底为什么影响很大？\n\n过去几年大家卷大模型，用的是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2124924982044291147",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2297,
+          "following_count": 2650,
+          "like_count": 175349,
+          "listed_count": 6,
+          "media_count": 853,
+          "tweet_count": 14365
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-11T09:16:55.000Z",
+        "description": "AI × Web3 × 撸毛捡垃圾，边学习AI，边寻找web3新风口\n定投BTC和BNB",
+        "id": "1767117398988206080",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124890962363289942",
+        "name": "老青蛙",
+        "pinned_tweet_id": "2124858485255098522",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767117398988206080/1792585983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983150488171491329/aSIO06Ho_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6127,
+          "following_count": 5099,
+          "like_count": 448,
+          "listed_count": 3,
+          "media_count": 302,
+          "tweet_count": 22055
+        },
+        "url": "",
+        "username": "oldfrog123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

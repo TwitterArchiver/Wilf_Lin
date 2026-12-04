@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2117263763896430689",
+    "created_at": "2026-11-02T19:22:38.000Z",
+    "display_text_range": [
+      9,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T20:22:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117336599398597018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1992461",
+          "start": 0,
+          "username": "fishjar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117336599398597018",
+    "in_reply_to_user_id": "1992461",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117263763896430689",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fishjar 他们不存储明文，你要靠pin，生物识别，TPM来解密和使用你的云密钥，fido协会没那么蠢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2117263763896430689",
+        "created_at": "2026-11-02T19:22:38.000Z",
+        "display_text_range": [
+          9,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:22:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117336599398597018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1992461",
+              "start": 0,
+              "username": "fishjar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117336599398597018",
+        "in_reply_to_user_id": "1992461",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117263763896430689",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fishjar 他们不存储明文，你要靠pin，生物识别，TPM来解密和使用你的云密钥，fido协会没那么蠢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992461",
+        "conversation_id": "2117263763896430689",
+        "created_at": "2026-11-02T14:33:12.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:33:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117263763896430689"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117263763896430689",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "各大科技巨头都在全网大吹特吹 Passkeys（通行密钥），宣称它能彻底终结传统密码，带来无懈可击的双因素安全体验。\n但资深安全工程师一眼就能看穿这套公关说辞里的概念偷换：只要你的 Passkey 被勾选了云同步，它在密码学定义上就彻底退化成了单因素凭据。\n\n真正的双因素认证（2FA）必须基于两个相互完全独立的信任信道：\n“你知道的（知识因子）”加上“你拥有的（物理持有因子）”。\n最初的 FIDO2 / WebAuthn 确实做到了这一点：私钥被焊死在手机或物理 YubiKey 的安全芯片（Secure Enclave / TPM）内部，硬件无法导出，换一台设备你就必须拿出物理钥匙重新碰一下。\n\n但大厂为了照顾普通用户的易用性，推出了所谓的“同步型通行密钥（Synced Passkeys）”：\n你的私钥被加密备份到了 iCloud 钥匙串或 Google 密码库，并在你的 MacBook、iPad、iPhone 之间自动同步复制。\n在这个瞬间，物理硬件的“唯一绑定性”就已经荡然无存了。\n\n很多人辩解说“我登录时还要刷脸做 Face ID 啊，难道这不是第二因素？”\n并不是。生物识别在这里仅仅是在本地打开密码库的一个钥匙孔，它根本没有作为一个独立的加密证明发往服务器。\n一旦黑客通过钓鱼或其他手段攻破了你的 Apple ID 或 Google 根账号，他就能在千里之外把所有的 Passkeys 一锅端。\n\n别把方便当成无敌，在涉及核心资产的生产环境后台，独立信道的 TOTP 或离线 YubiKey 依然没有任何替代品。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 11143,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "各大科技巨头都在全网大吹特吹 Passkeys（通行密钥），宣称它能彻底终结传统密码，带来无懈可击的双因素安全体验。\n但资深安全工程师一眼就能看穿这套公关说辞里的概念偷换：只要你的 Passkey 被勾选了云同步，它在密码学定义上就彻底退化成了单因素凭据。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2117336599398597018",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2193,
+          "following_count": 2533,
+          "like_count": 162643,
+          "listed_count": 7,
+          "media_count": 790,
+          "tweet_count": 13506
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-03-23T08:56:37.000Z",
+        "description": "AI时代，重新出发。\nVibe Coding、Home-lab、Open-source、独立开发、记录日常。\n开源项目：https://t.co/K6MyV5SkWk\n欢迎互Fo！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/fishjar/kiss-t…",
+                "end": 83,
+                "expanded_url": "https://github.com/fishjar/kiss-translator",
+                "start": 60,
+                "url": "https://t.co/K6MyV5SkWk"
+              }
+            ]
+          }
+        },
+        "id": "1992461",
+        "is_identity_verified": false,
+        "location": "Guangzhou",
+        "most_recent_tweet_id": "2117336516389487082",
+        "name": "Gabe",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992461/1767492313",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019623355507453952/bSwBSAuT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3900,
+          "following_count": 4021,
+          "like_count": 1954,
+          "listed_count": 15,
+          "media_count": 637,
+          "tweet_count": 12882
+        },
+        "url": "",
+        "username": "fishjar",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

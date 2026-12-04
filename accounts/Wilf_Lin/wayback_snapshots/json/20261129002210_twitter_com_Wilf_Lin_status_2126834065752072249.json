@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2126791122949111846",
+    "created_at": "2026-11-29T00:22:10.000Z",
+    "display_text_range": [
+      10,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T01:22:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126834065752072249"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1558796611983228928",
+          "start": 0,
+          "username": "nitzukai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126834065752072249",
+    "in_reply_to_user_id": "1558796611983228928",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126791122949111846",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nitzukai They have some in China, from tiny to mini, any size you want."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2126791122949111846",
+        "created_at": "2026-11-29T00:22:10.000Z",
+        "display_text_range": [
+          10,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T01:22:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126834065752072249"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1558796611983228928",
+              "start": 0,
+              "username": "nitzukai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126834065752072249",
+        "in_reply_to_user_id": "1558796611983228928",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126791122949111846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nitzukai They have some in China, from tiny to mini, any size you want."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1558796611983228928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2126791122949111846",
+        "created_at": "2026-11-28T21:31:32.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T22:30:42.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126790915867939232",
+          "2126791122949111846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Remo_Pr0/statu…",
+              "end": 300,
+              "expanded_url": "https://twitter.com/Remo_Pr0/status/2126745929273200809",
+              "start": 277,
+              "url": "https://t.co/Ism5ocawXq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126791122949111846",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "this project made me realise that I want a modern device like this SOOO bad. I want a tiny smartphone that is enough for daily stuff and is extremely annoying for any non music media consumption\n\ncan someone with enough startup money PLEASE make small Android phones like this because Apple obviously won't"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 3359,
+          "like_count": 151,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126745929273200809",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "this project made me realise that I want a modern device like this SOOO bad. I want a tiny smartphone that is enough for daily stuff and is extremely annoying for any non music media consumption\n\ncan someone with enough startup money PLEASE make small Android phones like this https://t.co/Ism5ocawXq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2126834065752072249",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2338,
+          "following_count": 2665,
+          "like_count": 177827,
+          "listed_count": 7,
+          "media_count": 874,
+          "tweet_count": 14588
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-14T12:48:07.000Z",
+        "description": "visual artist and UI designer • enquiries: contact@nitzu.art",
+        "id": "1558796611983228928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126818355172827296",
+        "name": "nitzu 🫧",
+        "pinned_tweet_id": "2089512650870767948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558796611983228928/1715560578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1851293785592119303/FWb6Ny8O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7718,
+          "following_count": 696,
+          "like_count": 83630,
+          "listed_count": 41,
+          "media_count": 1073,
+          "tweet_count": 15234
+        },
+        "url": "",
+        "username": "nitzukai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

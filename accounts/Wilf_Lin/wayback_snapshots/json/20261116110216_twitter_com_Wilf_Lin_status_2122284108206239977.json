@@ -1,0 +1,762 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105094656",
+          "name": "TV/Movies Related - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1133723423958396928",
+          "name": "SaudiNews50 (أخبار السعودية)"
+        }
+      }
+    ],
+    "conversation_id": "2122064943964922141",
+    "created_at": "2026-11-16T11:02:16.000Z",
+    "display_text_range": [
+      13,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T12:02:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122284108206239977"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "474886468",
+          "start": 0,
+          "username": "SaudiNews50"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122284108206239977",
+    "in_reply_to_user_id": "474886468",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122064943964922141",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SaudiNews50 你把东西发出来的时候自己不看看吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2122064934880104448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KnXUAArhbe.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934905278465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KtXcAEhAFI.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934892625920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KqWYAAYboH.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934892634112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KqWgAAND_t.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934875930624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KmXoAAr5pk.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934884245504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KoWgAAvmsK.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934875877377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KmW0AEN630.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934896795648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KrWAAA8a_B.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934880096256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KnXMAAgkmU.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934892601344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KqWAAAWi38.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934884331520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KoX0AAkbgY.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934867517440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KkXQAAAPh5.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934901104640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KsXwAAjeIq.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934900998144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KsWIAAqWbb.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934896820224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KrWYAATmuu.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934901035008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KsWsAApSpp.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934909431808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KuW0AA4wv3.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934900989952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KsWAAA_l6g.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934909415424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KuWkAAAiTf.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2122064934896906240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMW0KrXsAA3epN.jpg",
+        "width": 150
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1133723423958396928",
+              "name": "SaudiNews50 (أخبار السعودية)"
+            }
+          }
+        ],
+        "conversation_id": "2122064943964922141",
+        "created_at": "2026-11-16T11:02:16.000Z",
+        "display_text_range": [
+          13,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T12:02:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122284108206239977"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "474886468",
+              "start": 0,
+              "username": "SaudiNews50"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122284108206239977",
+        "in_reply_to_user_id": "474886468",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122064943964922141",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SaudiNews50 你把东西发出来的时候自己不看看吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122064934880104448",
+            "3_2122064934905278465",
+            "3_2122064934892625920",
+            "3_2122064934892634112",
+            "3_2122064934875930624",
+            "3_2122064934884245504",
+            "3_2122064934875877377",
+            "3_2122064934896795648",
+            "3_2122064934880096256",
+            "3_2122064934892601344",
+            "3_2122064934884331520",
+            "3_2122064934867517440",
+            "3_2122064934901104640",
+            "3_2122064934900998144",
+            "3_2122064934896820224",
+            "3_2122064934901035008",
+            "3_2122064934909431808",
+            "3_2122064934900989952",
+            "3_2122064934909415424",
+            "3_2122064934896906240"
+          ]
+        },
+        "author_id": "474886468",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1133723423958396928",
+              "name": "SaudiNews50 (أخبار السعودية)"
+            }
+          }
+        ],
+        "conversation_id": "2122064943964922141",
+        "created_at": "2026-11-15T20:31:23.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T21:31:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122064943964922141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/1",
+              "media_key": "3_2122064934880104448",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/2",
+              "media_key": "3_2122064934905278465",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/3",
+              "media_key": "3_2122064934892625920",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/4",
+              "media_key": "3_2122064934892634112",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/5",
+              "media_key": "3_2122064934875930624",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/6",
+              "media_key": "3_2122064934884245504",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/7",
+              "media_key": "3_2122064934875877377",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/8",
+              "media_key": "3_2122064934896795648",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/9",
+              "media_key": "3_2122064934880096256",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/10",
+              "media_key": "3_2122064934892601344",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/11",
+              "media_key": "3_2122064934884331520",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/12",
+              "media_key": "3_2122064934867517440",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/13",
+              "media_key": "3_2122064934901104640",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/14",
+              "media_key": "3_2122064934900998144",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/15",
+              "media_key": "3_2122064934896820224",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/16",
+              "media_key": "3_2122064934901035008",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/17",
+              "media_key": "3_2122064934909431808",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/18",
+              "media_key": "3_2122064934900989952",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/19",
+              "media_key": "3_2122064934909415424",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            },
+            {
+              "display_url": "pic.x.com/PNPzhZoLqs",
+              "end": 48,
+              "expanded_url": "https://x.com/SaudiNews50/status/2122064943964922141/photo/20",
+              "media_key": "3_2122064934896906240",
+              "start": 25,
+              "url": "https://t.co/PNPzhZoLqs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122064943964922141",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "3_2122064934880104448"
+          },
+          {
+            "media_key": "3_2122064934905278465"
+          },
+          {
+            "media_key": "3_2122064934892625920"
+          },
+          {
+            "media_key": "3_2122064934892634112"
+          },
+          {
+            "media_key": "3_2122064934875930624"
+          },
+          {
+            "media_key": "3_2122064934884245504"
+          },
+          {
+            "media_key": "3_2122064934875877377"
+          },
+          {
+            "media_key": "3_2122064934896795648"
+          },
+          {
+            "media_key": "3_2122064934880096256"
+          },
+          {
+            "media_key": "3_2122064934892601344"
+          },
+          {
+            "media_key": "3_2122064934884331520"
+          },
+          {
+            "media_key": "3_2122064934867517440"
+          },
+          {
+            "media_key": "3_2122064934901104640"
+          },
+          {
+            "media_key": "3_2122064934900998144"
+          },
+          {
+            "media_key": "3_2122064934896820224"
+          },
+          {
+            "media_key": "3_2122064934901035008"
+          },
+          {
+            "media_key": "3_2122064934909431808"
+          },
+          {
+            "media_key": "3_2122064934900989952"
+          },
+          {
+            "media_key": "3_2122064934909415424"
+          },
+          {
+            "media_key": "3_2122064934896906240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 947,
+          "impression_count": 1206472,
+          "like_count": 13466,
+          "quote_count": 113,
+          "reply_count": 479,
+          "retweet_count": 2743
+        },
+        "reply_settings": "everyone",
+        "text": "ملوك صنعوا التاريخ 🇸🇦\n\n- https://t.co/PNPzhZoLqs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2122284108206239977",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2302,
+          "following_count": 2592,
+          "like_count": 170410,
+          "listed_count": 6,
+          "media_count": 830,
+          "tweet_count": 14071
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-26T13:07:48.000Z",
+        "description": "حساب أخبار السعودية على إكس، متابعة أهم الأخبار، أخبار عاجلة وحصرية . للتواصل - واتساب: 00966500360610",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "news50.sa",
+                "end": 23,
+                "expanded_url": "http://news50.sa",
+                "start": 0,
+                "url": "https://t.co/MraqWK29zl"
+              }
+            ]
+          }
+        },
+        "id": "474886468",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122280209579639172",
+        "name": "أخبار السعودية",
+        "pinned_tweet_id": "2120260457403445605",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/474886468/1794365482",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1351852829108015112/hR7fuFKQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22350444,
+          "following_count": 2,
+          "like_count": 65,
+          "listed_count": 8442,
+          "media_count": 125817,
+          "tweet_count": 420177
+        },
+        "url": "https://t.co/MraqWK29zl",
+        "username": "SaudiNews50",
+        "verified": true,
+        "verified_type": "business",
+        "withheld": {
+          "country_codes": [
+            "AE"
+          ]
+        }
+      }
+    ]
+  }
+}

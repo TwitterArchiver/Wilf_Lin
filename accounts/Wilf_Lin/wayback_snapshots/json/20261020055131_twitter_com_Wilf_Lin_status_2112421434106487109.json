@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2112377196048273497",
+    "created_at": "2026-10-20T05:51:31.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T06:51:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112421434106487109"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1413994775267643396",
+          "start": 0,
+          "username": "LundukeJournal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112421434106487109",
+    "in_reply_to_user_id": "1413994775267643396",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112377196048273497",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LundukeJournal 你最后一句话写的有问题"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1064,
+        "media_key": "3_2112377188049674240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCr3FVW4AAwxfB.jpg",
+        "width": 999
+      },
+      {
+        "height": 277,
+        "media_key": "3_2112377188045496320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCr3FUXIAAzcI3.jpg",
+        "width": 1010
+      },
+      {
+        "height": 1164,
+        "media_key": "3_2112377188041334786",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCr3FTXoAIubBr.jpg",
+        "width": 1504
+      },
+      {
+        "height": 972,
+        "media_key": "3_2112377188041261056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCr3FTWgAAMZ9_.jpg",
+        "width": 1586
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2112377196048273497",
+        "created_at": "2026-10-20T05:51:31.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:51:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112421434106487109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1413994775267643396",
+              "start": 0,
+              "username": "LundukeJournal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112421434106487109",
+        "in_reply_to_user_id": "1413994775267643396",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112377196048273497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LundukeJournal 你最后一句话写的有问题"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112377188049674240",
+            "3_2112377188045496320",
+            "3_2112377188041334786",
+            "3_2112377188041261056"
+          ]
+        },
+        "author_id": "1413994775267643396",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2112377196048273497",
+        "created_at": "2026-10-20T02:55:44.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T03:55:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112377196048273497"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hiC6ZC5do2",
+              "end": 299,
+              "expanded_url": "https://x.com/LundukeJournal/status/2112377196048273497/photo/1",
+              "media_key": "3_2112377188049674240",
+              "start": 276,
+              "url": "https://t.co/hiC6ZC5do2"
+            },
+            {
+              "display_url": "pic.x.com/hiC6ZC5do2",
+              "end": 299,
+              "expanded_url": "https://x.com/LundukeJournal/status/2112377196048273497/photo/1",
+              "media_key": "3_2112377188045496320",
+              "start": 276,
+              "url": "https://t.co/hiC6ZC5do2"
+            },
+            {
+              "display_url": "pic.x.com/hiC6ZC5do2",
+              "end": 299,
+              "expanded_url": "https://x.com/LundukeJournal/status/2112377196048273497/photo/1",
+              "media_key": "3_2112377188041334786",
+              "start": 276,
+              "url": "https://t.co/hiC6ZC5do2"
+            },
+            {
+              "display_url": "pic.x.com/hiC6ZC5do2",
+              "end": 299,
+              "expanded_url": "https://x.com/LundukeJournal/status/2112377196048273497/photo/1",
+              "media_key": "3_2112377188041261056",
+              "start": 276,
+              "url": "https://t.co/hiC6ZC5do2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112377196048273497",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112377188049674240"
+          },
+          {
+            "media_key": "3_2112377188045496320"
+          },
+          {
+            "media_key": "3_2112377188041334786"
+          },
+          {
+            "media_key": "3_2112377188041261056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "The big Linux Kernel AI fight is heating up.\n\n3 days ago, an anti-AI activist (Laurent Pinchart) was elected to the Linux Kernel Technical Advisory Board.\n\nPinchart, who says there is “no ethical justification for the use of generative AI in FOSS development” (and that it is being used to “undermine democracy”), recently had a rejected Open Source Summit proposal entitled “How we can resist generative AI”.\n\nAfter that speech was rejected, he said he “will think of a plan B”.  \n\nPlan B, apparently, involved getting on the Technical Advisory Board.\n\nNow Pinchart is pushing to have Linux adopt anti-AI policies.\n\nWhen long time Linux developer, Ted Tso, asked, “Who cares if [high quality contributions] are AI-generated or not?” Pinchart responded, “I do.”\n\n“There is a small number of very vocal long term maintainers who,” Pinchart said, “never really cared about the people making the kernel.  That show a very strong enthusiasm for LLM’s.”\n\n“It’s borderline sickening,” he stated.\n\nThis is happening as Linux Kernel patches shot past 20% (of all patches) during the month of October."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 6395,
+          "like_count": 174,
+          "quote_count": 5,
+          "reply_count": 30,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "The big Linux Kernel AI fight is heating up.\n\n3 days ago, an anti-AI activist (Laurent Pinchart) was elected to the Linux Kernel Technical Advisory Board.\n\nPinchart, who says there is “no ethical justification for the use of generative AI in FOSS development” (and that it is https://t.co/hiC6ZC5do2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2112421434106487109",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2169,
+          "following_count": 2470,
+          "like_count": 153350,
+          "listed_count": 6,
+          "media_count": 762,
+          "tweet_count": 13057
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-10T22:55:35.000Z",
+        "description": "Tech Journalism with zero ads, & zero Big Tech influence.  We cover the Big Tech stories that other publications are afraid to touch.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lunduke.com",
+                "end": 23,
+                "expanded_url": "https://lunduke.com/",
+                "start": 0,
+                "url": "https://t.co/mF63OK7BTn"
+              }
+            ]
+          }
+        },
+        "id": "1413994775267643396",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112395822444786007",
+        "name": "The Lunduke Journal",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1413994775267643396/1714373199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784836672175120384/XH6pIfYL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39135,
+          "following_count": 679,
+          "like_count": 48197,
+          "listed_count": 310,
+          "media_count": 3948,
+          "tweet_count": 9974
+        },
+        "url": "https://t.co/mF63OK7BTn",
+        "username": "LundukeJournal",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2125565692498112864",
+    "created_at": "2026-11-25T12:22:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:22:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125565692498112864"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "242258800",
+          "start": 3,
+          "username": "TANITAofficial"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/yNLLx",
+          "end": 139,
+          "start": 121,
+          "url": "https://t.co/yNLLx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125565692498112864",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 390
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125499741769183663",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TANITAofficial: 初音ミクモデルの電子体温計が登場！\n\n初音ミクをデザインした電子体温計が新登場♪\n体調が気になるときも、初音ミクと一緒に健康チェック！\n\n本日より予約受付開始！\n\n▼詳細・ご予約はこちら(=ﾟωﾟ)ﾉ\nhttps://t.co/yNLLx…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1825,
+        "media_key": "3_2125489204574724096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9BK5SaoAAFKJe.jpg",
+        "width": 2034
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2125489217199648768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9BLoUbsAApbdy.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2125489227790176256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9BMPxaUAAJOOG.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2125565692498112864",
+        "created_at": "2026-11-25T12:22:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125565692498112864"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "242258800",
+              "start": 3,
+              "username": "TANITAofficial"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/yNLLx",
+              "end": 139,
+              "start": 121,
+              "url": "https://t.co/yNLLx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125565692498112864",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 390
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125499741769183663",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TANITAofficial: 初音ミクモデルの電子体温計が登場！\n\n初音ミクをデザインした電子体温計が新登場♪\n体調が気になるときも、初音ミクと一緒に健康チェック！\n\n本日より予約受付開始！\n\n▼詳細・ご予約はこちら(=ﾟωﾟ)ﾉ\nhttps://t.co/yNLLx…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125489204574724096",
+            "3_2125489217199648768",
+            "3_2125489227790176256"
+          ]
+        },
+        "author_id": "242258800",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2125499741769183663",
+        "created_at": "2026-11-25T08:00:02.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125499741769183663"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 131,
+              "start": 126,
+              "tag": "初音ミク"
+            },
+            {
+              "end": 137,
+              "start": 133,
+              "tag": "タニタ"
+            },
+            {
+              "end": 145,
+              "start": 138,
+              "tag": "TANITA"
+            }
+          ],
+          "urls": [
+            {
+              "description": "バーチャルシンガー「初音ミク」とタニタのコラボレーション商品を紹介している特設サイトです。新商品や過去コラボレーションアイテムの一覧など掲載しています。",
+              "display_url": "tanita.co.jp/content/piapro/",
+              "end": 124,
+              "expanded_url": "https://www.tanita.co.jp/content/piapro/",
+              "images": [
+                {
+                  "height": 412,
+                  "url": "https://pbs.twimg.com/news_img/2125499792461635584/8kZPeYef?format=jpg&name=orig",
+                  "width": 800
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125499792461635584/8kZPeYef?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 101,
+              "status": 200,
+              "title": "初音ミク | タニタ",
+              "unwound_url": "https://www.tanita.co.jp/content/piapro/",
+              "url": "https://t.co/yNLLxuWBkc"
+            },
+            {
+              "display_url": "pic.x.com/KSjtI9f7SU",
+              "end": 169,
+              "expanded_url": "https://x.com/TANITAofficial/status/2125499741769183663/photo/1",
+              "media_key": "3_2125489204574724096",
+              "start": 146,
+              "url": "https://t.co/KSjtI9f7SU"
+            },
+            {
+              "display_url": "pic.x.com/KSjtI9f7SU",
+              "end": 169,
+              "expanded_url": "https://x.com/TANITAofficial/status/2125499741769183663/photo/2",
+              "media_key": "3_2125489217199648768",
+              "start": 146,
+              "url": "https://t.co/KSjtI9f7SU"
+            },
+            {
+              "display_url": "pic.x.com/KSjtI9f7SU",
+              "end": 169,
+              "expanded_url": "https://x.com/TANITAofficial/status/2125499741769183663/photo/3",
+              "media_key": "3_2125489227790176256",
+              "start": 146,
+              "url": "https://t.co/KSjtI9f7SU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125499741769183663",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125489204574724096"
+          },
+          {
+            "media_key": "3_2125489217199648768"
+          },
+          {
+            "media_key": "3_2125489227790176256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 249,
+          "impression_count": 57216,
+          "like_count": 1236,
+          "quote_count": 91,
+          "reply_count": 17,
+          "retweet_count": 390
+        },
+        "reply_settings": "everyone",
+        "text": "初音ミクモデルの電子体温計が登場！\n\n初音ミクをデザインした電子体温計が新登場♪\n体調が気になるときも、初音ミクと一緒に健康チェック！\n\n本日より予約受付開始！\n\n▼詳細・ご予約はこちら(=ﾟωﾟ)ﾉ\nhttps://t.co/yNLLxuWBkc\n\n#初音ミク \n#タニタ\n#TANITA https://t.co/KSjtI9f7SU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2125565692498112864",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2307,
+          "following_count": 2653,
+          "like_count": 175826,
+          "listed_count": 6,
+          "media_count": 857,
+          "tweet_count": 14431
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-01-24T10:25:22.000Z",
+        "description": "健康総合企業タニタの公式アカウントです。目盛りの向こう側を目指します。YouTubeチャンネル→https://t.co/Slz1FS7kJZ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@TANITAofficial",
+                "end": 71,
+                "expanded_url": "http://youtube.com/@TANITAofficial",
+                "start": 48,
+                "url": "https://t.co/Slz1FS7kJZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tanita.co.jp",
+                "end": 23,
+                "expanded_url": "http://www.tanita.co.jp",
+                "start": 0,
+                "url": "https://t.co/H6woLaliph"
+              }
+            ]
+          }
+        },
+        "id": "242258800",
+        "is_identity_verified": false,
+        "location": "東京都板橋区",
+        "most_recent_tweet_id": "2125551359516868954",
+        "name": "株式会社タニタ",
+        "pinned_tweet_id": "2125499741769183663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/242258800/1771297014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025587565399801856/hoZ3BNST_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332863,
+          "following_count": 47753,
+          "like_count": 286,
+          "listed_count": 4155,
+          "media_count": 11391,
+          "tweet_count": 77339
+        },
+        "url": "https://t.co/H6woLaliph",
+        "username": "TANITAofficial",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026332285",
+          "name": "Intel"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026332285",
+          "name": "Intel"
+        }
+      }
+    ],
+    "conversation_id": "2128139883264750046",
+    "created_at": "2026-12-02T18:11:27.000Z",
+    "display_text_range": [
+      12,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T19:11:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128190322756788603"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 4,
+          "id": "14561327",
+          "start": 0,
+          "username": "dhh"
+        },
+        {
+          "end": 11,
+          "id": "2803191",
+          "start": 5,
+          "username": "intel"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128190322756788603",
+    "in_reply_to_user_id": "14561327",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128139883264750046",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dhh @intel They used to be very easy to remove"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26836,
+        "height": 3840,
+        "media_key": "13_2128139783671083009",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128139783671083009/img/kT9AbDXJOgG-hb7U.jpg",
+        "public_metrics": {
+          "view_count": 49749
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128139783671083009/vid/avc1/480x852/gQ5fWbo8w41oYqlD.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128139783671083009/vid/avc1/320x568/T8UFvyeR5-n3ClGO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128139783671083009/vid/avc1/720x1280/VcpBpqcgFMfUCwv8.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128139783671083009/vid/avc1/1080x1920/53oKF5q03GRuMv5W.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128139783671083009/pl/5aAzePWKiGlSKFtA.m3u8"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128139783671083009/vid/avc1/2160x3840/-NGiJhdMy26Scrbk.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026332285",
+              "name": "Intel"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026332285",
+              "name": "Intel"
+            }
+          }
+        ],
+        "conversation_id": "2128139883264750046",
+        "created_at": "2026-12-02T18:11:27.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T19:11:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128190322756788603"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 4,
+              "id": "14561327",
+              "start": 0,
+              "username": "dhh"
+            },
+            {
+              "end": 11,
+              "id": "2803191",
+              "start": 5,
+              "username": "intel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128190322756788603",
+        "in_reply_to_user_id": "14561327",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128139883264750046",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dhh @intel They used to be very easy to remove"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128139783671083009"
+          ]
+        },
+        "author_id": "14561327",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026332285",
+              "name": "Intel"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026332285",
+              "name": "Intel"
+            }
+          }
+        ],
+        "conversation_id": "2128139883264750046",
+        "created_at": "2026-12-02T14:51:01.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:51:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128139883264750046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2803191",
+              "start": 11,
+              "username": "intel"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dd3gkYlWRy",
+              "end": 137,
+              "expanded_url": "https://x.com/dhh/status/2128139883264750046/video/1",
+              "media_key": "13_2128139783671083009",
+              "start": 114,
+              "url": "https://t.co/Dd3gkYlWRy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128139883264750046",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128139783671083009"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 104064,
+          "like_count": 1959,
+          "quote_count": 21,
+          "reply_count": 282,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "I love you @intel, but you got to stop putting these hard-to-remove stickers that leave residue on your laptops 😭 https://t.co/Dd3gkYlWRy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2128190322756788603",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2450,
+          "following_count": 2677,
+          "like_count": 180882,
+          "listed_count": 8,
+          "media_count": 892,
+          "tweet_count": 14839
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1671940407633010689/9P5gi6LF_bigger.jpg",
+          "description": "37signals",
+          "url": "https://twitter.com/37signals",
+          "user_id": [
+            "11132462"
+          ]
+        },
+        "created_at": "2008-04-27T20:19:25.000Z",
+        "description": "Father of three, Creator of Ruby on Rails + Omarchy, Co-owner & CTO of 37signals, Shopify director, NYT best-selling author, and Le Mans 24h class-winner.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dhh.dk",
+                "end": 23,
+                "expanded_url": "https://dhh.dk",
+                "start": 0,
+                "url": "https://t.co/jtVPVMmMQT"
+              }
+            ]
+          }
+        },
+        "id": "14561327",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128159780095078550",
+        "name": "DHH",
+        "pinned_tweet_id": "2102936073642869121",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/14561327/1788808855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093715898204884992/goERjC9G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 972470,
+          "following_count": 544,
+          "like_count": 63568,
+          "listed_count": 12190,
+          "media_count": 3742,
+          "tweet_count": 75603
+        },
+        "url": "https://t.co/jtVPVMmMQT",
+        "username": "dhh",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-03-29T07:22:48.000Z",
+        "description": "Intel news, stories & events about global tech innovation. That’s the power of #IntelInside. Looking for support? Visit: https://t.co/ofvIi4CIFc",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 79,
+                "tag": "IntelInside"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ms.spr.ly/6054tmaop",
+                "end": 144,
+                "expanded_url": "http://ms.spr.ly/6054tmaop",
+                "start": 121,
+                "url": "https://t.co/ofvIi4CIFc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "intel.com/stories",
+                "end": 23,
+                "expanded_url": "http://www.intel.com/stories",
+                "start": 0,
+                "url": "https://t.co/D2qV6JB3GR"
+              }
+            ]
+          }
+        },
+        "id": "2803191",
+        "is_identity_verified": false,
+        "location": "Santa Clara, California",
+        "most_recent_tweet_id": "2128157244579614913",
+        "name": "Intel",
+        "pinned_tweet_id": "2127485292773093882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2803191/1743603200",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1301199561713541120/7dPeX1gK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4446619,
+          "following_count": 29,
+          "like_count": 14033,
+          "listed_count": 14234,
+          "media_count": 5316,
+          "tweet_count": 24036
+        },
+        "url": "https://t.co/D2qV6JB3GR",
+        "username": "intel",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

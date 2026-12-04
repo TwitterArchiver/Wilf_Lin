@@ -1,0 +1,442 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2111362185335304293",
+    "created_at": "2026-10-17T09:01:49.000Z",
+    "display_text_range": [
+      10,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:01:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111382162213945368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "42352056",
+          "start": 0,
+          "username": "turingou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111382162213945368",
+    "in_reply_to_user_id": "42352056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111362185335304293",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@turingou 我第一眼看成了Grokbot已经帮你管理了整整一周的啵啵贝。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111362179798908928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0Qt08bwAAbC9g.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111362179828191232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0Qt1DakAA6ayM.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111362179782123520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0Qt04boAAcCIk.jpg",
+        "width": 1130
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111362179844988928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0Qt1Ha4AA4-gP.jpg",
+        "width": 1130
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2111362185335304293",
+        "created_at": "2026-10-17T09:01:49.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:01:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111382162213945368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "42352056",
+              "start": 0,
+              "username": "turingou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111382162213945368",
+        "in_reply_to_user_id": "42352056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111362185335304293",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@turingou 我第一眼看成了Grokbot已经帮你管理了整整一周的啵啵贝。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111362179798908928",
+            "3_2111362179828191232",
+            "3_2111362179782123520",
+            "3_2111362179844988928"
+          ]
+        },
+        "author_id": "42352056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Elon Musk",
+              "id": "808713037230157824",
+              "name": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Leadership",
+              "id": "857878777191211008",
+              "name": "Leadership"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Elon Musk",
+              "id": "808713037230157824",
+              "name": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Tech Professionals",
+              "id": "1091420346660470784",
+              "name": "Tech personalities"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1166406108623163392",
+              "name": "Business personalities"
+            }
+          }
+        ],
+        "conversation_id": "2111362185335304293",
+        "created_at": "2026-10-17T07:42:26.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:42:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111362185335304293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qKa839v2MQ",
+              "end": 180,
+              "expanded_url": "https://x.com/turingou/status/2111362185335304293/photo/1",
+              "media_key": "3_2111362179798908928",
+              "start": 157,
+              "url": "https://t.co/qKa839v2MQ"
+            },
+            {
+              "display_url": "pic.x.com/qKa839v2MQ",
+              "end": 180,
+              "expanded_url": "https://x.com/turingou/status/2111362185335304293/photo/1",
+              "media_key": "3_2111362179828191232",
+              "start": 157,
+              "url": "https://t.co/qKa839v2MQ"
+            },
+            {
+              "display_url": "pic.x.com/qKa839v2MQ",
+              "end": 180,
+              "expanded_url": "https://x.com/turingou/status/2111362185335304293/photo/1",
+              "media_key": "3_2111362179782123520",
+              "start": 157,
+              "url": "https://t.co/qKa839v2MQ"
+            },
+            {
+              "display_url": "pic.x.com/qKa839v2MQ",
+              "end": 180,
+              "expanded_url": "https://x.com/turingou/status/2111362185335304293/photo/1",
+              "media_key": "3_2111362179844988928",
+              "start": 157,
+              "url": "https://t.co/qKa839v2MQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111362185335304293",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111362179798908928"
+          },
+          {
+            "media_key": "3_2111362179828191232"
+          },
+          {
+            "media_key": "3_2111362179782123520"
+          },
+          {
+            "media_key": "3_2111362179844988928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Grokbot 现在已经帮我和啵啵管起了周一到周日（整整一周）所有的早餐。它从网上去找了营养均衡、味道又好的菜谱，把所有需要备的材料都帮我从家附近的超市买齐了。\n\n前几天 Elon Musk 在网上说亚马逊封锁了 Grokbot，他也没别的方法，只能让大家去其他地方买。\n\n我突然想到，其实有了 AI agent 就不需要去单一平台采购了，于是我让 Grokbot 帮我找了家附近方圆 5 公里范围内 10 家可以网上送货的超市，做价格比对，最后选距离近又划算的方案。它不需要像去 Costco 一样，一次买太多，浪费食材，或者被迫能吃不新鲜的食材，因为它每天会自动买好第二天的食材，在采买方面堪称完美！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 15416,
+          "like_count": 91,
+          "quote_count": 7,
+          "reply_count": 9,
+          "retweet_count": 6
+        },
+        "reply_settings": "other",
+        "text": "Grokbot 现在已经帮我和啵啵管起了周一到周日（整整一周）所有的早餐。它从网上去找了营养均衡、味道又好的菜谱，把所有需要备的材料都帮我从家附近的超市买齐了。\n\n前几天 Elon Musk 在网上说亚马逊封锁了 Grokbot，他也没别的方法，只能让大家去其他地方买。\n\n我突然想到，其实有了 AI agent https://t.co/qKa839v2MQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2111382162213945368",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2169,
+          "following_count": 2452,
+          "like_count": 150168,
+          "listed_count": 6,
+          "media_count": 754,
+          "tweet_count": 12956
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-05-25T04:50:07.000Z",
+        "description": "Retired. 只活一次等于没活。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/guo-yu",
+                "end": 23,
+                "expanded_url": "https://github.com/guo-yu",
+                "start": 0,
+                "url": "https://t.co/9AjwM56cw4"
+              }
+            ]
+          }
+        },
+        "id": "42352056",
+        "is_identity_verified": false,
+        "location": "東京 港区",
+        "most_recent_tweet_id": "2111367281011999172",
+        "name": "郭宇 guoyu.eth",
+        "pinned_tweet_id": "1969813348872335431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/42352056/1651418512",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1870511184761483265/QO7R0Ow3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191044,
+          "following_count": 572,
+          "like_count": 7489,
+          "listed_count": 1654,
+          "media_count": 3092,
+          "tweet_count": 10745
+        },
+        "url": "https://t.co/9AjwM56cw4",
+        "username": "turingou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

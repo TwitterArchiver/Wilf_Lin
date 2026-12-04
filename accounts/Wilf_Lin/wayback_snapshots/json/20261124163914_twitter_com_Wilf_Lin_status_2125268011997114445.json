@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2125248979839701409",
+    "created_at": "2026-11-24T16:39:14.000Z",
+    "display_text_range": [
+      16,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:39:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125268011997114445"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1797627843465125889",
+          "start": 0,
+          "username": "ericoolen_eric"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125268011997114445",
+    "in_reply_to_user_id": "1797627843465125889",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125264260372791345",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ericoolen_eric 它有一个配置项，只要改一下给codex传的参数就是正确的 never，只不过那是一个应用内部的配置项，每次更新都会被覆盖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2125248979839701409",
+        "created_at": "2026-11-24T16:39:14.000Z",
+        "display_text_range": [
+          16,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:39:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125268011997114445"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1797627843465125889",
+              "start": 0,
+              "username": "ericoolen_eric"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125268011997114445",
+        "in_reply_to_user_id": "1797627843465125889",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125264260372791345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ericoolen_eric 它有一个配置项，只要改一下给codex传的参数就是正确的 never，只不过那是一个应用内部的配置项，每次更新都会被覆盖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1797627843465125889",
+        "conversation_id": "2125248979839701409",
+        "created_at": "2026-11-24T16:24:19.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:24:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125264260372791345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125264260372791345",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125248979839701409",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin 因为它用 sb acp，但是 acp 适配好的只有 lody"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2125268011997114445",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2301,
+          "following_count": 2653,
+          "like_count": 175557,
+          "listed_count": 6,
+          "media_count": 855,
+          "tweet_count": 14408
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-03T13:54:14.000Z",
+        "description": "crafting safest Rust JS engine: https://t.co/o48bxga7r3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/pocket-nexus/q…",
+                "end": 55,
+                "expanded_url": "https://github.com/pocket-nexus/quickjs-oxide",
+                "start": 32,
+                "url": "https://t.co/o48bxga7r3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/Eric-Song-Nop",
+                "end": 23,
+                "expanded_url": "https://github.com/Eric-Song-Nop",
+                "start": 0,
+                "url": "https://t.co/twxuO1fQyE"
+              }
+            ]
+          }
+        },
+        "id": "1797627843465125889",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125264260372791345",
+        "name": "Ericoolen",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1797630239930982400/Px3GmQrY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 162,
+          "like_count": 2948,
+          "listed_count": 1,
+          "media_count": 59,
+          "tweet_count": 1381
+        },
+        "url": "https://t.co/twxuO1fQyE",
+        "username": "ericoolen_eric",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

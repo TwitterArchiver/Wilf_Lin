@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2124881192121987239",
+    "created_at": "2026-11-23T15:07:17.000Z",
+    "display_text_range": [
+      9,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T16:07:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124882486593503241"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "452072245",
+          "start": 0,
+          "username": "lxfater"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124882486593503241",
+    "in_reply_to_user_id": "452072245",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124881192121987239",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lxfater 这他妈不就是deep infra干的事情"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "vLLM + AMD 实测：用 NVMe 跳过 DRAM 存 KV 缓存",
+        "height": 1003,
+        "media_key": "3_2124881189605363712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0YLxBWUAATiSK.jpg",
+        "width": 1344
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2124881192121987239",
+        "created_at": "2026-11-23T15:07:17.000Z",
+        "display_text_range": [
+          9,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:07:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124882486593503241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "452072245",
+              "start": 0,
+              "username": "lxfater"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124882486593503241",
+        "in_reply_to_user_id": "452072245",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124881192121987239",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lxfater 这他妈不就是deep infra干的事情"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124881189605363712"
+          ]
+        },
+        "author_id": "452072245",
+        "conversation_id": "2124881192121987239",
+        "created_at": "2026-11-23T15:02:09.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:02:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124881192121987239"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zCfO9gOlqZ",
+              "end": 150,
+              "expanded_url": "https://x.com/lxfater/status/2124881192121987239/photo/1",
+              "media_key": "3_2124881189605363712",
+              "start": 127,
+              "url": "https://t.co/zCfO9gOlqZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124881192121987239",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "vLLM + AMD 实测：用 NVMe 跳过 DRAM 存 KV 缓存",
+            "media_key": "3_2124881189605363712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "vllm.ai/blog/2026-11-2…",
+                "end": 750,
+                "expanded_url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+                "start": 727,
+                "url": "https://t.co/WLkyoqk6wL"
+              }
+            ]
+          },
+          "text": "服务器内存涨疯了，vLLM 和 AMD 刚测出个狠招\n跑 AI 智能体直接跳过内存层，改用固态硬盘顶上，速度居然几乎没掉！！\n\n让智能体连续写代码，每聊一轮都得把前面十几万字重发一遍\n为了不从头重算，系统会把算过的中间记录存下来复用，也就是 KV 缓存\n显卡显存像手边小桌子，放不下几十人同时聊的记录，以前只能塞进服务器内存抽屉\n抽屉再塞满，旧记录就只能丢掉重算\n\n这次 vLLM 接上 AMD 开源的 MoRI UMBP，跳过内存抽屉\n只留约 80 GB 内存当中转，把 1.8 TB 记录全塞进企业级固态硬盘这个大储物柜\n实测跑 Kimi-K3 对比同容量纯内存，48 并发快 0.3%，70 并发快 0.8%\n96 并发只慢 0.2%，差距都在 1% 以内，见图 1\n\n硬盘比内存慢一大截，直接换掉为什么没掉速？\n\n最热的记录还留在显卡小桌上，实测里 79% 到 96% 的复用都没出显存\n真翻硬盘的只占小头\n加上高并发本来就要排队，系统趁空档提前把记录读出来\n不用重算，还刚好把硬盘慢的那点时间藏过去了\n\n省下的都是大钱，原文按标价算，1.8 TB 内存约 7.6 万美元，96 并发半小时就写满\n换固态硬盘算上五年损耗约 5.9 万美元，配足盘还能把记录存满一整天！\n\n但别以为随便插块家用盘就能平替内存\n实测跑在 16 张 MI355X 显卡和企业级 NVMe 盘上\n一天写 83 TB，普通消费级硬盘很快写废\n而且 Kimi-K3 单条记录很小，换记录大几倍的常规模型会更吃硬盘带宽\n单人低负载没排队空档时，读一次硬盘也会多等约 0.4 秒\n\n目前这套接口主体已经合进 vLLM 主线，机房总算多了一条绕开高价内存的路\n\n完整实测看这里👇\nhttps://t.co/WLkyoqk6wL"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 235,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "服务器内存涨疯了，vLLM 和 AMD 刚测出个狠招\n跑 AI 智能体直接跳过内存层，改用固态硬盘顶上，速度居然几乎没掉！！\n\n让智能体连续写代码，每聊一轮都得把前面十几万字重发一遍\n为了不从头重算，系统会把算过的中间记录存下来复用，也就是 KV 缓存 https://t.co/zCfO9gOlqZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2124882486593503241",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2297,
+          "following_count": 2649,
+          "like_count": 174920,
+          "listed_count": 6,
+          "media_count": 853,
+          "tweet_count": 14338
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-01T11:26:00.000Z",
+        "description": "我在用 AI 协助我创业， 维护 3w star 项目，写过 1200w 浏览文章，商务联系： 微信：tiechuiren101，邮件：lxfater@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lxfater.com",
+                "end": 23,
+                "expanded_url": "https://www.lxfater.com",
+                "start": 0,
+                "url": "https://t.co/lajBhdRd8K"
+              }
+            ]
+          }
+        },
+        "id": "452072245",
+        "is_identity_verified": false,
+        "location": "HongKong",
+        "most_recent_tweet_id": "2124881192121987239",
+        "name": "铁锤人",
+        "pinned_tweet_id": "2123676877877330283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/452072245/1762837704",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005527237874089984/LyyR6wom_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109392,
+          "following_count": 1440,
+          "like_count": 8958,
+          "listed_count": 1318,
+          "media_count": 1634,
+          "tweet_count": 14885
+        },
+        "url": "https://t.co/lajBhdRd8K",
+        "username": "lxfater",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

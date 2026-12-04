@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      }
+    ],
+    "conversation_id": "2107915170592821668",
+    "created_at": "2026-10-07T19:25:14.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T20:25:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107915170592821668"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/alejandr0bujan…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/alejandr0bujan/status/2107726966304690416",
+          "start": 18,
+          "url": "https://t.co/bJfiPQKi9L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107915170592821668",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107726966304690416",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个不错\n拟物设计的华为文件中转站 https://t.co/bJfiPQKi9L"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20100,
+        "height": 1080,
+        "media_key": "13_2107726580567195648",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107726580567195648/img/ojJcvaVIk-ctPbOc.jpg",
+        "public_metrics": {
+          "view_count": 235716
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107726580567195648/vid/avc1/480x270/kQ9-XLYFnJmy-u0e.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107726580567195648/vid/avc1/640x360/Tb_zPJKfdkGwBv3Z.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107726580567195648/vid/avc1/1280x720/p_3pDFR4QdIKNQsx.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107726580567195648/pl/nVPwl2125lIzI414.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2107915170592821668",
+        "created_at": "2026-10-07T19:25:14.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T20:25:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107915170592821668"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/alejandr0bujan…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/alejandr0bujan/status/2107726966304690416",
+              "start": 18,
+              "url": "https://t.co/bJfiPQKi9L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107915170592821668",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107726966304690416",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个不错\n拟物设计的华为文件中转站 https://t.co/bJfiPQKi9L"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107726580567195648"
+          ]
+        },
+        "author_id": "1929979225223663616",
+        "conversation_id": "2107726966304690416",
+        "created_at": "2026-10-07T06:57:23.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:57:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107726966304690416"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sMXkFH7avz",
+              "end": 76,
+              "expanded_url": "https://x.com/alejandr0bujan/status/2107726966304690416/video/1",
+              "media_key": "13_2107726580567195648",
+              "start": 53,
+              "url": "https://t.co/sMXkFH7avz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107726966304690416",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2107726580567195648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4234,
+          "impression_count": 542903,
+          "like_count": 9861,
+          "quote_count": 181,
+          "reply_count": 371,
+          "retweet_count": 618
+        },
+        "reply_settings": "everyone",
+        "text": "I made my Mac hang every screenshot on a clothesline https://t.co/sMXkFH7avz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2107915170592821668",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2088,
+          "following_count": 2407,
+          "like_count": 142083,
+          "listed_count": 6,
+          "media_count": 712,
+          "tweet_count": 12458
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T19:11:34.000Z",
+        "description": "building / ai @base10partners",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 14,
+                "username": "base10partners"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "alejandrobujan.com",
+                "end": 23,
+                "expanded_url": "http://alejandrobujan.com",
+                "start": 0,
+                "url": "https://t.co/r3GmFRw5si"
+              }
+            ]
+          }
+        },
+        "id": "1929979225223663616",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2107734857778610189",
+        "name": "Alejandro Buján",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929979225223663616/1779401418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104787959358840832/OL4hi_-T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 159,
+          "like_count": 37,
+          "listed_count": 2,
+          "media_count": 3,
+          "tweet_count": 44
+        },
+        "url": "https://t.co/r3GmFRw5si",
+        "username": "alejandr0bujan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

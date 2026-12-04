@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2112738523967353099",
+    "created_at": "2026-10-21T08:05:25.000Z",
+    "display_text_range": [
+      10,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T09:05:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112817518549127484"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1479100058",
+          "start": 0,
+          "username": "bojie_li"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112817518549127484",
+    "in_reply_to_user_id": "1479100058",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112738523967353099",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bojie_li Claude和GPT现在应该都有至少一天的缓存保证了，GPT现在甚至给你提供缓存未命中保险，codex永远按照假设缓存命中的方式计算价格，不管实际情况如何。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2112738523967353099",
+        "created_at": "2026-10-21T08:05:25.000Z",
+        "display_text_range": [
+          10,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T09:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112817518549127484"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1479100058",
+              "start": 0,
+              "username": "bojie_li"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112817518549127484",
+        "in_reply_to_user_id": "1479100058",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112738523967353099",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bojie_li Claude和GPT现在应该都有至少一天的缓存保证了，GPT现在甚至给你提供缓存未命中保险，codex永远按照假设缓存命中的方式计算价格，不管实际情况如何。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479100058",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Open source",
+              "id": "849075430715936768",
+              "name": "Open source"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Open source",
+              "id": "849075430715936768",
+              "name": "Open source"
+            }
+          }
+        ],
+        "conversation_id": "2112738523967353099",
+        "created_at": "2026-10-21T02:51:31.000Z",
+        "display_text_range": [
+          0,
+          177
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T03:50:57.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112738379423273044",
+          "2112738523967353099"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/deepseek_ai/st…",
+              "end": 201,
+              "expanded_url": "https://twitter.com/deepseek_ai/status/2112476496283775135",
+              "start": 178,
+              "url": "https://t.co/ol2kmOhujP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112738523967353099",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "很早就发现 DeepSeek 的缓存命中折扣是 97%，其他家基本都是 90%，也就是缓存命中的 input context 收费比其他家便宜 3 倍。对 agentic workload 来说实际成本可以降低 40% 左右。\n\n这次开源的 DeepInfer 可以做到缓存 72 小时，别人家都是缓存 5 分钟或者 1 小时。对 Claude，缓存 5 分钟的情况下很多比较长的工具调用就会导致 cache miss，缓存 1 小时的情况 usage limit reset 也会导致 cache miss，所以我在每次 5 hour limit 之后都不会 resume 原有的 agent，而是走 compaction 流程重新开新的 agent，否则几十个 agent 一启动就会耗掉几十刀的 token。\n\ninfra 优化还有非常多空间可做！感谢 DeepSeek 的贡献。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 17630,
+          "like_count": 207,
+          "quote_count": 1,
+          "reply_count": 19,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112476496283775135",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很早就发现 DeepSeek 的缓存命中折扣是 97%，其他家基本都是 90%，也就是缓存命中的 input context 收费比其他家便宜 3 倍。对 agentic workload 来说实际成本可以降低 40% 左右。\n\n这次开源的 DeepInfer 可以做到缓存 72 小时，别人家都是缓存 5 分钟或者 1 小时。对 Claude，缓存 5 https://t.co/ol2kmOhujP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2112817518549127484",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2170,
+          "following_count": 2475,
+          "like_count": 154042,
+          "listed_count": 6,
+          "media_count": 763,
+          "tweet_count": 13127
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:31:22.000Z",
+        "description": "Independent Researcher. Interactive Agent Systems.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "01.me",
+                "end": 23,
+                "expanded_url": "https://01.me/",
+                "start": 0,
+                "url": "https://t.co/9bsINBihkL"
+              }
+            ]
+          }
+        },
+        "id": "1479100058",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112738523967353099",
+        "name": "Bojie Li",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479100058/1696192511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/819210652564615168/NNNeTcef_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14728,
+          "following_count": 837,
+          "like_count": 2148,
+          "listed_count": 108,
+          "media_count": 91,
+          "tweet_count": 554
+        },
+        "url": "https://t.co/9bsINBihkL",
+        "username": "bojie_li",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

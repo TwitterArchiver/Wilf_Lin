@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2119200761460719835",
+    "created_at": "2026-11-09T09:56:31.000Z",
+    "display_text_range": [
+      7,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:56:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119730848131875130"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "28969465",
+          "start": 0,
+          "username": "hxiao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119730848131875130",
+    "in_reply_to_user_id": "28969465",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119200761460719835",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hxiao 你这头像怎么这么像隔壁友商"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1636,
+        "media_key": "3_2119192840962232320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjiqTAa0AA0tCv.jpg",
+        "width": 2568
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2119200761460719835",
+        "created_at": "2026-11-09T09:56:31.000Z",
+        "display_text_range": [
+          7,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:56:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119730848131875130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "28969465",
+              "start": 0,
+              "username": "hxiao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119730848131875130",
+        "in_reply_to_user_id": "28969465",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119200761460719835",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hxiao 你这头像怎么这么像隔壁友商"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119192840962232320"
+          ]
+        },
+        "author_id": "28969465",
+        "conversation_id": "2119200761460719835",
+        "created_at": "2026-11-07T22:50:09.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T23:50:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119200761460719835"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZaeCWNm0Oo",
+              "end": 304,
+              "expanded_url": "https://x.com/hxiao/status/2119200761460719835/photo/1",
+              "media_key": "3_2119192840962232320",
+              "start": 281,
+              "url": "https://t.co/ZaeCWNm0Oo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119200761460719835",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119192840962232320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "some takes on DeepSeek Harness (dsh): i've been using it for a few days, and i'm also a heavy user of pi and cc:\n- a clean install of dsh gives better results than a clean install of pi, because dsh ships with many built-in plugins already and set them on by default.\n- the \"agent teams\" plugin is a must-have (it's off by default); it's something pi lacks and is similar to what ultra mode does in cc.\n- i'd call dsh an IDE or even OS, especially with its creator mode. you can really turn dsh into a superapp that becomes your go-to place for productivity, entertainment, and management. the default dsh looks super dry and minimal but i see people customize its look & features to make it theirs. i like the recent trend toward highly customizable UIs; in fact, that's what i've been doing with pi and similar tools over the last few months — building a daily IDE that fits my habits and tastes. opinionated UI is not dying, but struggling in 2026 i say.\n- dsh's best UX is in the GUI, not the terminal (unlike pi), and you can also access dsh remotely from mobile — something pi doesn't offer out of the box. if you use cc's /remote-control a lot on mobile and web, dsh is comfortable enough to switch to.\n- pi is still useful for research purposes: if you want to study model/harness behavior in a strictly controlled environment and toolset, dsh also has a minimal mode, but it doesn't feel minimal enough to me. pi's interface is also faster and leaner if you want to manage multiple sessions yourself.\n- dsh doesn't have an official or verified plugin store, which could be a security issue when people eagerly search for and install 3p plugins and bring malicious prompts into the host, especially given the hype around it these days."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 360,
+          "impression_count": 37651,
+          "like_count": 441,
+          "quote_count": 6,
+          "reply_count": 23,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "some takes on DeepSeek Harness (dsh): i've been using it for a few days, and i'm also a heavy user of pi and cc:\n- a clean install of dsh gives better results than a clean install of pi, because dsh ships with many built-in plugins already and set them on by default.\n- the \"agent https://t.co/ZaeCWNm0Oo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2119730848131875130",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2231,
+          "following_count": 2557,
+          "like_count": 166009,
+          "listed_count": 7,
+          "media_count": 810,
+          "tweet_count": 13715
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-05T10:32:18.000Z",
+        "description": "VP, AI @Elastic prev: founder & ceo @JinaAI_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "Elastic"
+              },
+              {
+                "end": 44,
+                "start": 36,
+                "username": "JinaAI_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hanxiao.io",
+                "end": 23,
+                "expanded_url": "https://hanxiao.io/",
+                "start": 0,
+                "url": "https://t.co/FSo0XAYVKH"
+              }
+            ]
+          }
+        },
+        "id": "28969465",
+        "is_identity_verified": false,
+        "location": "Sunnyvale, CA",
+        "most_recent_tweet_id": "2119635521127481372",
+        "name": "Han Xiao",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/28969465/1732861554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072791567040122880/SfRvH9pE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21919,
+          "following_count": 287,
+          "like_count": 1815,
+          "listed_count": 323,
+          "media_count": 1201,
+          "tweet_count": 6319
+        },
+        "url": "https://t.co/FSo0XAYVKH",
+        "username": "hxiao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

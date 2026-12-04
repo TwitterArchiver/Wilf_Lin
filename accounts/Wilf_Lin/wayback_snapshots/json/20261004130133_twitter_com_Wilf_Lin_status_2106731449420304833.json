@@ -1,0 +1,661 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597218340864",
+          "name": "Video Games - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "10043689888",
+          "name": "Minecraft"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10043689888",
+          "name": "Minecraft"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899619193749511",
+          "name": "Sandbox games"
+        }
+      }
+    ],
+    "conversation_id": "2106731449420304833",
+    "created_at": "2026-10-04T13:01:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T14:01:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106731449420304833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1423977680072941568",
+          "start": 3,
+          "username": "Equilibre256"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106731449420304833",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1266
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106314370951373027",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Equilibre256: 🐦 Bird Watching MOD — because Minecraft needs more birds.\n\nMeet the birds of your world!\n🌙 Night Herons\n🐦 Sparrows\n🦜 Budg…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 47206,
+        "height": 1080,
+        "media_key": "13_2106313875809558528",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106313875809558528/img/s0j71G1FA5JcTD6C.jpg",
+        "public_metrics": {
+          "view_count": 106823
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106313875809558528/vid/avc1/480x270/zJnAv9PsEWph-bPg.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106313875809558528/vid/avc1/1920x1080/4FXzq7Sw82m7fWs5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106313875809558528/vid/avc1/1280x720/GtW1TyrMYNwIkvos.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106313875809558528/pl/4gaCfdBKZogBVwla.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106313875809558528/vid/avc1/640x360/g4CS46JLKY4DNwI7.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "10043689888",
+              "name": "Minecraft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10043689888",
+              "name": "Minecraft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899619193749511",
+              "name": "Sandbox games"
+            }
+          }
+        ],
+        "conversation_id": "2106731449420304833",
+        "created_at": "2026-10-04T13:01:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T14:01:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106731449420304833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1423977680072941568",
+              "start": 3,
+              "username": "Equilibre256"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106731449420304833",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1266
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106314370951373027",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Equilibre256: 🐦 Bird Watching MOD — because Minecraft needs more birds.\n\nMeet the birds of your world!\n🌙 Night Herons\n🐦 Sparrows\n🦜 Budg…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106313875809558528"
+          ]
+        },
+        "author_id": "1423977680072941568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "10043689888",
+              "name": "Minecraft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10043689888",
+              "name": "Minecraft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899619193749511",
+              "name": "Sandbox games"
+            }
+          }
+        ],
+        "conversation_id": "2106314370951373027",
+        "created_at": "2026-10-03T09:24:14.000Z",
+        "display_text_range": [
+          0,
+          271
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T10:24:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106314370951373027"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w8KzrA6Amz",
+              "end": 295,
+              "expanded_url": "https://x.com/Equilibre256/status/2106314370951373027/video/1",
+              "media_key": "13_2106313875809558528",
+              "start": 272,
+              "url": "https://t.co/w8KzrA6Amz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106314370951373027",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2106313875809558528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 467,
+                "start": 457,
+                "tag": "Minecraft"
+              },
+              {
+                "end": 482,
+                "start": 468,
+                "tag": "MinecraftMods"
+              },
+              {
+                "end": 496,
+                "start": 483,
+                "tag": "BirdWatching"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "curseforge.com/minecraft/mc-m…",
+                "end": 431,
+                "expanded_url": "https://www.curseforge.com/minecraft/mc-mods/bird-watching",
+                "start": 408,
+                "url": "https://t.co/AqnSUU3x5Y"
+              },
+              {
+                "display_url": "mcmod.cn/class/28155.ht…",
+                "end": 455,
+                "expanded_url": "https://www.mcmod.cn/class/28155.html",
+                "start": 432,
+                "url": "https://t.co/HNNLMoXsSb"
+              }
+            ]
+          },
+          "text": "🐦 Bird Watching MOD — because Minecraft needs more birds.\n\nMeet the birds of your world!\n🌙 Night Herons\n🐦 Sparrows\n🦜 Budgerigars\n🕊️ Spotted Doves\n🐦 Pigeons\n…and more!\nEvery bird has its own behavior and personality.\n📸 Grab your camera and capture the perfect shot.\n🍞 Feed them and interact with them.\n💩 Or… throw bird poop at each other.\nYes. You read that right.\nWelcome to the world of birds. 🐦\n\nDownload:\nhttps://t.co/AqnSUU3x5Y\nhttps://t.co/HNNLMoXsSb\n\n#Minecraft #MinecraftMods #BirdWatching"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3790,
+          "impression_count": 245053,
+          "like_count": 10404,
+          "quote_count": 200,
+          "reply_count": 30,
+          "retweet_count": 1266
+        },
+        "reply_settings": "everyone",
+        "text": "🐦 Bird Watching MOD — because Minecraft needs more birds.\n\nMeet the birds of your world!\n🌙 Night Herons\n🐦 Sparrows\n🦜 Budgerigars\n🕊️ Spotted Doves\n🐦 Pigeons\n…and more!\nEvery bird has its own behavior and personality.\n📸 Grab your camera and capture the perfect shot.\n🍞 Feed https://t.co/w8KzrA6Amz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2106731449420304833",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2038,
+          "following_count": 2386,
+          "like_count": 139702,
+          "listed_count": 6,
+          "media_count": 693,
+          "tweet_count": 12255
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-07T12:01:59.000Z",
+        "description": "A group of animators who create models using Blockbench.\n万物皆可娘化！\nPatre:https://t.co/TyLOkvTbmV\nmcmodels:https://t.co/Q2ynBjoqAv",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "patreon.com/c/u94643123/po…",
+                "end": 94,
+                "expanded_url": "https://www.patreon.com/c/u94643123/posts",
+                "start": 71,
+                "url": "https://t.co/TyLOkvTbmV"
+              },
+              {
+                "display_url": "mcmodels.net/vendors/307",
+                "end": 127,
+                "expanded_url": "https://mcmodels.net/vendors/307",
+                "start": 104,
+                "url": "https://t.co/Q2ynBjoqAv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/400235810",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/400235810",
+                "start": 0,
+                "url": "https://t.co/rk1n6ulpHt"
+              }
+            ]
+          }
+        },
+        "id": "1423977680072941568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106704027040059650",
+        "name": "Dokimobs",
+        "pinned_tweet_id": "2018208209933353001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1423977680072941568/1746097330",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096146501177344000/v29KZEAw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6023,
+          "following_count": 92,
+          "like_count": 1405,
+          "listed_count": 14,
+          "media_count": 238,
+          "tweet_count": 456
+        },
+        "url": "https://t.co/rk1n6ulpHt",
+        "username": "Equilibre256",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

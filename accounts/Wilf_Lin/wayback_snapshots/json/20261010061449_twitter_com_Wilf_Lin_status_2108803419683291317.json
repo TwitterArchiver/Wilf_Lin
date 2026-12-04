@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2108741720242553216",
+    "created_at": "2026-10-10T06:14:49.000Z",
+    "display_text_range": [
+      12,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T07:14:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108803419683291317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "7755562",
+          "start": 0,
+          "username": "blackanger"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108803419683291317",
+    "in_reply_to_user_id": "7755562",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108741720242553216",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "verified",
+    "text": "@blackanger emmm，我上周让claude指挥多个codex编写一个安卓应用的时候他已经在使用这个方式调度设备占用了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2108741720242553216",
+        "created_at": "2026-10-10T06:14:49.000Z",
+        "display_text_range": [
+          12,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:14:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108803419683291317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "7755562",
+              "start": 0,
+              "username": "blackanger"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108803419683291317",
+        "in_reply_to_user_id": "7755562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108741720242553216",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "verified",
+        "text": "@blackanger emmm，我上周让claude指挥多个codex编写一个安卓应用的时候他已经在使用这个方式调度设备占用了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "7755562",
+        "conversation_id": "2108741720242553216",
+        "created_at": "2026-10-10T02:09:39.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T03:09:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108741720242553216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rustaceans_rs/…",
+              "end": 191,
+              "expanded_url": "https://twitter.com/rustaceans_rs/status/2108679551958073743",
+              "start": 168,
+              "url": "https://t.co/svIwqSULA1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108741720242553216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "看到 RwLock，昨天晚上我的直播分享提到 Codex 里也用到 Rwlock ，但是十分奇技淫巧。。。\n\nCodex 用 `Rwlock<()>`，一个空读写锁，不包含任何数据。 它的作用是在并发 toolcall 的时候去调度工具权限：\n\n只读类工具就获取读锁；独占类工具就获取写锁。这样可以保证工具并发调用安全性。\n\n这种技巧应该是人类优化过的，或者我低估大模型了。\n\n单纯作为这样的权限调度， Rwlock 性能应该没有啥影响。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1857,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108679551958073743",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "verified",
+        "text": "看到 RwLock，昨天晚上我的直播分享提到 Codex 里也用到 Rwlock ，但是十分奇技淫巧。。。\n\nCodex 用 `Rwlock&lt;()&gt;`，一个空读写锁，不包含任何数据。 它的作用是在并发 toolcall 的时候去调度工具权限：\n\n只读类工具就获取读锁；独占类工具就获取写锁。这样可以保证工具并发调用安全性。 https://t.co/svIwqSULA1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2108803419683291317",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2107,
+          "following_count": 2423,
+          "like_count": 144302,
+          "listed_count": 6,
+          "media_count": 730,
+          "tweet_count": 12647
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-07-27T07:35:57.000Z",
+        "description": "明亮而狂野，盲目而绚烂\nSlow down. Have fun. Live well.\nINTJ-A. No ism.\nLifelong Programmer and Writer.\nStudy in Public, Building in Public.\n\n🦀 保命",
+        "id": "7755562",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2108802929222418727",
+        "name": "AlexZ 🦀",
+        "pinned_tweet_id": "2106257961186394429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/7755562/1685869222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1588061971714256896/Rwi_kcm7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20904,
+          "following_count": 1865,
+          "like_count": 37078,
+          "listed_count": 327,
+          "media_count": 3707,
+          "tweet_count": 32067
+        },
+        "url": "",
+        "username": "blackanger",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

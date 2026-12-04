@@ -1,0 +1,508 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597218340864",
+          "name": "Video Games - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10046838569",
+          "name": "Reddit"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1232794749968379905",
+          "name": "Micro-Star International (MSI)"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10046838569",
+          "name": "Reddit"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      }
+    ],
+    "conversation_id": "2118977726136918144",
+    "created_at": "2026-11-07T08:03:53.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T09:03:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118977726136918144"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/IntCyberDigest…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/IntCyberDigest/status/2118969200945340806",
+          "start": 14,
+          "url": "https://t.co/QoL1Et9u4I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118977726136918144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118969200945340806",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "插硬盘的方式看得我心脏骤停 https://t.co/QoL1Et9u4I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1700,
+        "media_key": "3_2118831762453237761",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWeaQwvXEAE41E0.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1700,
+        "media_key": "3_2118831806124355584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWeaTTbXcAAfYgh.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10046838569",
+              "name": "Reddit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1232794749968379905",
+              "name": "Micro-Star International (MSI)"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10046838569",
+              "name": "Reddit"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2118977726136918144",
+        "created_at": "2026-11-07T08:03:53.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:03:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118977726136918144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/IntCyberDigest…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/IntCyberDigest/status/2118969200945340806",
+              "start": 14,
+              "url": "https://t.co/QoL1Et9u4I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118977726136918144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118969200945340806",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "插硬盘的方式看得我心脏骤停 https://t.co/QoL1Et9u4I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118831762453237761",
+            "3_2118831806124355584"
+          ]
+        },
+        "author_id": "1831435289341894656",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10046838569",
+              "name": "Reddit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1232794749968379905",
+              "name": "Micro-Star International (MSI)"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10046838569",
+              "name": "Reddit"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2118969200945340806",
+        "created_at": "2026-11-07T07:30:00.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118969200945340806"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XRdfXg8onG",
+              "end": 158,
+              "expanded_url": "https://x.com/IntCyberDigest/status/2118969200945340806/photo/1",
+              "media_key": "3_2118831762453237761",
+              "start": 135,
+              "url": "https://t.co/XRdfXg8onG"
+            },
+            {
+              "display_url": "pic.x.com/XRdfXg8onG",
+              "end": 158,
+              "expanded_url": "https://x.com/IntCyberDigest/status/2118969200945340806/photo/1",
+              "media_key": "3_2118831806124355584",
+              "start": 135,
+              "url": "https://t.co/XRdfXg8onG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118969200945340806",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118831762453237761"
+          },
+          {
+            "media_key": "3_2118831806124355584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4658,
+          "like_count": 43,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "A Redditor ripped the motherboard out of an old MSI laptop, stuck it bare on a wall and now runs their lights, AC and curtains off it. https://t.co/XRdfXg8onG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2118977726136918144",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2226,
+          "following_count": 2547,
+          "like_count": 164750,
+          "listed_count": 7,
+          "media_count": 805,
+          "tweet_count": 13640
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-04T20:53:04.000Z",
+        "description": "Independent reporting on cybersecurity, tech, AI & digital policy.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "internationalcyberdigest.com",
+                "end": 23,
+                "expanded_url": "https://www.internationalcyberdigest.com/",
+                "start": 0,
+                "url": "https://t.co/CXYUkPuF60"
+              }
+            ]
+          }
+        },
+        "id": "1831435289341894656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118969201373151329",
+        "name": "International Cyber Digest",
+        "pinned_tweet_id": "2118354675942428860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1831435289341894656/1759952865",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1831435438562615296/imkSFey2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274900,
+          "following_count": 267,
+          "like_count": 10138,
+          "listed_count": 1344,
+          "media_count": 4833,
+          "tweet_count": 10902
+        },
+        "url": "https://t.co/CXYUkPuF60",
+        "username": "IntCyberDigest",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

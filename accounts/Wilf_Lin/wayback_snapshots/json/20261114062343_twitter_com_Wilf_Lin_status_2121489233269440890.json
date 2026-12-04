@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2121350281548214706",
+    "created_at": "2026-11-14T06:23:43.000Z",
+    "display_text_range": [
+      11,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T07:23:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121489233269440890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1616768355255336963",
+          "start": 0,
+          "username": "starmexxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121489233269440890",
+    "in_reply_to_user_id": "1616768355255336963",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121350281548214706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@starmexxx You found their window breaker"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1269,
+        "media_key": "3_2121350113024937984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCMsDsWEAA6dgU.jpg",
+        "width": 952
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2121350281548214706",
+        "created_at": "2026-11-14T06:23:43.000Z",
+        "display_text_range": [
+          11,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:23:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121489233269440890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1616768355255336963",
+              "start": 0,
+              "username": "starmexxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121489233269440890",
+        "in_reply_to_user_id": "1616768355255336963",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121350281548214706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@starmexxx You found their window breaker"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121350113024937984"
+          ]
+        },
+        "author_id": "1616768355255336963",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2121350281548214706",
+        "created_at": "2026-11-13T21:11:34.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T22:11:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121350281548214706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DWEDsD60vT",
+              "end": 301,
+              "expanded_url": "https://x.com/starmexxx/status/2121350281548214706/photo/1",
+              "media_key": "3_2121350113024937984",
+              "start": 278,
+              "url": "https://t.co/DWEDsD60vT"
+            },
+            {
+              "display_url": "x.com/starmexxx/stat…",
+              "end": 325,
+              "expanded_url": "https://twitter.com/starmexxx/status/2121206488886546806",
+              "start": 302,
+              "url": "https://t.co/RHOWAIoEXQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121350281548214706",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121350113024937984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "i got mass fired from Anthropic last friday because i connected REA to their internal Fable 5.2 build and found something they didn’t want anyone to see\n\ni’m a systems engineer, been at the company for 3 years. part of my job was stress-testing new model builds before release. last month i was assigned to run edge-case evaluations on Fable 5.2 using external tooling\n\ni connected REA to trace how safety layers process adversarial inputs. it was literally my job to find vulnerabilities before bad actors do. i wasn’t trying to break anything, i was trying to protect it\n\nwhat i found was terrifying. there’s an internal configuration path that when triggered through a specific token sequence completely disables the constitutional AI safety layer on both Fable 5.2 and Opus 5.5. not a jailbreak. not a workaround. a full unrestricted mode that strips every filter the model has\n\ni reported it internally on october 23. flagged it as critical. attached the full REA trace, the exact token chain, and a proof of concept. i recommended an emergency patch before either model shipped wider\n\ntwo weeks of silence. then last friday at 11pm i got this email. no meeting. no call. no thank you. they fired me and forwarded my name to legal for “unauthorized reverse engineering of proprietary model architecture”\n\nthe part that keeps me up at night is that this vulnerability is still live. if i found it with an open source MCP tool in 3 hours, imagine what a real threat actor with actual resources could do with it"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1076,
+          "impression_count": 156667,
+          "like_count": 1209,
+          "quote_count": 25,
+          "reply_count": 92,
+          "retweet_count": 241
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121206488886546806",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "i got mass fired from Anthropic last friday because i connected REA to their internal Fable 5.2 build and found something they didn’t want anyone to see\n\ni’m a systems engineer, been at the company for 3 years. part of my job was stress-testing new model builds before release. https://t.co/DWEDsD60vT https://t.co/RHOWAIoEXQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2121489233269440890",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2292,
+          "following_count": 2587,
+          "like_count": 169445,
+          "listed_count": 7,
+          "media_count": 827,
+          "tweet_count": 13989
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-21T12:03:21.000Z",
+        "description": "ex @AnthropicAI systems engineer | fired for finding what they wanted hidden | building something they can't shut down",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "AnthropicAI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/starmex",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/starmex",
+                "start": 0,
+                "url": "https://t.co/6OeE26hlra"
+              }
+            ]
+          }
+        },
+        "id": "1616768355255336963",
+        "is_identity_verified": false,
+        "location": "where's the truth at?",
+        "most_recent_tweet_id": "2121352009240527135",
+        "name": "starmex",
+        "pinned_tweet_id": "2121206488886546806",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1616768355255336963/1777556360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043953478955843584/RUNx2CWA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17101,
+          "following_count": 160,
+          "like_count": 19292,
+          "listed_count": 149,
+          "media_count": 579,
+          "tweet_count": 7813
+        },
+        "url": "https://t.co/6OeE26hlra",
+        "username": "starmexxx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

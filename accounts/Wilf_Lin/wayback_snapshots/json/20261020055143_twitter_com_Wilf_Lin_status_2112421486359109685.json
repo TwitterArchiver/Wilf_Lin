@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      }
+    ],
+    "conversation_id": "2112421486359109685",
+    "created_at": "2026-10-20T05:51:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T06:51:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112421486359109685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1929653016032083968",
+          "start": 3,
+          "username": "SiliconForested"
+        },
+        {
+          "end": 36,
+          "id": "1413994775267643396",
+          "start": 21,
+          "username": "LundukeJournal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112421486359109685",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112379330148102621",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SiliconForested: @LundukeJournal there is no doubt in my mind that 100% of all linux kernel contributions will be AI within a year's ti…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2112421486359109685",
+        "created_at": "2026-10-20T05:51:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:51:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112421486359109685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1929653016032083968",
+              "start": 3,
+              "username": "SiliconForested"
+            },
+            {
+              "end": 36,
+              "id": "1413994775267643396",
+              "start": 21,
+              "username": "LundukeJournal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112421486359109685",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112379330148102621",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SiliconForested: @LundukeJournal there is no doubt in my mind that 100% of all linux kernel contributions will be AI within a year's ti…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929653016032083968",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2112377196048273497",
+        "created_at": "2026-10-20T03:04:13.000Z",
+        "display_text_range": [
+          16,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T04:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112379330148102621"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1413994775267643396",
+              "start": 0,
+              "username": "LundukeJournal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112379330148102621",
+        "in_reply_to_user_id": "1413994775267643396",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 424,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112377196048273497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LundukeJournal there is no doubt in my mind that 100% of all linux kernel contributions will be AI within a year's time"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2112421486359109685",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2169,
+          "following_count": 2470,
+          "like_count": 153351,
+          "listed_count": 6,
+          "media_count": 762,
+          "tweet_count": 13058
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-02T21:35:44.000Z",
+        "description": "Father, Software Engineer, Omarchy M Team",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/iconidentify",
+                "end": 23,
+                "expanded_url": "https://github.com/iconidentify",
+                "start": 0,
+                "url": "https://t.co/0WmwhI6u6p"
+              }
+            ]
+          }
+        },
+        "id": "1929653016032083968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112379330148102621",
+        "name": "Chris Kearney",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929653016032083968/1788557418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095971587359141888/Q6Pm_wQh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2066,
+          "following_count": 341,
+          "like_count": 8597,
+          "listed_count": 23,
+          "media_count": 583,
+          "tweet_count": 2787
+        },
+        "url": "https://t.co/0WmwhI6u6p",
+        "username": "SiliconForested",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-10T22:55:35.000Z",
+        "description": "Tech Journalism with zero ads, & zero Big Tech influence.  We cover the Big Tech stories that other publications are afraid to touch.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lunduke.com",
+                "end": 23,
+                "expanded_url": "https://lunduke.com/",
+                "start": 0,
+                "url": "https://t.co/mF63OK7BTn"
+              }
+            ]
+          }
+        },
+        "id": "1413994775267643396",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112395822444786007",
+        "name": "The Lunduke Journal",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1413994775267643396/1714373199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784836672175120384/XH6pIfYL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39135,
+          "following_count": 679,
+          "like_count": 48197,
+          "listed_count": 310,
+          "media_count": 3948,
+          "tweet_count": 9974
+        },
+        "url": "https://t.co/mF63OK7BTn",
+        "username": "LundukeJournal",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

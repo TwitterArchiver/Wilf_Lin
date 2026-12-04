@@ -1,0 +1,633 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Video Game Publisher",
+          "id": "1070028312276127746",
+          "name": "Game development"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1492285276420333568",
+          "name": "3D modeling"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "id": "1462809848437870592",
+          "name": "3D Modeling Software"
+        }
+      }
+    ],
+    "conversation_id": "2111397269194863015",
+    "created_at": "2026-10-17T10:01:51.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:01:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111397269194863015"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/deepseek_ai/st…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/deepseek_ai/status/2111375646223933650",
+          "start": 14,
+          "url": "https://t.co/NzU0FfWChP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111397269194863015",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111375646223933650",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我看到了一个，不黑暗的未来 https://t.co/NzU0FfWChP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 206,
+        "media_key": "16_2111374536189067264",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HU0b9EFawAA1w0R.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HU0b9EFawAA1w0R.mp4"
+          }
+        ],
+        "width": 480
+      },
+      {
+        "height": 270,
+        "media_key": "16_2111374546393780225",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HU0b9qGaUAE7J3j.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HU0b9qGaUAE7J3j.mp4"
+          }
+        ],
+        "width": 480
+      },
+      {
+        "height": 270,
+        "media_key": "16_2111374557580075008",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HU0b-TxboAA9W_E.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HU0b-TxboAA9W_E.mp4"
+          }
+        ],
+        "width": 480
+      },
+      {
+        "height": 270,
+        "media_key": "16_2111374568615247872",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HU0b-84bAAAloEF.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HU0b-84bAAAloEF.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1492285276420333568",
+              "name": "3D modeling"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1462809848437870592",
+              "name": "3D Modeling Software"
+            }
+          }
+        ],
+        "conversation_id": "2111397269194863015",
+        "created_at": "2026-10-17T10:01:51.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:01:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111397269194863015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/deepseek_ai/st…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/deepseek_ai/status/2111375646223933650",
+              "start": 14,
+              "url": "https://t.co/NzU0FfWChP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111397269194863015",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111375646223933650",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我看到了一个，不黑暗的未来 https://t.co/NzU0FfWChP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2111374536189067264",
+            "16_2111374546393780225",
+            "16_2111374557580075008",
+            "16_2111374568615247872"
+          ]
+        },
+        "author_id": "1714580962569588736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1884286926779191296",
+              "name": "DeepSeek"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1492285276420333568",
+              "name": "3D modeling"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1462809848437870592",
+              "name": "3D Modeling Software"
+            }
+          }
+        ],
+        "conversation_id": "2111375640717033777",
+        "created_at": "2026-10-17T08:35:56.000Z",
+        "display_text_range": [
+          0,
+          213
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:35:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111375646223933650"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y5t4oGwq1x",
+              "end": 237,
+              "expanded_url": "https://x.com/deepseek_ai/status/2111375646223933650/photo/1",
+              "media_key": "16_2111374536189067264",
+              "start": 214,
+              "url": "https://t.co/Y5t4oGwq1x"
+            },
+            {
+              "display_url": "pic.x.com/Y5t4oGwq1x",
+              "end": 237,
+              "expanded_url": "https://x.com/deepseek_ai/status/2111375646223933650/photo/1",
+              "media_key": "16_2111374546393780225",
+              "start": 214,
+              "url": "https://t.co/Y5t4oGwq1x"
+            },
+            {
+              "display_url": "pic.x.com/Y5t4oGwq1x",
+              "end": 237,
+              "expanded_url": "https://x.com/deepseek_ai/status/2111375646223933650/photo/1",
+              "media_key": "16_2111374557580075008",
+              "start": 214,
+              "url": "https://t.co/Y5t4oGwq1x"
+            },
+            {
+              "display_url": "pic.x.com/Y5t4oGwq1x",
+              "end": 237,
+              "expanded_url": "https://x.com/deepseek_ai/status/2111375646223933650/photo/1",
+              "media_key": "16_2111374568615247872",
+              "start": 214,
+              "url": "https://t.co/Y5t4oGwq1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111375646223933650",
+        "in_reply_to_user_id": "1714580962569588736",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2111374536189067264"
+          },
+          {
+            "media_key": "16_2111374546393780225"
+          },
+          {
+            "media_key": "16_2111374557580075008"
+          },
+          {
+            "media_key": "16_2111374568615247872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🎮 Build complete projects from scratch\n\nDeepSeek-V4.1-Flash-1017 uses reinforcement learning with self-feedback to improve end-to-end project development—from game creation to 3D modeling.\n\nSee it in action 👇\n\n2/4"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 54674,
+          "like_count": 519,
+          "quote_count": 19,
+          "reply_count": 14,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111375640717033777",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🎮 Build complete projects from scratch\n\nDeepSeek-V4.1-Flash-1017 uses reinforcement learning with self-feedback to improve end-to-end project development—from game creation to 3D modeling.\n\nSee it in action 👇\n\n2/4 https://t.co/Y5t4oGwq1x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2111397269194863015",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2170,
+          "following_count": 2453,
+          "like_count": 150255,
+          "listed_count": 6,
+          "media_count": 754,
+          "tweet_count": 12961
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-18T09:55:45.000Z",
+        "description": "Unravel the mystery of AGI with curiosity. Answer the essential question with long-termism.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "deepseek.com",
+                "end": 23,
+                "expanded_url": "https://www.deepseek.com/",
+                "start": 0,
+                "url": "https://t.co/Un4k2rqn4o"
+              }
+            ]
+          }
+        },
+        "id": "1714580962569588736",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111375653069259247",
+        "name": "DeepSeek",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714580962569588736/1698208997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1144784,
+          "following_count": 1,
+          "like_count": 32,
+          "listed_count": 5822,
+          "media_count": 117,
+          "tweet_count": 188
+        },
+        "url": "https://t.co/Un4k2rqn4o",
+        "username": "deepseek_ai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

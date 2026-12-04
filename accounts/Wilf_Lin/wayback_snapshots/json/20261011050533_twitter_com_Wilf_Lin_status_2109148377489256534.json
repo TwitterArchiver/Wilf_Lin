@@ -1,0 +1,547 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series.\n\nThe Video Game domain query only tracks conversation about the game series whereas the Multimedia Franchise query contains all Persona conversation.",
+          "id": "854954654546907136",
+          "name": "Persona"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series.\n\nThe Video Game domain query only tracks conversation about the game series whereas the Multimedia Franchise query contains all Persona conversation.",
+          "id": "854954654546907136",
+          "name": "Persona"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197907410582532096",
+          "name": "Roleplaying games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898900390707204",
+          "name": "JRPGs"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      }
+    ],
+    "conversation_id": "2109148377489256534",
+    "created_at": "2026-10-11T05:05:33.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T06:05:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109148377489256534"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wilf_lin/statu…",
+          "end": 168,
+          "expanded_url": "https://twitter.com/wilf_lin/status/2109140045596868811",
+          "start": 145,
+          "url": "https://t.co/ulx8DX8V64"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109148377489256534",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "记录一下我与这块屏幕，Hyprland，以及chrome搏斗的过程\n\n首先我直接在屏幕配置中启用了P3 10bit HDR\n然后发现所有chromium base的app都很暗\n\n查询后发现chrome依赖一个系统提供的sdr亮度基准来确定其SDR下的亮度，而hyprland不提供此项目\n\n再次查询发现有一个commiy解决了此问题，遂将其拉下，炼化为插件安装，设置chrome sdr基准为与系统一致的203nit\n\n随后chrome正常了不少，但是我发现chrome的203nit基准比桌面的暗，研究后发现是hyprland的亮度映射将chrome的亮度又压低了一次，增加针对chrome/electron的配置后解决\n\n下一个问题是在当前设置下，即使亮度100%，sdr内容也只能达到基准亮度而不能发挥面板全部性能，于是又改亮度调节逻辑，目前为\n\n0-9：线性映射面板亮度0-9nit\n10-70：对数曲线映射面板亮度11-max\n71-100：线性映射SDR基准从145/203到400\n\n效果相当不错，P3/HDR/亮度调节均正常工作\n\n下一个问题是firefox不支持 HDR，但这不是我能解决的"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109140045596868811",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "记录一下我与这块屏幕，Hyprland，以及chrome搏斗的过程\n\n首先我直接在屏幕配置中启用了P3 10bit HDR\n然后发现所有chromium base的app都很暗\n\n查询后发现chrome依赖一个系统提供的sdr亮度基准来确定其SDR下的亮度，而hyprland不提供此项目 https://t.co/ulx8DX8V64"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2109140037317124096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUrsHHXYAABX-C.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2109140037308739584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUrsHFXcAA9NmM.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series.\n\nThe Video Game domain query only tracks conversation about the game series whereas the Multimedia Franchise query contains all Persona conversation.",
+              "id": "854954654546907136",
+              "name": "Persona"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series.\n\nThe Video Game domain query only tracks conversation about the game series whereas the Multimedia Franchise query contains all Persona conversation.",
+              "id": "854954654546907136",
+              "name": "Persona"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898900390707204",
+              "name": "JRPGs"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2109148377489256534",
+        "created_at": "2026-10-11T05:05:33.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:05:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109148377489256534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wilf_lin/statu…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/wilf_lin/status/2109140045596868811",
+              "start": 145,
+              "url": "https://t.co/ulx8DX8V64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109148377489256534",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "记录一下我与这块屏幕，Hyprland，以及chrome搏斗的过程\n\n首先我直接在屏幕配置中启用了P3 10bit HDR\n然后发现所有chromium base的app都很暗\n\n查询后发现chrome依赖一个系统提供的sdr亮度基准来确定其SDR下的亮度，而hyprland不提供此项目\n\n再次查询发现有一个commiy解决了此问题，遂将其拉下，炼化为插件安装，设置chrome sdr基准为与系统一致的203nit\n\n随后chrome正常了不少，但是我发现chrome的203nit基准比桌面的暗，研究后发现是hyprland的亮度映射将chrome的亮度又压低了一次，增加针对chrome/electron的配置后解决\n\n下一个问题是在当前设置下，即使亮度100%，sdr内容也只能达到基准亮度而不能发挥面板全部性能，于是又改亮度调节逻辑，目前为\n\n0-9：线性映射面板亮度0-9nit\n10-70：对数曲线映射面板亮度11-max\n71-100：线性映射SDR基准从145/203到400\n\n效果相当不错，P3/HDR/亮度调节均正常工作\n\n下一个问题是firefox不支持 HDR，但这不是我能解决的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109140045596868811",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "记录一下我与这块屏幕，Hyprland，以及chrome搏斗的过程\n\n首先我直接在屏幕配置中启用了P3 10bit HDR\n然后发现所有chromium base的app都很暗\n\n查询后发现chrome依赖一个系统提供的sdr亮度基准来确定其SDR下的亮度，而hyprland不提供此项目 https://t.co/ulx8DX8V64"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109140037317124096",
+            "3_2109140037308739584"
+          ]
+        },
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2109140045596868811",
+        "created_at": "2026-10-11T04:32:27.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:32:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109140045596868811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1ed0pNdy94",
+              "end": 47,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2109140045596868811/photo/1",
+              "media_key": "3_2109140037317124096",
+              "start": 24,
+              "url": "https://t.co/1ed0pNdy94"
+            },
+            {
+              "display_url": "pic.x.com/1ed0pNdy94",
+              "end": 47,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2109140045596868811/photo/1",
+              "media_key": "3_2109140037308739584",
+              "start": 24,
+              "url": "https://t.co/1ed0pNdy94"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109140045596868811",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109140037317124096"
+          },
+          {
+            "media_key": "3_2109140037308739584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 213,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "HDR!\nLinux+chrome下跑起来了！ https://t.co/1ed0pNdy94"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2109148377489256534",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2130,
+          "following_count": 2429,
+          "like_count": 144871,
+          "listed_count": 6,
+          "media_count": 736,
+          "tweet_count": 12697
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      }
+    ],
+    "conversation_id": "2113140821973164116",
+    "created_at": "2026-10-22T05:30:06.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T06:30:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113140821973164116"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "105092655",
+          "start": 3,
+          "username": "ManishEarth"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Style guides for Google-originated open-source projects",
+          "display_url": "google.github.io/styleguide/rus…",
+          "end": 100,
+          "expanded_url": "https://google.github.io/styleguide/rustguide.html",
+          "start": 77,
+          "status": 200,
+          "title": "Rust Style Guide",
+          "unwound_url": "https://google.github.io/styleguide/rustguide.html",
+          "url": "https://t.co/t4C1J42DdW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113140821973164116",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 91
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112953407472562244",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ManishEarth: The Rust style guide used by Google has been open sourced!\n\nhttps://t.co/t4C1J42DdW"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2113140821973164116",
+        "created_at": "2026-10-22T05:30:06.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:30:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113140821973164116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "105092655",
+              "start": 3,
+              "username": "ManishEarth"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Style guides for Google-originated open-source projects",
+              "display_url": "google.github.io/styleguide/rus…",
+              "end": 100,
+              "expanded_url": "https://google.github.io/styleguide/rustguide.html",
+              "start": 77,
+              "status": 200,
+              "title": "Rust Style Guide",
+              "unwound_url": "https://google.github.io/styleguide/rustguide.html",
+              "url": "https://t.co/t4C1J42DdW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113140821973164116",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112953407472562244",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ManishEarth: The Rust style guide used by Google has been open sourced!\n\nhttps://t.co/t4C1J42DdW"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "105092655",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2112953407472562244",
+        "created_at": "2026-10-21T17:05:23.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T18:05:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112953407472562244"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Style guides for Google-originated open-source projects",
+              "display_url": "google.github.io/styleguide/rus…",
+              "end": 83,
+              "expanded_url": "https://google.github.io/styleguide/rustguide.html",
+              "start": 60,
+              "status": 200,
+              "title": "Rust Style Guide",
+              "unwound_url": "https://google.github.io/styleguide/rustguide.html",
+              "url": "https://t.co/t4C1J42DdW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112953407472562244",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 611,
+          "impression_count": 31480,
+          "like_count": 635,
+          "quote_count": 7,
+          "reply_count": 4,
+          "retweet_count": 91
+        },
+        "reply_settings": "everyone",
+        "text": "The Rust style guide used by Google has been open sourced!\n\nhttps://t.co/t4C1J42DdW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2113140821973164116",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2175,
+          "following_count": 2484,
+          "like_count": 154728,
+          "listed_count": 6,
+          "media_count": 767,
+          "tweet_count": 13168
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-01-15T10:09:25.000Z",
+        "description": "territory mapper. \n\n💉did @ca_covid . 🗣️ likes languages. 📜 @unicode stuff. helped make @rustlang. ✈️ Repatriate/ABCD. 👨‍🔬 Formerly physics. he/him",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "ca_covid"
+              },
+              {
+                "end": 67,
+                "start": 59,
+                "username": "unicode"
+              },
+              {
+                "end": 96,
+                "start": 87,
+                "username": "rustlang"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "manishearth.github.io",
+                "end": 23,
+                "expanded_url": "http://manishearth.github.io",
+                "start": 0,
+                "url": "https://t.co/HRzM1tSMQ0"
+              }
+            ]
+          }
+        },
+        "id": "105092655",
+        "is_identity_verified": false,
+        "location": "Berkeley, CA",
+        "most_recent_tweet_id": "2113137159200997731",
+        "name": "Manish",
+        "pinned_tweet_id": "1860965577780826310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/105092655/1592188596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2902505817/5ff15a47a60ae0b71fcf1529e9e676f8_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15026,
+          "following_count": 647,
+          "like_count": 268091,
+          "listed_count": 258,
+          "media_count": 4212,
+          "tweet_count": 83553
+        },
+        "url": "https://t.co/HRzM1tSMQ0",
+        "username": "ManishEarth",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

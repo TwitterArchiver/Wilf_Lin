@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2122421235779039518",
+    "created_at": "2026-11-17T10:39:48.000Z",
+    "display_text_range": [
+      9,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:39:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122640842670129343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1635049512682094598",
+          "start": 0,
+          "username": "0xpwnie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122640842670129343",
+    "in_reply_to_user_id": "1635049512682094598",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122421235779039518",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0xpwnie So we can jailbreak A windows now？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2122421235779039518",
+        "created_at": "2026-11-17T10:39:48.000Z",
+        "display_text_range": [
+          9,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:39:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122640842670129343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1635049512682094598",
+              "start": 0,
+              "username": "0xpwnie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122640842670129343",
+        "in_reply_to_user_id": "1635049512682094598",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122421235779039518",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xpwnie So we can jailbreak A windows now？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1635049512682094598",
+        "conversation_id": "2122421235779039518",
+        "created_at": "2026-11-16T20:07:09.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T21:07:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122421235779039518"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122421235779039518",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Researchers(Mark Ermolov, Dmitry Sklyarov, and Maxim Goryachy (from Positive Technologies)) found two undocumented x86 instructions, udbgrd and udbgwr, that can read and write microarchitectural data directly. \n\nThey enable access to the microcode patch RAM and match-and-patch structures inside the CPU. UDBGWR is capable of modifying MSRAM and updating match-and-patch entries that override target instructions. Intel has never documented these instructions but they're callable from user space and they give direct write access to the CPU's microcode storage."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 591,
+          "impression_count": 65136,
+          "like_count": 1222,
+          "quote_count": 22,
+          "reply_count": 43,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "Researchers(Mark Ermolov, Dmitry Sklyarov, and Maxim Goryachy (from Positive Technologies)) found two undocumented x86 instructions, udbgrd and udbgwr, that can read and write microarchitectural data directly. \n\nThey enable access to the microcode patch RAM and match-and-patch"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2122640842670129343",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2302,
+          "following_count": 2598,
+          "like_count": 171262,
+          "listed_count": 6,
+          "media_count": 832,
+          "tweet_count": 14117
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-12T22:47:49.000Z",
+        "description": "low-level like underground like under-the-hood.",
+        "id": "1635049512682094598",
+        "is_identity_verified": false,
+        "location": "Hueco Mundo",
+        "most_recent_tweet_id": "2122569780443930634",
+        "name": "𝕣4𝕪_𝕡3𝕟𝕓3𝕣",
+        "pinned_tweet_id": "2056401654501568910",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1635049512682094598/1776556852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107160295143559169/Rm7-Re2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6602,
+          "following_count": 858,
+          "like_count": 107354,
+          "listed_count": 37,
+          "media_count": 990,
+          "tweet_count": 15037
+        },
+        "url": "",
+        "username": "0xpwnie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

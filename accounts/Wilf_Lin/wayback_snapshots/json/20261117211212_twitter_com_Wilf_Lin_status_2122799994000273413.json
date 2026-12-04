@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122799989881532416"
+      ]
+    },
+    "author_id": "1554803647909097472",
+    "conversation_id": "2122697086655516718",
+    "created_at": "2026-11-17T21:12:12.000Z",
+    "display_text_range": [
+      7,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T22:12:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122799994000273413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2014278794920787968",
+          "start": 0,
+          "username": "0froQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ntbStDKfGd",
+          "end": 43,
+          "expanded_url": "https://x.com/Wilf_Lin/status/2122799994000273413/photo/1",
+          "media_key": "3_2122799989881532416",
+          "start": 20,
+          "url": "https://t.co/ntbStDKfGd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122799994000273413",
+    "in_reply_to_user_id": "2014278794920787968",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122799989881532416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122697086655516718",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0froQ 自动运维系统,你值得拥有 https://t.co/ntbStDKfGd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122799989881532416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXWzV_4XcAAkquE.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122799989881532416"
+          ]
+        },
+        "author_id": "1554803647909097472",
+        "conversation_id": "2122697086655516718",
+        "created_at": "2026-11-17T21:12:12.000Z",
+        "display_text_range": [
+          7,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T22:12:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122799994000273413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2014278794920787968",
+              "start": 0,
+              "username": "0froQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ntbStDKfGd",
+              "end": 43,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2122799994000273413/photo/1",
+              "media_key": "3_2122799989881532416",
+              "start": 20,
+              "url": "https://t.co/ntbStDKfGd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122799994000273413",
+        "in_reply_to_user_id": "2014278794920787968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122799989881532416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122697086655516718",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0froQ 自动运维系统,你值得拥有 https://t.co/ntbStDKfGd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2014278794920787968",
+        "conversation_id": "2122697086655516718",
+        "created_at": "2026-11-17T14:23:17.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:23:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122697086655516718"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122697086655516718",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Recently I’ve started learning to review some PRs, which I actually never did before. And one important thing I’ve experienced is that reviewing a PR indeed takes significantly much much more more effort than opening one.\n\nI mean, those PRs I’ve reviewed and am now reviewing have all been great contributions. But even when the implementation is already so well done, there are still edge cases, compatibility concerns, and various details that need further discussion and consideration.\n\nIt really makes you wonder how much extra burden all the AI slop puts on reviewers."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 209,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Recently I’ve started learning to review some PRs, which I actually never did before. And one important thing I’ve experienced is that reviewing a PR indeed takes significantly much much more more effort than opening one.\n\nI mean, those PRs I’ve reviewed and am now reviewing have"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2122799994000273413",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2302,
+          "following_count": 2595,
+          "like_count": 171407,
+          "listed_count": 5,
+          "media_count": 833,
+          "tweet_count": 14126
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-22T10:07:53.000Z",
+        "description": "❐ CN/EN · he/they-ish · bipolar I\ncore @deploytovoid · x18n\n\nopen sourcer. I build things that feel good to use.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 39,
+                "username": "deploytovoid"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "froq.me",
+                "end": 23,
+                "expanded_url": "http://froq.me",
+                "start": 0,
+                "url": "https://t.co/2pB3biOypn"
+              }
+            ]
+          }
+        },
+        "id": "2014278794920787968",
+        "is_identity_verified": false,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2122756329555267635",
+        "name": "froQ 蛙",
+        "pinned_tweet_id": "2105527420237520996",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2014278794920787968/1787211869",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089973510374649856/05ZzQVwR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 412,
+          "like_count": 7676,
+          "listed_count": 0,
+          "media_count": 234,
+          "tweet_count": 1845
+        },
+        "url": "https://t.co/2pB3biOypn",
+        "username": "0froQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2122963519448461685",
+    "created_at": "2026-11-18T09:57:12.000Z",
+    "display_text_range": [
+      9,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:57:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122992512419979536"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1486017329662423044",
+          "start": 0,
+          "username": "mylifcc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122992512419979536",
+    "in_reply_to_user_id": "1486017329662423044",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122963519448461685",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mylifcc 62tps的填充？ 62？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 675,
+        "media_key": "3_2122511002088701952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSsgsdbAAATIfC.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2122963519448461685",
+        "created_at": "2026-11-18T09:57:12.000Z",
+        "display_text_range": [
+          9,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:57:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122992512419979536"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1486017329662423044",
+              "start": 0,
+              "username": "mylifcc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122992512419979536",
+        "in_reply_to_user_id": "1486017329662423044",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122963519448461685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mylifcc 62tps的填充？ 62？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122511002088701952"
+          ]
+        },
+        "author_id": "1486017329662423044",
+        "conversation_id": "2122963519448461685",
+        "created_at": "2026-11-18T08:02:00.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122963519448461685"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dAqlGWs5yt",
+              "end": 136,
+              "expanded_url": "https://x.com/mylifcc/status/2122963519448461685/photo/1",
+              "media_key": "3_2122511002088701952",
+              "start": 113,
+              "url": "https://t.co/dAqlGWs5yt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122963519448461685",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122511002088701952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "玩本地大模型的人都知道稀疏混合专家模型（MoE）有一个极度拧巴的硬件悖论：在逐词生成的解码（Decode）阶段，因为每个 Token 只激活极少数专家，哪怕权重放在系统内存里也能跑得挺快；但一旦在开头喂入几千字的长提示词进入 预填充（Prefill）阶段，由于上下文中几乎所有专家（Experts）都会被同时唤醒，显存装不下的权重必须跨 PCIe 总线反复搬运，首字等待时间瞬间慢如幻灯片。\n\n这周在 r/LocalLLaMA 引发高度关注的开源推理引擎 Betelgeuse，宣布正式攻克了这个困扰小显存玩家一年的 Out-of-Core MoE 预填充瓶颈。\n\n作者展示了一套在平民级旧硬件上的实测数据：仅用一张 RTX 3060 12GB 显卡 配合 16GB 普通系统内存，去跑体积远超显存容量的 DeepSeek V4.1 Flash Q8_XL（1017） 高精度模型。\n\nBetelgeuse 没有沿用传统按 Token 顺序触发专家加载的笨办法，而是通过按层批次重排专家调度与异步 DMA 流水线：在每一层内部，先将整批输入 Token 命中的所有专家归并去重，流式一次性过卡算完后再进入下一层，彻底消除了跨 PCIe 总线的重复权重抖动。最终在这张百元级 12GB 老卡上，硬生生跑出了 62 tok/s 的预填充速度与 19 tok/s 的解码速度！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 3336,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "玩本地大模型的人都知道稀疏混合专家模型（MoE）有一个极度拧巴的硬件悖论：在逐词生成的解码（Decode）阶段，因为每个 Token 只激活极少数专家，哪怕权重放在系统内存里也能跑得挺快；但一旦在开头喂入几千字的长提示词进入 https://t.co/dAqlGWs5yt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2122992512419979536",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2304,
+          "following_count": 2601,
+          "like_count": 171800,
+          "listed_count": 5,
+          "media_count": 838,
+          "tweet_count": 14158
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-25T16:45:32.000Z",
+        "description": "每天用 AI 写代码的工程师\nClaude Code ｜ Codex深度用户  ｜Agentic engineering\n在这里分享 AI 工具实测和开发者工作流，持续构建中\nAI会员代充值：https://t.co/PtVrFX5O2h",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ai.codexapi.space",
+                "end": 119,
+                "expanded_url": "https://ai.codexapi.space/",
+                "start": 96,
+                "url": "https://t.co/PtVrFX5O2h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/majiayu000",
+                "end": 23,
+                "expanded_url": "https://github.com/majiayu000",
+                "start": 0,
+                "url": "https://t.co/ufi5xkagnA"
+              }
+            ]
+          }
+        },
+        "id": "1486017329662423044",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122990874703655410",
+        "name": "lifcc",
+        "pinned_tweet_id": "2053385535658533072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1486017329662423044/1778929715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034239213487681536/2gjQXlXx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20336,
+          "following_count": 355,
+          "like_count": 9812,
+          "listed_count": 138,
+          "media_count": 2664,
+          "tweet_count": 25852
+        },
+        "url": "https://t.co/ufi5xkagnA",
+        "username": "mylifcc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

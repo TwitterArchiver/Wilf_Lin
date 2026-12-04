@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2123571358961668540",
+    "created_at": "2026-11-20T10:19:12.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T11:19:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123722822027464822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2093616361599799296",
+          "start": 0,
+          "username": "xluchuan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123722822027464822",
+    "in_reply_to_user_id": "2093616361599799296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123571358961668540",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xluchuan 两个月训不出这么多东西的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2123571358961668540",
+        "created_at": "2026-11-20T10:19:12.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:19:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123722822027464822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2093616361599799296",
+              "start": 0,
+              "username": "xluchuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123722822027464822",
+        "in_reply_to_user_id": "2093616361599799296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123571358961668540",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xluchuan 两个月训不出这么多东西的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093616361599799296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jeff Dean",
+              "id": "961675239779282944",
+              "name": "Jeff Dean"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2123571358961668540",
+        "created_at": "2026-11-20T00:17:20.000Z",
+        "display_text_range": [
+          0,
+          193
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:17:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123571358961668540"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123571358961668540",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "Gemini 4 这次能实现爆发式反扑\n\n并不是因为空降了某个外部大佬\n\n而是源于 DeepMind 在 2026 年 8 月经历了一场剧烈的元老出走和内部大换血\n\nDeepMind 创始人 Demis Hassabis 卸任 CEO\n\nGoogle 传奇首席科学家 Jeff Dean 带着 Sanjay Ghemawat，以及原本负责 Gemini 的两位联合技术负责人 Oriol Vinyals 和 Quoc Le 集体离职，出去创办了新公司 Discovery Loop\n\n之前 Google 花 27 亿美元挖回来的 Transformer 作者之一 Noam Shazeer，也在更早之前跳槽去了 OpenAI\n\n临危受命接管 DeepMind 日常运营和 Gemini 4 研发的\n\n是已经在 DeepMind 待了 13 年的原 CTO Koray Kavukcuoglu\n\n他早年一手拉起了 DeepMind 的深度学习团队（主导过 DQN、WaveNet 等经典工作）\n\n重组后晋升为高级副总裁兼 Google 首席 AI 架构师，直接向皮查伊汇报\n\n从结果来看，这次调整打破了 DeepMind 过去“大而不快”的僵局\n\n过去 DeepMind 总部在伦敦，文化偏向纯科学研究，不同项目之间经常抢算力\n\n8 月重组后，权力中心直接从伦敦转移到了硅谷山景城\n\nGoogle 甚至解散了部分 AlphaFold 科研团队，把最定尖的算力和研究员全部集中抽调到了 Gemini 4 战线上\n\n2026 年中，因为 Gemini 3.5 Pro 跳票和大量人员出走 ，业内一度唱衰 DeepMind 已经不再是前沿实验室\n\n据团队研究员透露，Gemini 团队当时把这些刺耳的评价直接贴在办公桌上当动力\n\nKoray 接手后，明确瞄准了 Google 此前最薄弱的 Agentic Coding 和长周期任务\n\n从 7 月启动史上最大规模预训练开始，短短两个月内，团队就像开了闸一样，连续放出 Argon（9月底）、Carbon（10月底）、Hydrogen（11月中旬）和刚刚发布的 Neon（11月18日），把编程和推理能力直接拉回了第一梯队"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 205,
+          "impression_count": 119020,
+          "like_count": 1016,
+          "quote_count": 9,
+          "reply_count": 63,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "Gemini 4 这次能实现爆发式反扑\n\n并不是因为空降了某个外部大佬\n\n而是源于 DeepMind 在 2026 年 8 月经历了一场剧烈的元老出走和内部大换血\n\nDeepMind 创始人 Demis Hassabis 卸任 CEO\n\nGoogle 传奇首席科学家 Jeff Dean 带着 Sanjay Ghemawat，以及原本负责 Gemini 的两位联合技术负责人 Oriol"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2123722822027464822",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2303,
+          "following_count": 2607,
+          "like_count": 172749,
+          "listed_count": 5,
+          "media_count": 847,
+          "tweet_count": 14224
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T08:27:29.000Z",
+        "description": "专注于 AI 大模型评测与实战应用\n持续关注前沿大模型的最新进展\n并分享实践经验与行业洞察",
+        "id": "2093616361599799296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123721393452032289",
+        "name": "鹿川 Luchuan",
+        "pinned_tweet_id": "2123301521865756883",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093616361599799296/1788834958",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105229181957378048/6erz5GuO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5243,
+          "following_count": 2911,
+          "like_count": 18696,
+          "listed_count": 14,
+          "media_count": 379,
+          "tweet_count": 9706
+        },
+        "url": "",
+        "username": "xluchuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

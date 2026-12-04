@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2105693081160786010",
+    "created_at": "2026-10-03T06:10:53.000Z",
+    "display_text_range": [
+      15,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T07:10:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106265715942818174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1288164947801903104",
+          "start": 0,
+          "username": "DavidDecosimo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106265715942818174",
+    "in_reply_to_user_id": "1288164947801903104",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105693081160786010",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DavidDecosimo I believe openai have also did that at gpt 4 era"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2105693081160786010",
+        "created_at": "2026-10-03T06:10:53.000Z",
+        "display_text_range": [
+          15,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T07:10:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106265715942818174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1288164947801903104",
+              "start": 0,
+              "username": "DavidDecosimo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106265715942818174",
+        "in_reply_to_user_id": "1288164947801903104",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105693081160786010",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DavidDecosimo I believe openai have also did that at gpt 4 era"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1288164947801903104",
+        "conversation_id": "2105693081160786010",
+        "created_at": "2026-10-01T16:15:27.000Z",
+        "display_text_range": [
+          0,
+          282
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T17:15:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105693081160786010"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You currently have the preview feature d. The preview feature requires cookies to be enabled in your web browser. As the most trusted URL shortening service, TinyURL™ links always perform and never expire. Increase your click-through rates by your own brand with your own custom domain name to shorten your URLs. Shorten all of your long links with TinyURL and track unlimited clicks with any of our subscriptions. TinyURL has created billions of short links for marketers, influencers, small business owners,",
+              "display_url": "tinyurl.com/preview/296b5z…",
+              "end": 282,
+              "expanded_url": "https://tinyurl.com/preview/296b5z8z",
+              "images": [
+                {
+                  "height": 336,
+                  "url": "https://pbs.twimg.com/news_img/2105693124815179776/eRiWPVlD?format=png&name=orig",
+                  "width": 545
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2105693124815179776/eRiWPVlD?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 259,
+              "status": 200,
+              "title": "URL Shortener, Branded Short Links & Analytics | TinyURL",
+              "unwound_url": "https://tinyurl.com/preview/296b5z8z",
+              "url": "https://t.co/4Z7Yk9rwk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105693081160786010",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5371,
+          "impression_count": 4192499,
+          "like_count": 9167,
+          "quote_count": 807,
+          "reply_count": 450,
+          "retweet_count": 1524
+        },
+        "reply_settings": "everyone",
+        "text": "This is deeply disturbing:\nAnthropic secretly invited religious leaders to SF to advise them on AI safety, had them sign NDAs, but then primarily tried to convince them Claude has a soul &amp; moral standing, all while wining &amp; dining them to the max. 1/ https://t.co/4Z7Yk9rwk2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2106265727678468145",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2030,
+          "following_count": 2359,
+          "like_count": 137859,
+          "listed_count": 6,
+          "media_count": 685,
+          "tweet_count": 12134
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-28T17:31:25.000Z",
+        "description": "Philosopher & A̶s̶s̶o̶c̶i̶a̶t̶e̶ ̶D̶e̶a̶n̶ @UNC School for Civic Life & Leadership. Ethics, religion, & politics. Academic freedom. RT≠endorse; opinions own",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 43,
+                "username": "UNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "daviddecosimo.com",
+                "end": 23,
+                "expanded_url": "http://www.daviddecosimo.com",
+                "start": 0,
+                "url": "https://t.co/V7c1NC6P0F"
+              }
+            ]
+          }
+        },
+        "id": "1288164947801903104",
+        "is_identity_verified": false,
+        "location": "Durham",
+        "most_recent_tweet_id": "2106148804227723621",
+        "name": "David Decosimo",
+        "pinned_tweet_id": "1692590304551899465",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1288164947801903104/1596931214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1573378088834064385/TEFEXVTZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15237,
+          "following_count": 313,
+          "like_count": 11630,
+          "listed_count": 104,
+          "media_count": 522,
+          "tweet_count": 3074
+        },
+        "url": "https://t.co/V7c1NC6P0F",
+        "username": "DavidDecosimo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

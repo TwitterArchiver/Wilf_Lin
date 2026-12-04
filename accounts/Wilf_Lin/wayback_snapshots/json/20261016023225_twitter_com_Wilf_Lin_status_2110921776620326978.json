@@ -1,0 +1,483 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1139233849991237632",
+          "name": "Marques Brownlee"
+        }
+      },
+      {
+        "domain": {
+          "description": "Influencers who create content on digital platforms",
+          "id": "120",
+          "name": "Digital Creator"
+        },
+        "entity": {
+          "id": "1139233849991237632",
+          "name": "Marques Brownlee"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1139233849991237632",
+          "name": "Marques Brownlee"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1293615037932646400",
+          "name": "YouTubers"
+        }
+      }
+    ],
+    "conversation_id": "2110904874720510029",
+    "created_at": "2026-10-16T02:32:25.000Z",
+    "display_text_range": [
+      7,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T03:32:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110921776620326978"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "29873662",
+          "start": 0,
+          "username": "MKBHD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110921776620326978",
+    "in_reply_to_user_id": "29873662",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110904874720510029",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MKBHD its 4700 KG, not pound"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1139233849991237632",
+              "name": "Marques Brownlee"
+            }
+          },
+          {
+            "domain": {
+              "description": "Influencers who create content on digital platforms",
+              "id": "120",
+              "name": "Digital Creator"
+            },
+            "entity": {
+              "id": "1139233849991237632",
+              "name": "Marques Brownlee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139233849991237632",
+              "name": "Marques Brownlee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1293615037932646400",
+              "name": "YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2110904874720510029",
+        "created_at": "2026-10-16T02:32:25.000Z",
+        "display_text_range": [
+          7,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T03:32:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110921776620326978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "29873662",
+              "start": 0,
+              "username": "MKBHD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110921776620326978",
+        "in_reply_to_user_id": "29873662",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110904874720510029",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MKBHD its 4700 KG, not pound"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "29873662",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1139233849991237632",
+              "name": "Marques Brownlee"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1621352140114481154",
+              "name": "Cybertruck"
+            }
+          },
+          {
+            "domain": {
+              "description": "Influencers who create content on digital platforms",
+              "id": "120",
+              "name": "Digital Creator"
+            },
+            "entity": {
+              "id": "1139233849991237632",
+              "name": "Marques Brownlee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139233849991237632",
+              "name": "Marques Brownlee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1293615037932646400",
+              "name": "YouTubers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          }
+        ],
+        "conversation_id": "2110904874720510029",
+        "created_at": "2026-10-16T01:25:15.000Z",
+        "display_text_range": [
+          0,
+          175
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T02:25:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110904874720510029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tesla/status/2…",
+              "end": 199,
+              "expanded_url": "https://twitter.com/tesla/status/2110903770838384773",
+              "start": 176,
+              "url": "https://t.co/YBhhQf4QXq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110904874720510029",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1537,
+          "impression_count": 841899,
+          "like_count": 19333,
+          "quote_count": 105,
+          "reply_count": 1112,
+          "retweet_count": 619
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110903770838384773",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "They really just got on stage and said this newly designed 4000+ pound car can do flips and go half the speed of sound (380+mph) and will ship in 2028. This is a prank, right? https://t.co/YBhhQf4QXq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2110921776620326978",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2165,
+          "following_count": 2449,
+          "like_count": 149456,
+          "listed_count": 6,
+          "media_count": 753,
+          "tweet_count": 12897
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-09T00:50:00.000Z",
+        "description": "Web Video Producer | ⋈ | Pro Ultimate Frisbee Player | Host of @WVFRM @TheStudio",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 63,
+                "username": "WVFRM"
+              },
+              {
+                "end": 80,
+                "start": 70,
+                "username": "TheStudio"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "MKBHD.com",
+                "end": 23,
+                "expanded_url": "http://MKBHD.com",
+                "start": 0,
+                "url": "https://t.co/ZktXu6nIYz"
+              }
+            ]
+          }
+        },
+        "id": "29873662",
+        "is_identity_verified": true,
+        "location": "NYC",
+        "most_recent_tweet_id": "2110907974512447926",
+        "name": "Marques Brownlee",
+        "pinned_tweet_id": "1282750287229456385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/29873662/1642786557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1990855181785759745/CP3H7WsL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6142790,
+          "following_count": 486,
+          "like_count": 30380,
+          "listed_count": 14949,
+          "media_count": 8927,
+          "tweet_count": 57016
+        },
+        "url": "https://t.co/ZktXu6nIYz",
+        "username": "MKBHD",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2116183629328200127",
+    "created_at": "2026-10-30T16:00:44.000Z",
+    "display_text_range": [
+      9,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T17:00:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116198628079382663"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "985690156240785408",
+          "start": 0,
+          "username": "Ner0sss"
+        },
+        {
+          "end": 14,
+          "id": "1720665183188922368",
+          "start": 9,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116198628079382663",
+    "in_reply_to_user_id": "985690156240785408",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116183629328200127",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ner0sss @grok 查一下是基于哪个插件或脚本做的功能"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2116183629328200127",
+        "created_at": "2026-10-30T16:00:44.000Z",
+        "display_text_range": [
+          9,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:00:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116198628079382663"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "985690156240785408",
+              "start": 0,
+              "username": "Ner0sss"
+            },
+            {
+              "end": 14,
+              "id": "1720665183188922368",
+              "start": 9,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116198628079382663",
+        "in_reply_to_user_id": "985690156240785408",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116183629328200127",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ner0sss @grok 查一下是基于哪个插件或脚本做的功能"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "985690156240785408",
+        "conversation_id": "2116183629328200127",
+        "created_at": "2026-10-30T15:01:08.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:01:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116183629328200127"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116183629328200127",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 95,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好消息，Omarchy 的多屏独立工作区在 edge 上已经是官方实现了，外屏会管理自己的一个列表。断开后工作区会回到内屏，再次接入外屏后也会自动回去。\n\n这套逻辑基本满足大多数用户正常使用了。让codex把之前自己魔改的版本退役了，又少一个更新时需要关注的心理包袱😄"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2116198628079382663",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2189,
+          "following_count": 2524,
+          "like_count": 160455,
+          "listed_count": 7,
+          "media_count": 781,
+          "tweet_count": 13417
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-16T01:23:41.000Z",
+        "description": "Dev | Flutter | Linux | 碎碎念 | 唯有热爱 | 仅代表个人观点",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.n3r0.cool",
+                "end": 23,
+                "expanded_url": "https://blog.n3r0.cool",
+                "start": 0,
+                "url": "https://t.co/SrNb4E4aqH"
+              }
+            ]
+          }
+        },
+        "id": "985690156240785408",
+        "is_identity_verified": false,
+        "location": "~",
+        "most_recent_tweet_id": "2116184026927276095",
+        "name": "Nero",
+        "pinned_tweet_id": "2109368950710829508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/985690156240785408/1715965117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1137275771284643840/mWKVghA0_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1201,
+          "following_count": 846,
+          "like_count": 31645,
+          "listed_count": 14,
+          "media_count": 248,
+          "tweet_count": 2767
+        },
+        "url": "https://t.co/SrNb4E4aqH",
+        "username": "Ner0sss",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116198642696572981",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9275838,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8006,
+          "media_count": 4047465,
+          "tweet_count": 145005246
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

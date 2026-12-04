@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2126695772343185596",
+    "created_at": "2026-11-29T05:03:16.000Z",
+    "display_text_range": [
+      17,
+      171
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:03:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126904806904066506"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1525763044168458241",
+          "start": 0,
+          "username": "jeffzhou_zhouwg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126904806904066506",
+    "in_reply_to_user_id": "1525763044168458241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "hyprland的开发流程不太适应大规模代码变更，除非哪天vax自己想改了。然后其实是可以看到hyprland在逐渐把上游内容纳入自己的代码库中的，比如hylrland自己的aquamarine作为渲染后端的实现，不过对于这项更改，我认为政治因素比技术因素关系更大\n\n主要还是hyprland并不像llama CPP那样更考虑傻瓜式的使用，它对它的用户群体有自己的理解"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126898520259227973",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jeffzhou_zhouwg hyprland的开发流程不太适应大规模代码变更，除非哪天vax自己想改了。然后其实是可以看到hyprland在逐渐把上游内容纳入自己的代码库中的，比如hylrland自己的aquamarine作为渲染后端的实现，不过对于这项更改，我认为政治因素比技术因素关系更大\n\n主要还是hyprland并不像llama"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2126695772343185596",
+        "created_at": "2026-11-29T05:03:16.000Z",
+        "display_text_range": [
+          17,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:03:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126904806904066506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1525763044168458241",
+              "start": 0,
+              "username": "jeffzhou_zhouwg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126904806904066506",
+        "in_reply_to_user_id": "1525763044168458241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "hyprland的开发流程不太适应大规模代码变更，除非哪天vax自己想改了。然后其实是可以看到hyprland在逐渐把上游内容纳入自己的代码库中的，比如hylrland自己的aquamarine作为渲染后端的实现，不过对于这项更改，我认为政治因素比技术因素关系更大\n\n主要还是hyprland并不像llama CPP那样更考虑傻瓜式的使用，它对它的用户群体有自己的理解"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126898520259227973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jeffzhou_zhouwg hyprland的开发流程不太适应大规模代码变更，除非哪天vax自己想改了。然后其实是可以看到hyprland在逐渐把上游内容纳入自己的代码库中的，比如hylrland自己的aquamarine作为渲染后端的实现，不过对于这项更改，我认为政治因素比技术因素关系更大\n\n主要还是hyprland并不像llama"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1525763044168458241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2126695772343185596",
+        "created_at": "2026-11-29T04:38:17.000Z",
+        "display_text_range": [
+          10,
+          186
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126898520259227973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126898520259227973",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126695772343185596",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin 还有,对比llama.cpp,我个人觉得Hyprland在工程组织上明显弱于llama.cpp:llama.cpp从2023年开始不断重构,在代码质量尤其是使用便利上改进非常非常大,比如llama.cpp将它依赖的一些库直接自包含在工程中,这对于下游使用者非常方便.而Hyprland 作为Omarchy-Linux最核心的组件之一,下游使用很不方便."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2126904806904066506",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2342,
+          "following_count": 2668,
+          "like_count": 177880,
+          "listed_count": 7,
+          "media_count": 875,
+          "tweet_count": 14594
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-15T09:00:47.000Z",
+        "description": "Building https://t.co/ueSBGlqnOr, concise, source-built, secure and agent-first Linux distro at the edge. opinions based on facts (opinions ≠ facts).",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kan-linux.org",
+                "end": 32,
+                "expanded_url": "http://kan-linux.org",
+                "start": 9,
+                "url": "https://t.co/ueSBGlqnOr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kan-linux.org",
+                "end": 23,
+                "expanded_url": "http://kan-linux.org",
+                "start": 0,
+                "url": "https://t.co/ueSBGlqnOr"
+              }
+            ]
+          }
+        },
+        "id": "1525763044168458241",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126898520259227973",
+        "name": "jeff zhou",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108769745155862528/7kutM4dl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 264,
+          "like_count": 975,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 153
+        },
+        "url": "https://t.co/ueSBGlqnOr",
+        "username": "jeffzhou_zhouwg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+<!-- Source: https://web.archive.org/web/20261011050533if_/twitter_com_Wilf_Lin_status_2109148377489256534 -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<title>
+Wayback Machine
+</title>
+<style type="text/css">
+body {
+				margin:0;
+				padding: 20px;
+				background-color: #000;
+				min-height: 100vh;
+				box-sizing: border-box;
+			}
+  .notice {
+    background-color: #ffff00;
+    padding: 12px;
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+  }
+
+  .notice button {
+    margin-left: auto;
+    background-color: transparent;
+    border-radius: 3px;
+    outline: none;
+    font-family: unset;
+    font-size: unset;
+    white-space: nowrap;
+  }
+  
+  .tweet-container {
+    font-family: Helvetica, Arial, sans-serif;
+    padding: 12px 16px;
+    border: 1px solid #cfd9de;
+    border-radius: 12px;
+    margin-top: 20px;
+				margin-left: auto;
+				margin-right: auto;
+				background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    @media (max-width: 640px) {
+    max-width: calc(100% - 40px);
+    }
+
+  }
+
+  .tweet-container > #nonjsonview {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #jsonview pre {
+  
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  .tweet-author {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-bottom: 0.75rem;
+  }
+
+  .tweet-author-profile-image img {
+    width: 48px;
+    max-width: 48px;
+    height: 48px;
+    max-height: 48px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-right: 5px;
+  }
+
+  .tweet-author-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tweet-author-name {
+    font-weight: bold;
+  }
+
+  .tweet-content {
+    font-size: 1.25rem;
+  }
+
+			.tweet-image {
+				width: 100%;
+				height: auto;
+				margin-top: 12px;
+				border-radius: 12px;
+			}
+
+			.tweet-article {
+				box-sizing: border-box;
+				margin-top: 12px;
+				padding: 12px 16px;
+				border: 1px solid #cfd9de;
+				border-radius: 12px;
+			}
+			.tweet-article-label {
+				font-size: 0.75rem;
+				font-weight: bold;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+				color: #657786;
+				margin-bottom: 8px;
+			}
+			.tweet-article-title {
+				font-size: 1.5rem;
+				font-weight: bold;
+				margin-bottom: 8px;
+			}
+			.tweet-article-text {
+				font-size: 1rem;
+				line-height: 1.4;
+			}
+			.embedded-tweet-container {
+				box-sizing: border-box;
+				margin-top: 12px;
+				padding: 12px;
+				border: 1px solid #cfd9de;
+    border-radius: 12px;
+				background-color: white;
+				max-width: 100%;
+			}
+			.date {
+				font-size: 0.75rem;
+				color: #657786;
+				margin-top: 12px;
+			}
+			.date a {
+				color: #657786;
+				text-decoration: none;
+			}
+			.date a:hover {
+				text-decoration: underline;
+			}
+  .on {
+    display: block;
+  }
+  .off {
+    display: none;
+  }
+</style>
+</head>
+<body>
+<div class="tweet-container on">
+<div id="nonjsonview">
+  <div class="tweet-author">
+  <div class="tweet-author-profile-image">
+  <img alt="Wilf Lin" src="../avatar/avatar_1950723982019432448.jpg"/>
+  </div>
+  <div class="tweet-author-info">
+  <div class="tweet-author-name">
+  Wilf Lin
+  </div>
+  <div class="tweet-author-username">
+  @Wilf_Lin
+  </div>
+  </div>
+  </div>
+  <div class="tweet-content">
+  记录一下我与这块屏幕，Hyprland，以及chrome搏斗的过程
+  <br/>
+  <br/>
+  首先我直接在屏幕配置中启用了P3 10bit HDR
+  <br/>
+  然后发现所有chromium base的app都很暗
+  <br/>
+  <br/>
+  查询后发现chrome依赖一个系统提供的sdr亮度基准来确定其SDR下的亮度，而hyprland不提供此项目
+  <br/>
+  <br/>
+  再次查询发现有一个commiy解决了此问题，遂将其拉下，炼化为插件安装，设置chrome sdr基准为与系统一致的203nit
+  <br/>
+  <br/>
+  随后chrome正常了不少，但是我发现chrome的203nit基准比桌面的暗，研究后发现是hyprland的亮度映射将chrome的亮度又压低了一次，增加针对chrome/electron的配置后解决
+  <br/>
+  <br/>
+  下一个问题是在当前设置下，即使亮度100%，sdr内容也只能达到基准亮度而不能发挥面板全部性能，于是又改亮度调节逻辑，目前为
+  <br/>
+  <br/>
+  0-9：线性映射面板亮度0-9nit
+  <br/>
+  10-70：对数曲线映射面板亮度11-max
+  <br/>
+  71-100：线性映射SDR基准从145/203到400
+  <br/>
+  <br/>
+  效果相当不错，P3/HDR/亮度调节均正常工作
+  <br/>
+  <br/>
+  下一个问题是firefox不支持 HDR，但这不是我能解决的
+  <img class="tweet-image" src="../image/20261011043227_pbs.twimg.com_media_HUUrsHHXYAABX-C.jpg"/>
+  <img class="tweet-image" src="../image/20261011043227_pbs.twimg.com_media_HUUrsHFXcAA9NmM.jpg"/>
+  <!-- If there's a quoted tweet, embed it here!-->
+  <script>
+  console.log("User ID: ", "1554803647909097472; author ID:","1554803647909097472");
+  </script>
+  <div class="embedded-tweet-container">
+  <div class="tweet-author">
+  <div class="tweet-author-profile-image">
+    <img alt="Wilf Lin" src="../avatar/avatar_1950723982019432448.jpg"/>
+  </div>
+  <div class="tweet-author-info">
+    <div class="tweet-author-name">
+    Wilf Lin
+    </div>
+    <div class="tweet-author-username">
+    @Wilf_Lin
+    </div>
+  </div>
+  </div>
+  <div class="tweet-content">
+  HDR!
+  <br/>
+  Linux+chrome下跑起来了！ https://t.co/1ed0pNdy94
+  </div>
+  <p class="date">
+  <a href="https://web.archive.org/web/20261011050533/https://twitter.com/Wilf_Lin/status/2109140045596868811" id="qt2109140045596868811">
+  </a>
+  </p>
+  <script>
+  var dateString = "2026-10-11T04:32:27.000Z";
+				var date = new Date(dateString);
+				document.getElementById("qt2109140045596868811").innerText = date;
+  </script>
+  </div>
+  <p class="date">
+  <a href="/" id="parentdate">
+  </a>
+  </p>
+  </div>
+</div>
+</div>
+<script>
+var dateString = "2026-10-11T05:05:33.000Z";
+  var date = new Date(dateString);
+  var currentURL = window.location.href;
+  document.querySelector("#parentdate").innerText = date;
+  document.querySelector("#parentdate").href = currentURL;
+</script>
+</body>
+</html>

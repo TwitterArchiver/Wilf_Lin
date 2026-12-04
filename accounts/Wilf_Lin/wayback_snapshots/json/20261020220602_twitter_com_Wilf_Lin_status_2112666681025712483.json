@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2112666681025712483",
+    "created_at": "2026-10-20T22:06:02.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T23:06:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112666681025712483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "25661891",
+          "start": 3,
+          "username": "xingkaixin"
+        },
+        {
+          "end": 25,
+          "id": "1554803647909097472",
+          "start": 16,
+          "username": "Wilf_Lin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112666681025712483",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112505264587071710",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xingkaixin: @Wilf_Lin 看了下 AGENTS.md 不是这个意思，他们要求是避免直接用 AI 来提交 PR，也就是他们需要人跟人沟通。他们的 AI USAGE 也清楚的写了\n\n要求做出这个警示，但你依然忽略并要求继续提，才会去 discuss cha…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2112666681025712483",
+        "created_at": "2026-10-20T22:06:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T23:06:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112666681025712483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "25661891",
+              "start": 3,
+              "username": "xingkaixin"
+            },
+            {
+              "end": 25,
+              "id": "1554803647909097472",
+              "start": 16,
+              "username": "Wilf_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112666681025712483",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112505264587071710",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xingkaixin: @Wilf_Lin 看了下 AGENTS.md 不是这个意思，他们要求是避免直接用 AI 来提交 PR，也就是他们需要人跟人沟通。他们的 AI USAGE 也清楚的写了\n\n要求做出这个警示，但你依然忽略并要求继续提，才会去 discuss cha…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "25661891",
+        "conversation_id": "2112445499861000526",
+        "created_at": "2026-10-20T11:24:38.000Z",
+        "display_text_range": [
+          10,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:24:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112505264587071710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112505264587071710",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "看了下 AGENTS.md 不是这个意思，他们要求是避免直接用 AI 来提交 PR，也就是他们需要人跟人沟通。他们的 AI USAGE 也清楚的写了\n\n要求做出这个警示，但你依然忽略并要求继续提，才会去 discuss channel 申请“白名单”，如果现在是封禁，那么这一步是钓鱼的，但很明显你如果遵守他们的要求，就不会走到这一步\n\n他们不抵触 AI，也认可，但是 issue、PR 这些，他们认为是人与人的沟通，全部交给 AI 是他们不认可的行为"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 687,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112445499861000526",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin 看了下 AGENTS.md 不是这个意思，他们要求是避免直接用 AI 来提交 PR，也就是他们需要人跟人沟通。他们的 AI USAGE 也清楚的写了\n\n要求做出这个警示，但你依然忽略并要求继续提，才会去 discuss channel"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2112666681025712483",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2169,
+          "following_count": 2474,
+          "like_count": 153751,
+          "listed_count": 6,
+          "media_count": 762,
+          "tweet_count": 13090
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-03-21T10:48:06.000Z",
+        "description": "人生何必如初见，但求相看两不厌",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xingkaixin.me",
+                "end": 23,
+                "expanded_url": "http://xingkaixin.me",
+                "start": 0,
+                "url": "https://t.co/L4fHirrL27"
+              }
+            ]
+          }
+        },
+        "id": "25661891",
+        "is_identity_verified": false,
+        "location": "shanghai ",
+        "most_recent_tweet_id": "2112546482469658676",
+        "name": "XingKaiXin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/25661891/1778762666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042778666632122368/2A9ENKW7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 302,
+          "like_count": 280,
+          "listed_count": 1,
+          "media_count": 855,
+          "tweet_count": 3342
+        },
+        "url": "https://t.co/L4fHirrL27",
+        "username": "xingkaixin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2107200139056328822",
+    "created_at": "2026-10-05T20:03:57.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T21:03:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107200139056328822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1473591",
+          "start": 3,
+          "username": "tianyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107200139056328822",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107030904233460208",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tianyi: 推荐一下 dsh-plugin-upgrade-skill 这个帮助 DSH 插件作者升级自己插件、适配 DSH 新版本 的 skill。\n\n当然，长远来看，DSH 插件生态不能依赖于插件作者每次都要修改自己的代码来兼容 DSH 的新版本。这一方面需要…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2107200139056328822",
+        "created_at": "2026-10-05T20:03:57.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T21:03:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107200139056328822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1473591",
+              "start": 3,
+              "username": "tianyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107200139056328822",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107030904233460208",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tianyi: 推荐一下 dsh-plugin-upgrade-skill 这个帮助 DSH 插件作者升级自己插件、适配 DSH 新版本 的 skill。\n\n当然，长远来看，DSH 插件生态不能依赖于插件作者每次都要修改自己的代码来兼容 DSH 的新版本。这一方面需要…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1473591",
+        "conversation_id": "2107030904233460208",
+        "created_at": "2026-10-05T08:51:28.000Z",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:51:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107030904233460208"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107030904233460208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/omdsh-dev",
+                "end": 385,
+                "expanded_url": "https://github.com/omdsh-dev",
+                "start": 362,
+                "url": "https://t.co/b1MnAZBImp"
+              },
+              {
+                "display_url": "github.com/oh-my-dsh/dsh-…",
+                "end": 437,
+                "expanded_url": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
+                "start": 414,
+                "url": "https://t.co/i3KmETecvC"
+              }
+            ]
+          },
+          "text": "推荐一下 dsh-plugin-upgrade-skill 这个帮助 DSH 插件作者升级自己插件、适配 DSH 新版本 的 skill。\n\n当然，长远来看，DSH 插件生态不能依赖于插件作者每次都要修改自己的代码来兼容 DSH 的新版本。这一方面需要 DSH 逐渐减少破坏性变更，另外也需要一些技术手段，让插件 API 升级后，面向旧 API 编写的插件仍然可以通过兼容层使用，类似于面向旧的桌面或手机操作系统版本编写的程序仍可在新版操作系统中运行。\n\ndsh-plugin-upgrade-skill 这个项目是 oh-my-dsh 组织出品。oh-my-dsh 以及其相关联的 omdsh-dev 组织是最早建立的 DSH 插件作者的独立开发者社区，上面有挺多高质量 DSH 插件项目。\n\nomdsh-dev 组织： https://t.co/b1MnAZBImp （这个页面上有精选项目的目录）\n插件升级 skill： https://t.co/i3KmETecvC\n\n（oh-my-dsh 及 omdsh-dev 是独立开发者社区，与 DeepSeek AI 之间互相不存在隶属或授权合作关系。）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 158,
+          "impression_count": 26857,
+          "like_count": 409,
+          "quote_count": 7,
+          "reply_count": 47,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "推荐一下 dsh-plugin-upgrade-skill 这个帮助 DSH 插件作者升级自己插件、适配 DSH 新版本 的 skill。\n\n当然，长远来看，DSH 插件生态不能依赖于插件作者每次都要修改自己的代码来兼容 DSH 的新版本。这一方面需要 DSH 逐渐减少破坏性变更，另外也需要一些技术手段，让插件 API 升级后，面向旧 API"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2107200139056328822",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2051,
+          "following_count": 2392,
+          "like_count": 140470,
+          "listed_count": 6,
+          "media_count": 700,
+          "tweet_count": 12307
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-03-19T05:24:31.000Z",
+        "description": "Member of Technical Staff @deepseek_ai. Work on @DeepSeekHarness and other projects.\n\nDM is open. Opinions are my own.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "deepseek_ai"
+              },
+              {
+                "end": 64,
+                "start": 48,
+                "username": "DeepSeekHarness"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tianyicui.com",
+                "end": 23,
+                "expanded_url": "https://tianyicui.com",
+                "start": 0,
+                "url": "https://t.co/llGaZbRlM3"
+              }
+            ]
+          }
+        },
+        "id": "1473591",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2107030904233460208",
+        "name": "Tianyi Cui",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/378800000650737082/b849b67d6470fafe8b3deb2ae97acfda_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49183,
+          "following_count": 481,
+          "like_count": 934,
+          "listed_count": 346,
+          "media_count": 54,
+          "tweet_count": 7237
+        },
+        "url": "https://t.co/llGaZbRlM3",
+        "username": "tianyi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

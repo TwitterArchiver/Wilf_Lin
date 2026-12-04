@@ -1,0 +1,622 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Web Development",
+          "id": "898673391980261376",
+          "name": "Web development"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1346617341124100097",
+          "name": "Rust"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Web Development",
+          "id": "898673391980261376",
+          "name": "Web development"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1346617341124100097",
+          "name": "Rust"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898017464549376",
+          "name": "Multiplayer games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899125926821900",
+          "name": "Survival games"
+        }
+      }
+    ],
+    "conversation_id": "2119886902086230119",
+    "created_at": "2026-11-09T20:16:37.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T21:16:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119886902086230119"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/awesomekling/s…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/awesomekling/status/2119750976026427435",
+          "start": 33,
+          "url": "https://t.co/Yctp3kLmPP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119886902086230119",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119750976026427435",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Ladybird现在越来越好了\n我在Alpha阶段就在关注他们了 https://t.co/Yctp3kLmPP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 612,
+        "media_key": "3_2119746625086136320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWraUxoXoAAfLi0.png",
+        "width": 884
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Web Development",
+              "id": "898673391980261376",
+              "name": "Web development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1346617341124100097",
+              "name": "Rust"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Web Development",
+              "id": "898673391980261376",
+              "name": "Web development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1346617341124100097",
+              "name": "Rust"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899125926821900",
+              "name": "Survival games"
+            }
+          }
+        ],
+        "conversation_id": "2119886902086230119",
+        "created_at": "2026-11-09T20:16:37.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T21:16:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119886902086230119"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/awesomekling/s…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/awesomekling/status/2119750976026427435",
+              "start": 33,
+              "url": "https://t.co/Yctp3kLmPP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119886902086230119",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119750976026427435",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Ladybird现在越来越好了\n我在Alpha阶段就在关注他们了 https://t.co/Yctp3kLmPP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119746625086136320"
+          ]
+        },
+        "author_id": "1118652581310545922",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Web Development",
+              "id": "898673391980261376",
+              "name": "Web development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1346617341124100097",
+              "name": "Rust"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1346617341124100097",
+              "name": "Rust"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899125926821900",
+              "name": "Survival games"
+            }
+          }
+        ],
+        "conversation_id": "2119750976026427435",
+        "created_at": "2026-11-09T11:16:30.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:16:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119750976026427435"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 28,
+              "id": "1566471428299440128",
+              "start": 12,
+              "username": "ladybirdbrowser"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/az5WV9hTKl",
+              "end": 298,
+              "expanded_url": "https://x.com/awesomekling/status/2119750976026427435/photo/1",
+              "media_key": "3_2119746625086136320",
+              "start": 275,
+              "url": "https://t.co/az5WV9hTKl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119750976026427435",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119746625086136320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 28,
+                "id": "1566471428299440128",
+                "start": 12,
+                "username": "ladybirdbrowser"
+              }
+            ]
+          },
+          "text": "As of today @ladybirdbrowser is now a Rust project with some legacy C++ that we'll continue porting over 🤓\n\nWe've made incredible progress on concurrency in our engine since adopting Rust. I believe \"CSS off the main thread\" is a game-changer for browser responsiveness, and we're pushing forward on it!\n\nOn the safety side, it feels great to reduce our exposure to all the classic C++ traps, both temporal and spatial. One less (but very large) thing to worry about as we enter the most hostile computing environment mankind has devised: the web..."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 128,
+          "impression_count": 42159,
+          "like_count": 1667,
+          "quote_count": 11,
+          "reply_count": 67,
+          "retweet_count": 62
+        },
+        "reply_settings": "everyone",
+        "text": "As of today @ladybirdbrowser is now a Rust project with some legacy C++ that we'll continue porting over 🤓\n\nWe've made incredible progress on concurrency in our engine since adopting Rust. I believe \"CSS off the main thread\" is a game-changer for browser responsiveness, and https://t.co/az5WV9hTKl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2119886902086230119",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2229,
+          "following_count": 2556,
+          "like_count": 166172,
+          "listed_count": 7,
+          "media_count": 810,
+          "tweet_count": 13735
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2109568343896154112/ZKAZKjY4_bigger.jpg",
+          "description": "Ladybird",
+          "url": "https://twitter.com/ladybirdbrowser",
+          "user_id": [
+            "1566471428299440128"
+          ]
+        },
+        "created_at": "2019-04-17T23:08:53.000Z",
+        "description": "building @ladybirdbrowser. recovering addict. husband of @katalinkult. uncle. gymnasium brother.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 9,
+                "username": "ladybirdbrowser"
+              },
+              {
+                "end": 69,
+                "start": 57,
+                "username": "katalinkult"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "awesomekling.com",
+                "end": 23,
+                "expanded_url": "https://awesomekling.com/",
+                "start": 0,
+                "url": "https://t.co/lUAi45o0lr"
+              }
+            ]
+          }
+        },
+        "id": "1118652581310545922",
+        "is_identity_verified": false,
+        "location": "Sweden",
+        "most_recent_tweet_id": "2119796106741903508",
+        "name": "Andreas Kling",
+        "pinned_tweet_id": "2096545668261093494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1118652581310545922/1690908496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000586443077373955/2BQTH8rC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65417,
+          "following_count": 2340,
+          "like_count": 48415,
+          "listed_count": 338,
+          "media_count": 2285,
+          "tweet_count": 11954
+        },
+        "url": "https://t.co/lUAi45o0lr",
+        "username": "awesomekling",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

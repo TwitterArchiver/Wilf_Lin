@@ -1,0 +1,592 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117137855323447296",
+        "3_2117137855327748096"
+      ]
+    },
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      }
+    ],
+    "conversation_id": "2117138684411514893",
+    "created_at": "2026-11-02T06:16:11.000Z",
+    "display_text_range": [
+      0,
+      150
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T07:12:54.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117137858934775999",
+      "2117138684411514893"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "Zero config, works with any AI coding tool. Connect to your own Mac or Linux from your phone or browser to run agents, watch output and review code changes.",
+          "display_url": "Vibe42.ai",
+          "end": 23,
+          "expanded_url": "https://Vibe42.ai",
+          "images": [
+            {
+              "height": 768,
+              "url": "https://pbs.twimg.com/news_img/2116266862032101376/sK9-sYKR?format=png&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2116266862032101376/sK9-sYKR?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "Vibe42 — Your computer in your pocket, keep AI coding anywhere",
+          "unwound_url": "https://Vibe42.ai",
+          "url": "https://t.co/No7Oi8KIkx"
+        },
+        {
+          "display_url": "pic.x.com/bhJJF8Ze2l",
+          "end": 174,
+          "expanded_url": "https://x.com/Wilf_Lin/status/2117138684411514893/photo/1",
+          "media_key": "3_2117137855323447296",
+          "start": 151,
+          "url": "https://t.co/bhJJF8Ze2l"
+        },
+        {
+          "display_url": "pic.x.com/bhJJF8Ze2l",
+          "end": 174,
+          "expanded_url": "https://x.com/Wilf_Lin/status/2117138684411514893/photo/1",
+          "media_key": "3_2117137855327748096",
+          "start": 151,
+          "url": "https://t.co/bhJJF8Ze2l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117138684411514893",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117137855323447296"
+      },
+      {
+        "media_key": "3_2117137855327748096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "urls": [
+          {
+            "display_url": "Vibe42.ai",
+            "end": 23,
+            "expanded_url": "http://Vibe42.ai",
+            "start": 0,
+            "url": "https://t.co/9aTNCAG1cP"
+          }
+        ]
+      },
+      "text": "https://t.co/9aTNCAG1cP\n这玩意太牛逼了，第一次在linux上见到能按窗口远控的，这是个很显然的功能，基础实现难度也不大，但是就他做出来了。\n\n终端体验也很优秀，对大部分人来说是可以满足所有需求的，，不过我是herdr重度用户，我更喜欢moshi那种与herdr高度集成的设计。\n\n他们的产品哲学很有意思，很显然作者很懂产品，有过为人民服务的经验。\n\n不过他目前的窗口捕获不是很适应平铺窗口管理器，会出现捕获到上层浮动窗口的情况，建议参考hyprcapture/hypr-agent-protal做捕获/远程技术栈"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/No7Oi8KIkx\n这玩意太牛逼了，第一次在linux上见到能按窗口远控的，这是个很显然的功能，基础实现难度也不大，但是就他做出来了。\n\n终端体验也很优秀，对大部分人来说是可以满足所有需求的，，不过我是herdr重度用户，我更喜欢moshi那种与herdr高度集成的设计。 https://t.co/bhJJF8Ze2l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2117137855323447296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGVqY8WIAAgf8y.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2117137855327748096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGVqY9XwAAAgcs.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117137855323447296",
+            "3_2117137855327748096"
+          ]
+        },
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2117137858934775999",
+        "created_at": "2026-11-02T06:12:54.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:12:54.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117137858934775999",
+          "2117138684411514893"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Zero config, works with any AI coding tool. Connect to your own Mac or Linux from your phone or browser to run agents, watch output and review code changes.",
+              "display_url": "Vibe42.ai",
+              "end": 23,
+              "expanded_url": "https://Vibe42.ai",
+              "images": [
+                {
+                  "height": 768,
+                  "url": "https://pbs.twimg.com/news_img/2116266862032101376/sK9-sYKR?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116266862032101376/sK9-sYKR?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Vibe42 — Your computer in your pocket, keep AI coding anywhere",
+              "unwound_url": "https://Vibe42.ai",
+              "url": "https://t.co/No7Oi8KIkx"
+            },
+            {
+              "display_url": "pic.x.com/4SnU6GMpgU",
+              "end": 174,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2117137858934775999/photo/1",
+              "media_key": "3_2117137855323447296",
+              "start": 151,
+              "url": "https://t.co/4SnU6GMpgU"
+            },
+            {
+              "display_url": "pic.x.com/4SnU6GMpgU",
+              "end": 174,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2117137858934775999/photo/1",
+              "media_key": "3_2117137855327748096",
+              "start": 151,
+              "url": "https://t.co/4SnU6GMpgU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117137858934775999",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117137855323447296"
+          },
+          {
+            "media_key": "3_2117137855327748096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "Vibe42.ai",
+                "end": 23,
+                "expanded_url": "http://Vibe42.ai",
+                "start": 0,
+                "url": "https://t.co/9aTNCAG1cP"
+              }
+            ]
+          },
+          "text": "https://t.co/9aTNCAG1cP\n这玩意太牛逼了，第一次在linux上见到能按窗口远控的，这是个很显然的功能，基础实现难度也不大，但是就他做出来了。\n\n终端体验也很优秀，对大部分人来说是可以满足所有需求的，，不过我是herdr重度用户，我更喜欢moshi那种与herdr高度集成的设计。\n\n不过似乎他不是很适应平铺窗口管理器，会出现捕获到上层的情况，建议参考hyprcapture/hypr-agwnt-protal做捕获技术栈"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/No7Oi8KIkx\n这玩意太牛逼了，第一次在linux上见到能按窗口远控的，这是个很显然的功能，基础实现难度也不大，但是就他做出来了。\n\n终端体验也很优秀，对大部分人来说是可以满足所有需求的，，不过我是herdr重度用户，我更喜欢moshi那种与herdr高度集成的设计。 https://t.co/4SnU6GMpgU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117137855323447296",
+            "3_2117137855327748096"
+          ]
+        },
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2117138684411514893",
+        "created_at": "2026-11-02T06:16:11.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:12:54.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117137858934775999",
+          "2117138684411514893"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Zero config, works with any AI coding tool. Connect to your own Mac or Linux from your phone or browser to run agents, watch output and review code changes.",
+              "display_url": "Vibe42.ai",
+              "end": 23,
+              "expanded_url": "https://Vibe42.ai",
+              "images": [
+                {
+                  "height": 768,
+                  "url": "https://pbs.twimg.com/news_img/2116266862032101376/sK9-sYKR?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116266862032101376/sK9-sYKR?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Vibe42 — Your computer in your pocket, keep AI coding anywhere",
+              "unwound_url": "https://Vibe42.ai",
+              "url": "https://t.co/No7Oi8KIkx"
+            },
+            {
+              "display_url": "pic.x.com/bhJJF8Ze2l",
+              "end": 174,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2117138684411514893/photo/1",
+              "media_key": "3_2117137855323447296",
+              "start": 151,
+              "url": "https://t.co/bhJJF8Ze2l"
+            },
+            {
+              "display_url": "pic.x.com/bhJJF8Ze2l",
+              "end": 174,
+              "expanded_url": "https://x.com/Wilf_Lin/status/2117138684411514893/photo/1",
+              "media_key": "3_2117137855327748096",
+              "start": 151,
+              "url": "https://t.co/bhJJF8Ze2l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117138684411514893",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117137855323447296"
+          },
+          {
+            "media_key": "3_2117137855327748096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "Vibe42.ai",
+                "end": 23,
+                "expanded_url": "http://Vibe42.ai",
+                "start": 0,
+                "url": "https://t.co/9aTNCAG1cP"
+              }
+            ]
+          },
+          "text": "https://t.co/9aTNCAG1cP\n这玩意太牛逼了，第一次在linux上见到能按窗口远控的，这是个很显然的功能，基础实现难度也不大，但是就他做出来了。\n\n终端体验也很优秀，对大部分人来说是可以满足所有需求的，，不过我是herdr重度用户，我更喜欢moshi那种与herdr高度集成的设计。\n\n他们的产品哲学很有意思，很显然作者很懂产品，有过为人民服务的经验。\n\n不过他目前的窗口捕获不是很适应平铺窗口管理器，会出现捕获到上层浮动窗口的情况，建议参考hyprcapture/hypr-agent-protal做捕获/远程技术栈"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/No7Oi8KIkx\n这玩意太牛逼了，第一次在linux上见到能按窗口远控的，这是个很显然的功能，基础实现难度也不大，但是就他做出来了。\n\n终端体验也很优秀，对大部分人来说是可以满足所有需求的，，不过我是herdr重度用户，我更喜欢moshi那种与herdr高度集成的设计。 https://t.co/bhJJF8Ze2l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2117138684411514893",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2191,
+          "following_count": 2532,
+          "like_count": 162197,
+          "listed_count": 7,
+          "media_count": 785,
+          "tweet_count": 13478
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

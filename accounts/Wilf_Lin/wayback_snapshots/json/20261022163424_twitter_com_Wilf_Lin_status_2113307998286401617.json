@@ -1,0 +1,552 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      }
+    ],
+    "conversation_id": "2112973669140152345",
+    "created_at": "2026-10-22T16:34:24.000Z",
+    "display_text_range": [
+      28,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:34:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113307998286401617"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "16728904",
+          "start": 0,
+          "username": "ChristianSelig"
+        },
+        {
+          "end": 27,
+          "id": "1825804961164451840",
+          "start": 16,
+          "username": "HTX_Studio"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113307998286401617",
+    "in_reply_to_user_id": "16728904",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112973669140152345",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChristianSelig @HTX_Studio They don't care android, if you look at harmony, many app are good there too"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "A shopping app shown in the HTX Studios YouTube iPhone Duo review where the Duo is shown next to an Android foldable, with the Duo's version of the app having much better use of available screen",
+        "height": 1436,
+        "media_key": "3_2112973223591661568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVLJ86wX0AAPXKY.jpg",
+        "width": 2954
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2112973669140152345",
+        "created_at": "2026-10-22T16:34:24.000Z",
+        "display_text_range": [
+          28,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:34:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113307998286401617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "16728904",
+              "start": 0,
+              "username": "ChristianSelig"
+            },
+            {
+              "end": 27,
+              "id": "1825804961164451840",
+              "start": 16,
+              "username": "HTX_Studio"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113307998286401617",
+        "in_reply_to_user_id": "16728904",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112973669140152345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChristianSelig @HTX_Studio They don't care android, if you look at harmony, many app are good there too"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112973223591661568"
+          ]
+        },
+        "author_id": "16728904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2112973669140152345",
+        "created_at": "2026-10-21T18:25:54.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T19:25:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112973669140152345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 150,
+              "id": "1825804961164451840",
+              "start": 139,
+              "username": "HTX_Studio"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Rtwoyf41B",
+              "end": 175,
+              "expanded_url": "https://x.com/ChristianSelig/status/2112973669140152345/photo/1",
+              "media_key": "3_2112973223591661568",
+              "start": 152,
+              "url": "https://t.co/2Rtwoyf41B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112973669140152345",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "alt_text": "A shopping app shown in the HTX Studios YouTube iPhone Duo review where the Duo is shown next to an Android foldable, with the Duo's version of the app having much better use of available screen",
+            "media_key": "3_2112973223591661568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 82,
+          "impression_count": 40626,
+          "like_count": 923,
+          "quote_count": 6,
+          "reply_count": 19,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "It's bonkers seeing the Duo not even released yet and apps being updated with better foldable support than their Android counterparts (per @HTX_Studio) https://t.co/2Rtwoyf41B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2113307998286401617",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2177,
+          "following_count": 2491,
+          "like_count": 155479,
+          "listed_count": 6,
+          "media_count": 768,
+          "tweet_count": 13199
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-10-13T22:24:46.000Z",
+        "description": "iOS developer, creator of @ApolloReddit, @PixelPalsApp. Previously at . he/him. Pronounced See-lig. i love aminals. 🌱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "ApolloReddit"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "PixelPalsApp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "christianselig.com",
+                "end": 23,
+                "expanded_url": "http://christianselig.com",
+                "start": 0,
+                "url": "https://t.co/ibEGxrVNUa"
+              }
+            ]
+          }
+        },
+        "id": "16728904",
+        "is_identity_verified": false,
+        "location": "Halifax, Nova Scotia",
+        "most_recent_tweet_id": "2113281927104888974",
+        "name": "Christian Selig",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/16728904/1641525152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1352325963628109827/8RkeP_nk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74493,
+          "following_count": 2429,
+          "like_count": 50984,
+          "listed_count": 659,
+          "media_count": 2989,
+          "tweet_count": 51506
+        },
+        "url": "https://t.co/ibEGxrVNUa",
+        "username": "ChristianSelig",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-20T08:00:19.000Z",
+        "description": "Our goal is to make the most FUN and creative tech videos\nBUSINESS: xhaxx1123@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@hetongxue",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@hetongxue",
+                "start": 0,
+                "url": "https://t.co/lOWo2iDERh"
+              }
+            ]
+          }
+        },
+        "id": "1825804961164451840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112944780640706903",
+        "name": "HTX Studio",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1825804961164451840/1724144497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825820366411096064/BDGtfGwJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57681,
+          "following_count": 2,
+          "like_count": 9,
+          "listed_count": 104,
+          "media_count": 59,
+          "tweet_count": 71
+        },
+        "url": "https://t.co/lOWo2iDERh",
+        "username": "HTX_Studio",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

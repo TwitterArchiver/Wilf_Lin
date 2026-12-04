@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      }
+    ],
+    "conversation_id": "2107471067413401901",
+    "created_at": "2026-10-06T14:00:32.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T15:00:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107471067413401901"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "313903773",
+          "start": 3,
+          "username": "hanzaki_Arou"
+        },
+        {
+          "end": 33,
+          "id": "303935382",
+          "start": 18,
+          "username": "yutsuki_momomo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107471067413401901",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 50
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107019273470378178",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hanzaki_Arou: @yutsuki_momomo だよね！！\nしかも、私がスマホ出してGoogle翻訳の画面見せて質問してるのに、何で英語で返事すんだよ！お前もスマホ出せよ！ってなったｗｗ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2107471067413401901",
+        "created_at": "2026-10-06T14:00:32.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:00:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107471067413401901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "313903773",
+              "start": 3,
+              "username": "hanzaki_Arou"
+            },
+            {
+              "end": 33,
+              "id": "303935382",
+              "start": 18,
+              "username": "yutsuki_momomo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107471067413401901",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 50
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107019273470378178",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hanzaki_Arou: @yutsuki_momomo だよね！！\nしかも、私がスマホ出してGoogle翻訳の画面見せて質問してるのに、何で英語で返事すんだよ！お前もスマホ出せよ！ってなったｗｗ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "313903773",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2107003936205140143",
+        "created_at": "2026-10-05T08:05:15.000Z",
+        "display_text_range": [
+          16,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:05:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107019273470378178"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "303935382",
+              "start": 0,
+              "username": "yutsuki_momomo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107019273470378178",
+        "in_reply_to_user_id": "303935382",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 406656,
+          "like_count": 1722,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 50
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107015912352272567",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yutsuki_momomo だよね！！\nしかも、私がスマホ出してGoogle翻訳の画面見せて質問してるのに、何で英語で返事すんだよ！お前もスマホ出せよ！ってなったｗｗ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2107471067623125269",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2061,
+          "following_count": 2399,
+          "like_count": 141088,
+          "listed_count": 6,
+          "media_count": 702,
+          "tweet_count": 12355
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-09T12:01:57.000Z",
+        "description": "ゲームからだいぶ離れてしまったけど、心はゲーマー。お絵描き好き。相棒はMT03。降雪期以外のお休みの日は雨が降らなきゃどっか走ってる。",
+        "id": "313903773",
+        "is_identity_verified": false,
+        "location": "北海道",
+        "most_recent_tweet_id": "2107368659811455403",
+        "name": "あろう",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/313903773/1403255005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/701917862454165506/nryzDKF__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 149,
+          "like_count": 6435,
+          "listed_count": 2,
+          "media_count": 1789,
+          "tweet_count": 10753
+        },
+        "url": "",
+        "username": "hanzaki_Arou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-23T17:20:29.000Z",
+        "description": "小樽の片隅でメタボ（長男）枝豆（長女）3人目（次男）を育ててる、そこらへんにいるただのシナリオライターです。子どもも趣味も全部まぜこぜアカウント。コーギー×2、柴×1、スコ×2、保護猫×1も元気に育ってます。病気をしてからは気まぐれに仕事関連の宣伝をしたりRTしたりです。お仕事のお問い合わせは下記までお願い致します。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "twpf.jp/yutsuki_momomo",
+                "end": 23,
+                "expanded_url": "http://twpf.jp/yutsuki_momomo",
+                "start": 0,
+                "url": "https://t.co/VrvywiHTny"
+              }
+            ]
+          }
+        },
+        "id": "303935382",
+        "is_identity_verified": false,
+        "location": "vivi_koge@yahoo.co.jp",
+        "most_recent_tweet_id": "2107084311480639868",
+        "name": "癒月",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/303935382/1449914242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1312932464113770496/JpKUMOAb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1778,
+          "following_count": 151,
+          "like_count": 2351,
+          "listed_count": 34,
+          "media_count": 2724,
+          "tweet_count": 35051
+        },
+        "url": "https://t.co/VrvywiHTny",
+        "username": "yutsuki_momomo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

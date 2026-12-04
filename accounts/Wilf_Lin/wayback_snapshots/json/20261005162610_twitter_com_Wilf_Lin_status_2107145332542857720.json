@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2106991249093702098",
+    "created_at": "2026-10-05T16:26:10.000Z",
+    "display_text_range": [
+      12,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T17:26:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107145332542857720"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "967765120792199169",
+          "start": 0,
+          "username": "bgslover00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107145332542857720",
+    "in_reply_to_user_id": "967765120792199169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107051395946054134",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bgslover00 但是此前每一步的思考也是在模型输入里的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2106991249093702098",
+        "created_at": "2026-10-05T16:26:10.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T17:26:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107145332542857720"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "967765120792199169",
+              "start": 0,
+              "username": "bgslover00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107145332542857720",
+        "in_reply_to_user_id": "967765120792199169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107051395946054134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bgslover00 但是此前每一步的思考也是在模型输入里的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "967765120792199169",
+        "conversation_id": "2106991249093702098",
+        "created_at": "2026-10-05T10:12:54.000Z",
+        "display_text_range": [
+          10,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107051395946054134"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107051395946054134",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 893,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106991249093702098",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin 反了吧。思考实在用户prompt后面的，用户prompt肯定每次不同。它命中率高是因为agent分解步骤多，每一步的prompt前面的内容不变"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2107145332542857720",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2046,
+          "following_count": 2392,
+          "like_count": 140309,
+          "listed_count": 6,
+          "media_count": 699,
+          "tweet_count": 12299
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-25T14:15:59.000Z",
+        "description": "=",
+        "id": "967765120792199169",
+        "is_identity_verified": false,
+        "location": "Shan",
+        "most_recent_tweet_id": "2107053783545229678",
+        "name": "missyss",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/967765120792199169/1685980813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1777375347866316800/zzstTIAU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 83,
+          "like_count": 1269,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 458
+        },
+        "url": "",
+        "username": "bgslover00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

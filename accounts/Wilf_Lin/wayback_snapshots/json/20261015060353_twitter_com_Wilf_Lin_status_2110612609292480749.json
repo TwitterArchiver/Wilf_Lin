@@ -1,0 +1,535 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2110608145349296380",
+    "created_at": "2026-10-15T06:03:53.000Z",
+    "display_text_range": [
+      24,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T07:03:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110612609292480749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1688412716367593472",
+          "start": 0,
+          "username": "YuLin807"
+        },
+        {
+          "end": 23,
+          "id": "3222018178",
+          "start": 10,
+          "username": "adcock_brett"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110612609292480749",
+    "in_reply_to_user_id": "1688412716367593472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110608145349296380",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuLin807 @adcock_brett 看起来都是故意设计的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2110608145349296380",
+        "created_at": "2026-10-15T06:03:53.000Z",
+        "display_text_range": [
+          24,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T07:03:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110612609292480749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1688412716367593472",
+              "start": 0,
+              "username": "YuLin807"
+            },
+            {
+              "end": 23,
+              "id": "3222018178",
+              "start": 10,
+              "username": "adcock_brett"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110612609292480749",
+        "in_reply_to_user_id": "1688412716367593472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110608145349296380",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuLin807 @adcock_brett 看起来都是故意设计的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1688412716367593472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Personal finance",
+              "id": "847888632711061504",
+              "name": "Personal finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Insurance",
+              "id": "1037076317722763265",
+              "name": "Insurance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2110608145349296380",
+        "created_at": "2026-10-15T05:46:09.000Z",
+        "display_text_range": [
+          0,
+          199
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:45:29.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110607978093072492",
+          "2110608145349296380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 46,
+              "id": "3222018178",
+              "start": 33,
+              "username": "adcock_brett"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "api.github.com",
+              "end": 188,
+              "expanded_url": "https://api.github.com",
+              "start": 165,
+              "status": 200,
+              "unwound_url": "https://api.github.com",
+              "url": "https://t.co/57oJovWj47"
+            },
+            {
+              "display_url": "x.com/adcock_brett/s…",
+              "end": 223,
+              "expanded_url": "https://twitter.com/adcock_brett/status/2108944733297066312",
+              "start": 200,
+              "url": "https://t.co/lZMtnWT2ro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110608145349296380",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 46,
+                "id": "3222018178",
+                "start": 33,
+                "username": "adcock_brett"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "api.github.com",
+                "end": 188,
+                "expanded_url": "http://api.github.com",
+                "start": 165,
+                "url": "https://t.co/q2crhRnnVE"
+              },
+              {
+                "display_url": "grok.com",
+                "end": 839,
+                "expanded_url": "http://grok.com",
+                "start": 816,
+                "url": "https://t.co/svSR5k5n0h"
+              },
+              {
+                "display_url": "x.com",
+                "end": 875,
+                "expanded_url": "http://x.com",
+                "start": 852,
+                "url": "https://t.co/70hpu6Vh8R"
+              }
+            ]
+          },
+          "text": "hark 使用接近一周，我遇到以下问题：\n\n希望可以得到优化更新！@adcock_brett \n\n1. GitHub 只能读不能写：Hark 的 GitHub 集成只有读权限，建仓库、写文件、合 PR 都返回 403 \"Resource not accessible by integration\"，重新授权也没用。网关会把发往 https://t.co/q2crhRnnVE 和 git push 的令牌替换成这个只读令牌，gh CLI 设备码登录和我自己的 PAT 都绕不过去（GitHub 主机被内置连接器独占，断开连接器也绑不上 PAT）。现在只能 SSH 到我自己的机器上合 PR。\n\n2. 浏览器能力受限：Hark 浏览器打不开 chrome://extensions（报 Cannot access a chrome:// URL），Hark 替我写的 Chrome 插件它自己都装不上；浏览器也登录不了 GitHub。\n\n3. 沙盒会无预警重启：批量任务跑到一半被打断，装好的代理、Python 依赖、Chrome 系统库都会丢，得重装。沙盒也没有常驻/后台能力（Tailscale 授权都因为进程中断没存下），保活和长跑任务只能放外部机器。\n\n4. iOS 下载：存 Hark 发的视频只有存 iCloud 的选项，不能直接存相册，也没有分享按钮，有时连下载入口都看不到；上传时选择器默认打开 iCloud，大文件提示过大。\n\n5. Page 分享：只能我手动点分享；agent 给的是大约 13 分钟就过期的临时链接，发出去的链接很快打不开，而且很长。\n\n6. 保险库密钥只能注入 Hark 自己的请求，配不到第三方服务（比如 Cloudflare Worker secret），同一个 key 要重复提交。\n\n7. Gmail 授权范围不够，建不了过滤器。\n\n8. 小点：阅读页没有深色模式；沙盒浏览器连不上 https://t.co/svSR5k5n0h；机房 IP 未登录访问 https://t.co/70hpu6Vh8R 直接 403。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 98,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108944733297066312",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "hark 使用接近一周，我遇到以下问题：\n\n希望可以得到优化更新！@adcock_brett \n\n1. GitHub 只能读不能写：Hark 的 GitHub 集成只有读权限，建仓库、写文件、合 PR 都返回 403 \"Resource not accessible by integration\"，重新授权也没用。网关会把发往 https://t.co/57oJovWj47 和 git push https://t.co/lZMtnWT2ro"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 在前往塔尔西斯的漫漫旅途中 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 50,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 27,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2110612609292480749",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2162,
+          "following_count": 2442,
+          "like_count": 148700,
+          "listed_count": 6,
+          "media_count": 751,
+          "tweet_count": 12873
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-07T04:53:29.000Z",
+        "description": "Agent 玩家｜偏爱 pi + herdr \n我的个人项目见⬇️Github｜自由，希望与爱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/ythx-101",
+                "end": 23,
+                "expanded_url": "https://github.com/ythx-101",
+                "start": 0,
+                "url": "https://t.co/dwxSMD1I1l"
+              }
+            ]
+          }
+        },
+        "id": "1688412716367593472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110611345569677703",
+        "name": "QingYue",
+        "pinned_tweet_id": "2106439028157604128",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1688412716367593472/1776519070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088979673690869761/gHVso-5d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9651,
+          "following_count": 4432,
+          "like_count": 28466,
+          "listed_count": 110,
+          "media_count": 1706,
+          "tweet_count": 16155
+        },
+        "url": "https://t.co/dwxSMD1I1l",
+        "username": "YuLin807",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2106884838095753216/CrDRS7u-_bigger.jpg",
+          "description": "Hark",
+          "url": "https://twitter.com/hark_labs",
+          "user_id": [
+            "1980039668453515264"
+          ]
+        },
+        "created_at": "2015-04-29T17:26:26.000Z",
+        "description": "@figure_robot (AI robots) \n@hark_labs (AI lab) \n@cover_thz (weapon detection) \n@flyArcher (flying cars)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "figure_robot"
+              },
+              {
+                "end": 37,
+                "start": 27,
+                "username": "hark_labs"
+              },
+              {
+                "end": 58,
+                "start": 48,
+                "username": "cover_thz"
+              },
+              {
+                "end": 89,
+                "start": 79,
+                "username": "flyArcher"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hark.com",
+                "end": 23,
+                "expanded_url": "http://hark.com",
+                "start": 0,
+                "url": "https://t.co/MqTW7gR34f"
+              }
+            ]
+          }
+        },
+        "id": "3222018178",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110589822356349316",
+        "name": "Brett Adcock",
+        "pinned_tweet_id": "2107504425451536822",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3222018178/1789914976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975050867842908160/H-pYm78t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893772,
+          "following_count": 26,
+          "like_count": 12194,
+          "listed_count": 5377,
+          "media_count": 1793,
+          "tweet_count": 8843
+        },
+        "url": "https://t.co/MqTW7gR34f",
+        "username": "adcock_brett",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
