@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2128440838833520772",
+    "created_at": "2026-12-03T12:59:43.000Z",
+    "display_text_range": [
+      9,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:59:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128474258846191876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1788530078412132352",
+          "start": 0,
+          "username": "zane_os"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128474258846191876",
+    "in_reply_to_user_id": "1788530078412132352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128440838833520772",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zane_os 加几层循环transformer,在开源权重中把循环次数调成一，拿到手调回三"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 656,
+        "media_key": "3_2128439623852707840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm8j5mbUAAQQjw.png",
+        "width": 775
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2128440838833520772",
+        "created_at": "2026-12-03T12:59:43.000Z",
+        "display_text_range": [
+          9,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:59:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128474258846191876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1788530078412132352",
+              "start": 0,
+              "username": "zane_os"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128474258846191876",
+        "in_reply_to_user_id": "1788530078412132352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128440838833520772",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zane_os 加几层循环transformer,在开源权重中把循环次数调成一，拿到手调回三"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128439623852707840"
+          ]
+        },
+        "author_id": "1788530078412132352",
+        "conversation_id": "2128440838833520772",
+        "created_at": "2026-12-03T10:46:55.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:46:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128440838833520772"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OVR0kN06JW",
+              "end": 176,
+              "expanded_url": "https://x.com/zane_os/status/2128440838833520772/photo/1",
+              "media_key": "3_2128439623852707840",
+              "start": 153,
+              "url": "https://t.co/OVR0kN06JW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128440838833520772",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128439623852707840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "DeepSeek未来有可能不会再开源所有模型了😭\n\n今天深度求索发布了AI 系统性风险管理政策摘要 明确把未来开源模型发布分成了三个档位\n\nL1：低于最强开源模型，允许开源\nL2：达到或超过最强开源模型，需经过严格安全评估与审批\nL3：达到或超过全球前沿模型，若无法证明具有充分的安全余量，则不得公开权重\n\n深度求索目前文件表明仍然坚持开源权重路线 未来最强模型可能仅通过网页和 API 提供 而不再公开权重\n\n不敢相信梁子到底训练了什么强大的模型出来 需要发表这种文件 非常期待DeepSeek V5!"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 59376,
+          "like_count": 345,
+          "quote_count": 13,
+          "reply_count": 58,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "DeepSeek未来有可能不会再开源所有模型了😭\n\n今天深度求索发布了AI 系统性风险管理政策摘要 明确把未来开源模型发布分成了三个档位\n\nL1：低于最强开源模型，允许开源\nL2：达到或超过最强开源模型，需经过严格安全评估与审批\nL3：达到或超过全球前沿模型，若无法证明具有充分的安全余量，则不得公开权重 https://t.co/OVR0kN06JW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2128474258846191876",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2468,
+          "following_count": 2698,
+          "like_count": 181446,
+          "listed_count": 8,
+          "media_count": 893,
+          "tweet_count": 14887
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2024-05-09T11:23:03.000Z",
+        "description": "你好，我是Zane!\n喜欢体验各种AI大模型和开发工具\n平常会发一些AI和Web3的新闻\n主要研究方向为TelegramBot生态开发",
+        "id": "1788530078412132352",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2128472024972726402",
+        "name": "Zane",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788530078412132352/1759422876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805084052514594816/LDNa5TLe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2860,
+          "following_count": 608,
+          "like_count": 11681,
+          "listed_count": 11,
+          "media_count": 860,
+          "tweet_count": 6626
+        },
+        "url": "",
+        "username": "zane_os",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

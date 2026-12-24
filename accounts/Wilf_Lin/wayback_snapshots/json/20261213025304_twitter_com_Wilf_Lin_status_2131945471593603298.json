@@ -1,0 +1,445 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1726650967746129920",
+          "name": "Sam Altman"
+        }
+      }
+    ],
+    "conversation_id": "2131758099224789274",
+    "created_at": "2026-12-13T02:53:04.000Z",
+    "display_text_range": [
+      31,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T03:53:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131945471593603298"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1897817960175300608",
+          "start": 0,
+          "username": "roach998664"
+        },
+        {
+          "end": 18,
+          "id": "1605",
+          "start": 13,
+          "username": "sama"
+        },
+        {
+          "end": 30,
+          "id": "1953337039510003712",
+          "start": 19,
+          "username": "thsottiaux"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131945471593603298",
+    "in_reply_to_user_id": "1897817960175300608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131758099224789274",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@roach998664 @sama @thsottiaux 你是不是看到用李四维画Tim的那个了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15000,
+        "height": 1080,
+        "media_key": "13_2131758066945376256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131758066945376256/img/mgXxSWyEvaWJq9hg.jpg",
+        "public_metrics": {
+          "view_count": 61055
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131758066945376256/vid/avc1/1080x1080/X6Oe8h316ylo7oE7.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131758066945376256/vid/avc1/540x540/uhZWbUldsh7tC_hc.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131758066945376256/vid/avc1/720x720/ZGmnQaNSp2UvhVXq.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131758066945376256/vid/avc1/320x320/VsM7xSF83aRtX9Ur.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131758066945376256/pl/o_bpkcTf9ggnBAdt.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          }
+        ],
+        "conversation_id": "2131758099224789274",
+        "created_at": "2026-12-13T02:53:04.000Z",
+        "display_text_range": [
+          31,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:53:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131945471593603298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1897817960175300608",
+              "start": 0,
+              "username": "roach998664"
+            },
+            {
+              "end": 18,
+              "id": "1605",
+              "start": 13,
+              "username": "sama"
+            },
+            {
+              "end": 30,
+              "id": "1953337039510003712",
+              "start": 19,
+              "username": "thsottiaux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131945471593603298",
+        "in_reply_to_user_id": "1897817960175300608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131758099224789274",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@roach998664 @sama @thsottiaux 你是不是看到用李四维画Tim的那个了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131758066945376256"
+          ]
+        },
+        "author_id": "1897817960175300608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          }
+        ],
+        "conversation_id": "2131758099224789274",
+        "created_at": "2026-12-12T14:28:31.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T15:28:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131758099224789274"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "1605",
+              "start": 28,
+              "username": "sama"
+            },
+            {
+              "end": 59,
+              "id": "1953337039510003712",
+              "start": 48,
+              "username": "thsottiaux"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rdon3yiNpS",
+              "end": 83,
+              "expanded_url": "https://x.com/roach998664/status/2131758099224789274/video/1",
+              "media_key": "13_2131758066945376256",
+              "start": 60,
+              "url": "https://t.co/rdon3yiNpS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131758099224789274",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2131758066945376256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 331,
+          "impression_count": 143671,
+          "like_count": 3430,
+          "quote_count": 22,
+          "reply_count": 140,
+          "retweet_count": 105
+        },
+        "reply_settings": "everyone",
+        "text": "I told GPT Astra6.3 to make @sama out of 10,000 @thsottiaux https://t.co/rdon3yiNpS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2131945471593603298",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2502,
+          "following_count": 2857,
+          "like_count": 190281,
+          "listed_count": 8,
+          "media_count": 924,
+          "tweet_count": 15247
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-07T01:14:07.000Z",
+        "description": "'94 | Full-Stack Engineer\nGaming / Wedding Tech / IIoT / Low-Altitude Economy / Enterprise AI\nDeep into AI · Going Global",
+        "id": "1897817960175300608",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131925676827832826",
+        "name": "Jonny",
+        "pinned_tweet_id": "2131758099224789274",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119745358985392128/FwHPLx72_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3500,
+          "following_count": 2301,
+          "like_count": 3879,
+          "listed_count": 7,
+          "media_count": 144,
+          "tweet_count": 20345
+        },
+        "url": "",
+        "username": "roach998664",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+          "description": "OpenAI",
+          "url": "https://twitter.com/OpenAI",
+          "user_id": [
+            "4398626122"
+          ]
+        },
+        "created_at": "2006-07-16T22:01:55.000Z",
+        "description": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.samaltman.com",
+                "end": 23,
+                "expanded_url": "http://blog.samaltman.com",
+                "start": 0,
+                "url": "https://t.co/teHmy8EFSH"
+              }
+            ]
+          }
+        },
+        "id": "1605",
+        "is_identity_verified": false,
+        "location": "SF",
+        "most_recent_tweet_id": "2131881304958660754",
+        "name": "Sam Altman",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6518987,
+          "following_count": 1035,
+          "like_count": 1016,
+          "listed_count": 33199,
+          "media_count": 397,
+          "tweet_count": 8066
+        },
+        "url": "https://t.co/teHmy8EFSH",
+        "username": "sama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T06:07:07.000Z",
+        "description": "Codex & ChatGPT @OpenAI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 16,
+                "username": "OpenAI"
+              }
+            ]
+          }
+        },
+        "id": "1953337039510003712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131945160154272247",
+        "name": "Tibo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1084419,
+          "following_count": 80,
+          "like_count": 11087,
+          "listed_count": 4874,
+          "media_count": 171,
+          "tweet_count": 3722
+        },
+        "url": "",
+        "username": "thsottiaux",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

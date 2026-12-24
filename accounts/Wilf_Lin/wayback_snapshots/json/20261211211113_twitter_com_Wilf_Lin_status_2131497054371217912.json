@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2131490172814627134",
+    "created_at": "2026-12-11T21:11:13.000Z",
+    "display_text_range": [
+      6,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T22:11:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131497054371217912"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 5,
+          "id": "786375418685165568",
+          "start": 0,
+          "username": "theo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131497054371217912",
+    "in_reply_to_user_id": "786375418685165568",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131490172814627134",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@theo Can you fix the model selector on T3 mobile? It's so intuitive and undesigned."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4006,
+        "media_key": "3_2131490161053827072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZSTAiPagAAjJU4.jpg",
+        "width": 3850
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2131490172814627134",
+        "created_at": "2026-12-11T21:11:13.000Z",
+        "display_text_range": [
+          6,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T22:11:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131497054371217912"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "786375418685165568",
+              "start": 0,
+              "username": "theo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131497054371217912",
+        "in_reply_to_user_id": "786375418685165568",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131490172814627134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theo Can you fix the model selector on T3 mobile? It's so intuitive and undesigned."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131490161053827072"
+          ]
+        },
+        "author_id": "786375418685165568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple Macbook",
+              "id": "972168210182111232",
+              "name": "Apple Macbook"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1347257866864873473",
+              "name": "Apple Mac"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044387802",
+              "name": "Tesla - Model 3"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2131490172814627134",
+        "created_at": "2026-12-11T20:43:53.000Z",
+        "display_text_range": [
+          0,
+          199
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:43:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131490172814627134"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LWFrAkQu8B",
+              "end": 223,
+              "expanded_url": "https://x.com/theo/status/2131490172814627134/photo/1",
+              "media_key": "3_2131490161053827072",
+              "start": 200,
+              "url": "https://t.co/LWFrAkQu8B"
+            },
+            {
+              "display_url": "x.com/theo/status/21…",
+              "end": 247,
+              "expanded_url": "https://twitter.com/theo/status/2131469258349818179",
+              "start": 224,
+              "url": "https://t.co/Nrn332yOoS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131490172814627134",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2131490161053827072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 25172,
+          "like_count": 570,
+          "quote_count": 7,
+          "reply_count": 93,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131469258349818179",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "I ended up having to 3x my compute fleet to take full advantage of this model.\n\n3 new MacBooks, 3 new gaming PCs, and 4 more Linux boxes.\n\n15 machines in my office, another 6 in my network closet 💀💀💀 https://t.co/LWFrAkQu8B https://t.co/Nrn332yOoS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2131497054371217912",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2499,
+          "following_count": 2851,
+          "like_count": 189691,
+          "listed_count": 7,
+          "media_count": 917,
+          "tweet_count": 15201
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-13T01:18:04.000Z",
+        "description": "Full time CEO @t3dotcodes & @t3dotchat. Part time YouTuber, investor, and developer",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 14,
+                "username": "t3dotcodes"
+              },
+              {
+                "end": 38,
+                "start": 28,
+                "username": "t3dotchat"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t3.gg",
+                "end": 23,
+                "expanded_url": "https://t3.gg",
+                "start": 0,
+                "url": "https://t.co/RIvNYtJp61"
+              }
+            ]
+          }
+        },
+        "id": "786375418685165568",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2131496081750126665",
+        "name": "Theo - t3.gg",
+        "pinned_tweet_id": "2131469258349818179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/786375418685165568/1777524726",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106484435382333440/vXOVE8EX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457651,
+          "following_count": 4438,
+          "like_count": 404304,
+          "listed_count": 3560,
+          "media_count": 9829,
+          "tweet_count": 72847
+        },
+        "url": "https://t.co/RIvNYtJp61",
+        "username": "theo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

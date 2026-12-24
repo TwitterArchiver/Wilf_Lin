@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2135283335345705152",
+    "created_at": "2026-12-22T11:58:50.000Z",
+    "display_text_range": [
+      10,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T12:58:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135344307884466311"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1613004034096381952",
+          "start": 0,
+          "username": "ChrisGPT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135344307884466311",
+    "in_reply_to_user_id": "1613004034096381952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135283335345705152",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChrisGPT 在更大的尺度上运行这个难的多，面向公众提供这样的服务也难的多，但他确实是未来"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1827,
+        "media_key": "3_2135283332275433472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaIM4KMW8AAFNEQ.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2135283335345705152",
+        "created_at": "2026-12-22T11:58:50.000Z",
+        "display_text_range": [
+          10,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T12:58:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135344307884466311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1613004034096381952",
+              "start": 0,
+              "username": "ChrisGPT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135344307884466311",
+        "in_reply_to_user_id": "1613004034096381952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135283335345705152",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChrisGPT 在更大的尺度上运行这个难的多，面向公众提供这样的服务也难的多，但他确实是未来"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135283332275433472"
+          ]
+        },
+        "author_id": "1613004034096381952",
+        "conversation_id": "2135283335345705152",
+        "created_at": "2026-12-22T07:56:33.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T08:56:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135283335345705152"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MLcL30Gbm",
+              "end": 302,
+              "expanded_url": "https://x.com/ChrisGPT/status/2135283335345705152/photo/1",
+              "media_key": "3_2135283332275433472",
+              "start": 279,
+              "url": "https://t.co/2MLcL30Gbm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135283335345705152",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2135283332275433472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "In December 2025, I predicted that we’d start seeing early implementations of continual learning toward the end of 2026, with models capable of learning on the fly.\n\nA little over a week ago, Constructor introduced CLA-1, a 2.7B parameter model that continuously updates its own weights during deployment.\n\nAfter reading Finnish fiction, the model became 21% better at predicting previously unseen Finnish text. \n\nThese gains persisted even after researchers cleared its episodic memory and recurrent state, - isolating the gains to the weights themselves.\n\nI wish they’d demonstrate whether it achieved this without degrading its English proficiency or losing capabilities in other domains through catastrophic forgetting.\n\nThis wasn’t a long-horizon study, and there’s still a lot left to prove, but it’s a start."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 7360,
+          "like_count": 201,
+          "quote_count": 3,
+          "reply_count": 15,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "In December 2025, I predicted that we’d start seeing early implementations of continual learning toward the end of 2026, with models capable of learning on the fly.\n\nA little over a week ago, Constructor introduced CLA-1, a 2.7B parameter model that continuously updates its own https://t.co/2MLcL30Gbm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "幻想乡",
+        "most_recent_tweet_id": "2135344307884466311",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2531,
+          "following_count": 2924,
+          "like_count": 196026,
+          "listed_count": 8,
+          "media_count": 940,
+          "tweet_count": 15594
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-11T02:45:16.000Z",
+        "description": "AGI 2028 - AI Insider / Reporter as featured in Axios • The Information • NYT • Techcrunch",
+        "id": "1613004034096381952",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2135340519714586892",
+        "name": "Chris",
+        "pinned_tweet_id": "2134457929663381977",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613004034096381952/1776816246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046736394152812544/LfmDgg0I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77108,
+          "following_count": 1747,
+          "like_count": 69773,
+          "listed_count": 1038,
+          "media_count": 6645,
+          "tweet_count": 40666
+        },
+        "url": "",
+        "username": "ChrisGPT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

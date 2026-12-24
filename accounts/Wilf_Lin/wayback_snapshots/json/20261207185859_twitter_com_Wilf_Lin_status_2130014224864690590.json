@@ -1,0 +1,487 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1148328095914479616",
+          "name": "Blu-ray"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1492285276420333568",
+          "name": "3D modeling"
+        }
+      }
+    ],
+    "conversation_id": "2130014224864690590",
+    "created_at": "2026-12-07T18:58:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T19:58:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130014224864690590"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2902191420",
+          "start": 3,
+          "username": "chiu_hans"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130014224864690590",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129934688076890275",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chiu_hans: Asked Gemini to burn a 3D model onto Blu-ray.\n\nThe optimization effort spent making Bad Apple playable has improved the algo…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3218,
+        "height": 1080,
+        "media_key": "13_2129934667851964416",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129934667851964416/img/Ved4UodBK46u03LP.jpg",
+        "public_metrics": {
+          "view_count": 4933
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129934667851964416/vid/avc1/1440x1080/up10ox_HzPJixz1P.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129934667851964416/vid/avc1/360x270/OR9Ftfo6fmCTc0_T.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129934667851964416/vid/avc1/960x720/wRTIfWYiyAdu8-_-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129934667851964416/pl/MtEA34vZb0DX-zYn.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129934667851964416/vid/avc1/480x360/ZcR9grv7lUMbazjN.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1148328095914479616",
+              "name": "Blu-ray"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1492285276420333568",
+              "name": "3D modeling"
+            }
+          }
+        ],
+        "conversation_id": "2130014224864690590",
+        "created_at": "2026-12-07T18:58:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T19:58:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130014224864690590"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2902191420",
+              "start": 3,
+              "username": "chiu_hans"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130014224864690590",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129934688076890275",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chiu_hans: Asked Gemini to burn a 3D model onto Blu-ray.\n\nThe optimization effort spent making Bad Apple playable has improved the algo…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129934667851964416"
+          ]
+        },
+        "author_id": "2902191420",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1641907215316533248",
+              "name": "The Algorithm"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1148328095914479616",
+              "name": "Blu-ray"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1492285276420333568",
+              "name": "3D modeling"
+            }
+          }
+        ],
+        "conversation_id": "2129934688076890275",
+        "created_at": "2026-12-07T13:42:56.000Z",
+        "display_text_range": [
+          0,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T14:41:41.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129934371918372990",
+          "2129934688076890275"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 188,
+              "start": 184,
+              "tag": "b3d"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 167,
+              "id": "1188362576381431808",
+              "start": 157,
+              "username": "COOKRICE6"
+            },
+            {
+              "end": 183,
+              "id": "1578447500780130304",
+              "start": 170,
+              "username": "HiiioDigital"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CdTxd76MoJ",
+              "end": 212,
+              "expanded_url": "https://x.com/chiu_hans/status/2129934688076890275/video/1",
+              "media_key": "13_2129934667851964416",
+              "start": 189,
+              "url": "https://t.co/CdTxd76MoJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129934688076890275",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2129934667851964416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 199,
+          "impression_count": 12015,
+          "like_count": 512,
+          "quote_count": 3,
+          "reply_count": 8,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "Asked Gemini to burn a 3D model onto Blu-ray.\n\nThe optimization effort spent making Bad Apple playable has improved the algorithm so much.\n\nModel: \"Star\" by @COOKRICE6 / @HiiioDigital #b3d https://t.co/CdTxd76MoJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2130014224864690590",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2481,
+          "following_count": 2750,
+          "like_count": 186043,
+          "listed_count": 8,
+          "media_count": 907,
+          "tweet_count": 15049
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-11-17T01:57:05.000Z",
+        "description": "Camera image processing software engineer who self-identifies as an optical engineer.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiuhans111.github.io",
+                "end": 23,
+                "expanded_url": "https://chiuhans111.github.io",
+                "start": 0,
+                "url": "https://t.co/LrNvly6i5R"
+              }
+            ]
+          }
+        },
+        "id": "2902191420",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129975136757670086",
+        "name": "Hans Chiu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2902191420/1738316582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004850013604904965/Jx_Esjww_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14612,
+          "following_count": 806,
+          "like_count": 18533,
+          "listed_count": 223,
+          "media_count": 926,
+          "tweet_count": 2718
+        },
+        "url": "https://t.co/LrNvly6i5R",
+        "username": "chiu_hans",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

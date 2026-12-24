@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2134189354990149759",
+    "created_at": "2026-12-19T12:21:12.000Z",
+    "display_text_range": [
+      15,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T13:21:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134262773123256390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1898224682912169990",
+          "start": 0,
+          "username": "FanqingMengAI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134262773123256390",
+    "in_reply_to_user_id": "1898224682912169990",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134189354990149759",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FanqingMengAI 有些demo是blender，还有一些是ai现场写的渲染器"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2134189354990149759",
+        "created_at": "2026-12-19T12:21:12.000Z",
+        "display_text_range": [
+          15,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T13:21:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134262773123256390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1898224682912169990",
+              "start": 0,
+              "username": "FanqingMengAI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134262773123256390",
+        "in_reply_to_user_id": "1898224682912169990",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134189354990149759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FanqingMengAI 有些demo是blender，还有一些是ai现场写的渲染器"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898224682912169990",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1492285276420333568",
+              "name": "3D modeling"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2134189354990149759",
+        "created_at": "2026-12-19T07:29:28.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T08:29:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134189354990149759"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/OpenAI/status/…",
+              "end": 148,
+              "expanded_url": "https://twitter.com/OpenAI/status/2131466959531442389",
+              "start": 125,
+              "url": "https://t.co/Cctr1gPB64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134189354990149759",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "astra做code2video是好东西，但是讲道理我真的不太理解现在为什么这么多人说code2video一定会秒杀sd这种videogen model的路线😂\n code2video实际上还是llm 通过 写代码去调用底层工具，比如blender 然后blender是一个充满了人类先验设计的东西，他是以规则来构建的simulate现实世界的引擎，所以整个系统的bottleneck长期，甚至都不用长期来看肯定是在工具本身 \n如果我们相信llm，我们就需要承认data driven > rule driven的设计 那现在这个事情落实到这上面，怎么就突然这会又相信一个data driven 训练的model最后会 < rule base设计的工具了呢"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 3474,
+          "like_count": 32,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131466959531442389",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "astra做code2video是好东西，但是讲道理我真的不太理解现在为什么这么多人说code2video一定会秒杀sd这种videogen model的路线😂\n code2video实际上还是llm 通过 写代码去调用底层工具，比如blender https://t.co/Cctr1gPB64"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2134262773123256390",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2528,
+          "following_count": 2895,
+          "like_count": 193830,
+          "listed_count": 8,
+          "media_count": 935,
+          "tweet_count": 15490
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-08T04:11:22.000Z",
+        "description": "Co-founder of @Evolvent_AI,  Previous: @Kimi_Moonshot (focus on rl infra) , Now focus on agentic benchmark & infra, contact: mengfanqing33@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 14,
+                "username": "Evolvent_AI"
+              },
+              {
+                "end": 53,
+                "start": 39,
+                "username": "Kimi_Moonshot"
+              }
+            ]
+          }
+        },
+        "id": "1898224682912169990",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134256547828281770",
+        "name": "Fanqing",
+        "pinned_tweet_id": "2108030344322789563",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066095790729359360/i5ah63To_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2690,
+          "following_count": 839,
+          "like_count": 814,
+          "listed_count": 23,
+          "media_count": 45,
+          "tweet_count": 871
+        },
+        "url": "",
+        "username": "FanqingMengAI",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

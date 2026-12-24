@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2131384901429817673",
+    "created_at": "2026-12-11T20:24:28.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T21:24:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131485289860243847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2086344132163989504",
+          "start": 0,
+          "username": "Curingieul"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131485289860243847",
+    "in_reply_to_user_id": "2086344132163989504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131384901429817673",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Curingieul 按api价格算的吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 880,
+        "media_key": "3_2131384889887031296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQzQ8laAAAvCX_.jpg",
+        "width": 1715
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2131384901429817673",
+        "created_at": "2026-12-11T20:24:28.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:24:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131485289860243847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2086344132163989504",
+              "start": 0,
+              "username": "Curingieul"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131485289860243847",
+        "in_reply_to_user_id": "2086344132163989504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131384901429817673",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Curingieul 按api价格算的吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131384889887031296"
+          ]
+        },
+        "author_id": "2086344132163989504",
+        "conversation_id": "2131384901429817673",
+        "created_at": "2026-12-11T13:45:34.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T14:45:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131384901429817673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XX4MCIRs5y",
+              "end": 170,
+              "expanded_url": "https://x.com/Curingieul/status/2131384901429817673/photo/1",
+              "media_key": "3_2131384889887031296",
+              "start": 147,
+              "url": "https://t.co/XX4MCIRs5y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131384901429817673",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131384889887031296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "字节刚在内部发了全员 AI 额度方案：技术岗每人每月直接给到 1500 美元（约 1 万元人民币）。\n\n12 月 18 日起，字节跳动将在全公司上线 AI 办公资源包「Agent Plan」，把自研模型和主流外部大模型打包给员工统一调用，具体细则按岗位分级：\n\n▸ 技术、数据科学、质保、AI 数据运营等核心序列：每人每月基础额度 1500 美元\n▸ 产品、运营及其他非技术序列：每人每月基础额度 500 美元（约 3300 元）\n▸ 超额按阶梯由员工与公司共担：超出基础额度 1.5 倍以内个人出 5%；1.5 倍到 5 倍之间个人出 10%；超过 5 倍部分全额自费\n\n1500 美元按市面上 200 美元一档的顶级编程订阅来算，相当于一个人每月能开七个半顶配账号。既管饱、又用 5% 到 10% 的超额分摊卡住死循环无脑烧 Token，大厂的 AI 算力账算是正式开始精打细算了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 42324,
+          "like_count": 104,
+          "quote_count": 4,
+          "reply_count": 46,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "字节刚在内部发了全员 AI 额度方案：技术岗每人每月直接给到 1500 美元（约 1 万元人民币）。\n\n12 月 18 日起，字节跳动将在全公司上线 AI 办公资源包「Agent Plan」，把自研模型和主流外部大模型打包给员工统一调用，具体细则按岗位分级：\n\n▸ 技术、数据科学、质保、AI https://t.co/XX4MCIRs5y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2131485289860243847",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2498,
+          "following_count": 2850,
+          "like_count": 189630,
+          "listed_count": 7,
+          "media_count": 917,
+          "tweet_count": 15200
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T06:50:33.000Z",
+        "description": "前沿科技 | AI工具 | 社会热点 | 观点杂谈",
+        "id": "2086344132163989504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131450503561413035",
+        "name": "Curing",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086344132163989504/1786259000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086344763821973504/ShMBFO_B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5097,
+          "following_count": 3754,
+          "like_count": 1841,
+          "listed_count": 17,
+          "media_count": 737,
+          "tweet_count": 11598
+        },
+        "url": "",
+        "username": "Curingieul",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

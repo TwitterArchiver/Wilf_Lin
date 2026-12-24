@@ -1,0 +1,536 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1726650967746129920",
+          "name": "Sam Altman"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2132570430586376613",
+    "created_at": "2026-12-15T04:50:29.000Z",
+    "display_text_range": [
+      34,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T05:50:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132699795357684132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1677946446014808064",
+          "start": 0,
+          "username": "Asdqerrty"
+        },
+        {
+          "end": 27,
+          "id": "1305824435400777728",
+          "start": 11,
+          "username": "AngelStrandTech"
+        },
+        {
+          "end": 33,
+          "id": "1605",
+          "start": 28,
+          "username": "sama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132699795357684132",
+    "in_reply_to_user_id": "1677946446014808064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132695322568659253",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Asdqerrty @AngelStrandTech @sama 届时自由市场会再次发挥它的威力，在此之前我们需要等待技术的进步\n\n然后鬼知道到时候OpenAI又整出什么东西了，或许是脑机接口吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2132570430586376613",
+        "created_at": "2026-12-15T04:50:29.000Z",
+        "display_text_range": [
+          34,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T05:50:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132699795357684132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1677946446014808064",
+              "start": 0,
+              "username": "Asdqerrty"
+            },
+            {
+              "end": 27,
+              "id": "1305824435400777728",
+              "start": 11,
+              "username": "AngelStrandTech"
+            },
+            {
+              "end": 33,
+              "id": "1605",
+              "start": 28,
+              "username": "sama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132699795357684132",
+        "in_reply_to_user_id": "1677946446014808064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132695322568659253",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Asdqerrty @AngelStrandTech @sama 届时自由市场会再次发挥它的威力，在此之前我们需要等待技术的进步\n\n然后鬼知道到时候OpenAI又整出什么东西了，或许是脑机接口吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1677946446014808064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          }
+        ],
+        "conversation_id": "2132570430586376613",
+        "created_at": "2026-12-15T04:32:43.000Z",
+        "display_text_range": [
+          33,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T05:32:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132695322568659253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1554803647909097472",
+              "start": 0,
+              "username": "Wilf_Lin"
+            },
+            {
+              "end": 26,
+              "id": "1305824435400777728",
+              "start": 10,
+              "username": "AngelStrandTech"
+            },
+            {
+              "end": 32,
+              "id": "1605",
+              "start": 27,
+              "username": "sama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132695322568659253",
+        "in_reply_to_user_id": "1554803647909097472",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132617459001704498",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wilf_Lin @AngelStrandTech @sama Someone is going to use the AI to program one that doesn't use an obsene amount of tokens and this shit will collapse"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2132699795357684132",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2509,
+          "following_count": 2866,
+          "like_count": 191154,
+          "listed_count": 8,
+          "media_count": 929,
+          "tweet_count": 15319
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-09T07:43:24.000Z",
+        "description": "",
+        "id": "1677946446014808064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132695322568659253",
+        "name": "Cloud",
+        "pinned_tweet_id": "1944585773015085505",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1677946541879721987/tkFYCl6u_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 325,
+          "like_count": 1502,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 5106
+        },
+        "url": "",
+        "username": "Asdqerrty",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-15T11:03:50.000Z",
+        "description": "Game Dev | Combat Systems • Talking about games, movies & AI",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fab.com/sellers/Angel%…",
+                "end": 23,
+                "expanded_url": "https://www.fab.com/sellers/Angel%20Strand%20Tech",
+                "start": 0,
+                "url": "https://t.co/BN1LbnAiUn"
+              }
+            ]
+          }
+        },
+        "id": "1305824435400777728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132641808845095259",
+        "name": "Can",
+        "pinned_tweet_id": "2094937557435875551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1305824435400777728/1783628657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099314997608538112/lG2Qya3L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 119,
+          "like_count": 2569,
+          "listed_count": 2,
+          "media_count": 128,
+          "tweet_count": 900
+        },
+        "url": "https://t.co/BN1LbnAiUn",
+        "username": "AngelStrandTech",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+          "description": "OpenAI",
+          "url": "https://twitter.com/OpenAI",
+          "user_id": [
+            "4398626122"
+          ]
+        },
+        "created_at": "2006-07-16T22:01:55.000Z",
+        "description": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.samaltman.com",
+                "end": 23,
+                "expanded_url": "http://blog.samaltman.com",
+                "start": 0,
+                "url": "https://t.co/teHmy8EFSH"
+              }
+            ]
+          }
+        },
+        "id": "1605",
+        "is_identity_verified": false,
+        "location": "SF",
+        "most_recent_tweet_id": "2132572990395064544",
+        "name": "Sam Altman",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6529483,
+          "following_count": 1035,
+          "like_count": 1016,
+          "listed_count": 33243,
+          "media_count": 397,
+          "tweet_count": 8074
+        },
+        "url": "https://t.co/teHmy8EFSH",
+        "username": "sama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

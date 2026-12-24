@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2134885746188406930",
+    "created_at": "2026-12-21T05:36:40.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T06:36:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134885746188406930"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/i/status/21345…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/i/status/2134592142660219044",
+          "start": 18,
+          "url": "https://t.co/tKrO3Y6uNy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134885746188406930",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134592142660219044",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "OAI总能搞出点像魔法一样的东西来 https://t.co/tKrO3Y6uNy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2134885746188406930",
+        "created_at": "2026-12-21T05:36:40.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T06:36:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134885746188406930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/21345…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/i/status/2134592142660219044",
+              "start": 18,
+              "url": "https://t.co/tKrO3Y6uNy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134885746188406930",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134592142660219044",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "OAI总能搞出点像魔法一样的东西来 https://t.co/tKrO3Y6uNy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983218706529570816",
+        "conversation_id": "2134592142660219044",
+        "created_at": "2026-12-20T10:10:00.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T11:10:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134592142660219044"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134592142660219044",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我严重怀疑 OpenAI 已经把内部模型偷偷用在输入框里了🙀🙀🙀\n\n之前发了一个 GitHub 仓库给 Astra，让它分析技术实现\n\nAstra 洋洋洒洒写了一大堆，结果输入框突然推荐了一句话：\n\n“xxx 怎么没提？”\n\n不仅精准指出了 Astra 遗漏的技术细节，甚至连我平时质问 GPT 的语气都一模一样\n\n刚刚让 Astra 数一张图片里的表格有多少个空白项\n\nAstra：16 个\n\n输入框：“你再数一下，我怎么数出来是17道？”\n\n结果还真是17个\n\n卧槽，这个负责预测我下一句话的模型，难道也会去看 GitHub 仓库？还能看图片数格子？几乎没有思考时间，准确率竟然还比 Astra 高？\n\n而且整个过程不消耗任何使用额度，这个输入框难道就是AGI吗😱😱😱"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 61269,
+          "like_count": 404,
+          "quote_count": 5,
+          "reply_count": 51,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我严重怀疑 OpenAI 已经把内部模型偷偷用在输入框里了🙀🙀🙀\n\n之前发了一个 GitHub 仓库给 Astra，让它分析技术实现\n\nAstra 洋洋洒洒写了一大堆，结果输入框突然推荐了一句话：\n\n“xxx 怎么没提？”\n\n不仅精准指出了 Astra 遗漏的技术细节，甚至连我平时质问 GPT 的语气都一模一样\n\n刚刚让 Astra"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "幻想乡",
+        "most_recent_tweet_id": "2134885746188406930",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2531,
+          "following_count": 2913,
+          "like_count": 195122,
+          "listed_count": 8,
+          "media_count": 936,
+          "tweet_count": 15542
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-28T17:06:20.000Z",
+        "description": "AI 观察者 | 独立开发 | AI 艺术家\n拆解前沿，制造作品\n我欲穿花寻路，直到白云深处。\nTo strive, to seek, to find, and not to yield.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "huang-j-j.github.io",
+                "end": 23,
+                "expanded_url": "https://huang-j-j.github.io/",
+                "start": 0,
+                "url": "https://t.co/ZVQRBZvd7K"
+              }
+            ]
+          }
+        },
+        "id": "1983218706529570816",
+        "is_identity_verified": true,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2134885670951043094",
+        "name": "JJBond",
+        "pinned_tweet_id": "2134272545369002254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983218706529570816/1794029149",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117565813196722176/wVd0IN0l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4978,
+          "following_count": 3481,
+          "like_count": 19187,
+          "listed_count": 15,
+          "media_count": 257,
+          "tweet_count": 13083
+        },
+        "url": "https://t.co/ZVQRBZvd7K",
+        "username": "JJBondBuilds",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

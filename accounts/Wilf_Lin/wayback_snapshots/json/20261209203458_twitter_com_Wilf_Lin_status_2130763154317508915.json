@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1173614294082048001",
+          "name": "OPPO Indonesia"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "OPPO",
+          "id": "912729836665237505",
+          "name": "OPPO"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "OPPO",
+          "id": "912729836665237505",
+          "name": "OPPO"
+        }
+      }
+    ],
+    "conversation_id": "2130670086935412835",
+    "created_at": "2026-12-09T20:34:58.000Z",
+    "display_text_range": [
+      8,
+      153
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T21:34:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130763154317508915"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "812737065767096320",
+          "start": 0,
+          "username": "vaxryy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130763154317508915",
+    "in_reply_to_user_id": "812737065767096320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "oled显示器没经过精准的子像素亮度校准的话（据我所知只有苹果 OPPO 华为 会做）低亮度内容要么会在某个亮度截断（比如强制10nit及以上或0nit纯黑），要么会出现一种叫做抹布屏的状态，推荐你创建一个(5,5,5)的全屏灰色，再把硬件亮度降到最低，然后关闭环境灯光，检查面板显示情况。 软件更新解决不了这个问题。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130670086935412835",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@vaxryy oled显示器没经过精准的子像素亮度校准的话（据我所知只有苹果 OPPO 华为 会做）低亮度内容要么会在某个亮度截断（比如强制10nit及以上或0nit纯黑），要么会出现一种叫做抹布屏的状态，推荐你创建一个(5,5,5)的全屏灰色，再把硬件亮度降到最低，然后关闭环境灯光，检查面板显示情况。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2611,
+        "media_key": "3_2130670078215565312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGpJbmXsAAEXH-.jpg",
+        "width": 4080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1173614294082048001",
+              "name": "OPPO Indonesia"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "OPPO",
+              "id": "912729836665237505",
+              "name": "OPPO"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "OPPO",
+              "id": "912729836665237505",
+              "name": "OPPO"
+            }
+          }
+        ],
+        "conversation_id": "2130670086935412835",
+        "created_at": "2026-12-09T20:34:58.000Z",
+        "display_text_range": [
+          8,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:34:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130763154317508915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "812737065767096320",
+              "start": 0,
+              "username": "vaxryy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130763154317508915",
+        "in_reply_to_user_id": "812737065767096320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "oled显示器没经过精准的子像素亮度校准的话（据我所知只有苹果 OPPO 华为 会做）低亮度内容要么会在某个亮度截断（比如强制10nit及以上或0nit纯黑），要么会出现一种叫做抹布屏的状态，推荐你创建一个(5,5,5)的全屏灰色，再把硬件亮度降到最低，然后关闭环境灯光，检查面板显示情况。 软件更新解决不了这个问题。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130670086935412835",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vaxryy oled显示器没经过精准的子像素亮度校准的话（据我所知只有苹果 OPPO 华为 会做）低亮度内容要么会在某个亮度截断（比如强制10nit及以上或0nit纯黑），要么会出现一种叫做抹布屏的状态，推荐你创建一个(5,5,5)的全屏灰色，再把硬件亮度降到最低，然后关闭环境灯光，检查面板显示情况。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130670078215565312"
+          ]
+        },
+        "author_id": "812737065767096320",
+        "conversation_id": "2130670086935412835",
+        "created_at": "2026-12-09T14:25:09.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:25:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130670086935412835"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bKsdPhe1aS",
+              "end": 96,
+              "expanded_url": "https://x.com/vaxryy/status/2130670086935412835/photo/1",
+              "media_key": "3_2130670078215565312",
+              "start": 73,
+              "url": "https://t.co/bKsdPhe1aS"
+            },
+            {
+              "display_url": "x.com/vaxryy/status/…",
+              "end": 120,
+              "expanded_url": "https://twitter.com/vaxryy/status/2130282149026644425",
+              "start": 97,
+              "url": "https://t.co/zXqL0adRUU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130670086935412835",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130670078215565312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 9912,
+          "like_count": 217,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130282149026644425",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "HDR™ Experience™™ In 2026™™\n\nNice shades of black bro. I can count them. https://t.co/bKsdPhe1aS https://t.co/zXqL0adRUU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2130763154317508915",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2494,
+          "following_count": 2809,
+          "like_count": 188110,
+          "listed_count": 7,
+          "media_count": 914,
+          "tweet_count": 15162
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-24T19:09:51.000Z",
+        "description": "Either your favorite, or your least favorite desktop Linux developer. I make Hyprland and other stuff-\n\nSegmentation fault (core dumped)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vaxry.net",
+                "end": 23,
+                "expanded_url": "https://vaxry.net",
+                "start": 0,
+                "url": "https://t.co/3qkfFVp4v8"
+              }
+            ]
+          }
+        },
+        "id": "812737065767096320",
+        "is_identity_verified": false,
+        "location": "Poland",
+        "most_recent_tweet_id": "2130753530277568583",
+        "name": "vaxry",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/812737065767096320/1715117590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787959548474540032/yjyBDXjI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28377,
+          "following_count": 93,
+          "like_count": 9818,
+          "listed_count": 111,
+          "media_count": 1853,
+          "tweet_count": 13288
+        },
+        "url": "https://t.co/3qkfFVp4v8",
+        "username": "vaxryy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

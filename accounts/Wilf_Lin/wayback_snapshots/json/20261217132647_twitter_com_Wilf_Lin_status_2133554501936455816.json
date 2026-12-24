@@ -1,0 +1,548 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2133488718572851489",
+    "created_at": "2026-12-17T13:26:47.000Z",
+    "display_text_range": [
+      25,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T14:26:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133554501936455816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2123467913306701824",
+          "start": 0,
+          "username": "plaincleverai"
+        },
+        {
+          "end": 24,
+          "id": "1613004034096381952",
+          "start": 15,
+          "username": "ChrisGPT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133554501936455816",
+    "in_reply_to_user_id": "2123467913306701824",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133536836408504323",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@plaincleverai @ChrisGPT Are you using VPN？You need to check the UDP connectivity"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 268,
+        "media_key": "3_2133536197167185920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvX3guWgAAEsVx.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2133488718572851489",
+        "created_at": "2026-12-17T13:26:47.000Z",
+        "display_text_range": [
+          25,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T14:26:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133554501936455816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2123467913306701824",
+              "start": 0,
+              "username": "plaincleverai"
+            },
+            {
+              "end": 24,
+              "id": "1613004034096381952",
+              "start": 15,
+              "username": "ChrisGPT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133554501936455816",
+        "in_reply_to_user_id": "2123467913306701824",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133536836408504323",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@plaincleverai @ChrisGPT Are you using VPN？You need to check the UDP connectivity"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133536197167185920"
+          ]
+        },
+        "author_id": "2123467913306701824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "1282738451628953601",
+              "name": "Extreme sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "1284177062966648832",
+              "name": "Skydiving"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple Macbook",
+              "id": "972168210182111232",
+              "name": "Apple Macbook"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1347257866864873473",
+              "name": "Apple Mac"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1282738451628953601",
+              "name": "Extreme sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1284177062966648832",
+              "name": "Skydiving"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2133488718572851489",
+        "created_at": "2026-12-17T12:16:35.000Z",
+        "display_text_range": [
+          10,
+          287
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T13:16:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133536836408504323"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1613004034096381952",
+              "start": 0,
+              "username": "ChrisGPT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ls93VSKIvX",
+              "end": 311,
+              "expanded_url": "https://x.com/plaincleverai/status/2133536836408504323/photo/1",
+              "media_key": "3_2133536197167185920",
+              "start": 288,
+              "url": "https://t.co/Ls93VSKIvX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133536836408504323",
+        "in_reply_to_user_id": "1613004034096381952",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133536197167185920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Looks amazing!!! However, my ChatGPT is up to date on my M2 MacBook Air (macOS 26.2), and the Skydive button is there. When I click it, the Dock icon appears and I get a brief flash of the welcome screen. Then ChatGPT says “Couldn’t open Skydive” and “The operation was aborted due to timeout.”\n\nWe checked the logs yesterday. They show a launch attempt followed by the timeout, but nothing that tells us why. Anyone else getting this exact sequence? If you got past it, what changed?"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133488718572851489",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChrisGPT Looks amazing!!! However, my ChatGPT is up to date on my M2 MacBook Air (macOS 26.2), and the Skydive button is there. When I click it, the Dock icon appears and I get a brief flash of the welcome screen. Then ChatGPT says “Couldn’t open Skydive” and “The operation was aborted https://t.co/Ls93VSKIvX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2133554501936455816",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2524,
+          "following_count": 2881,
+          "like_count": 192267,
+          "listed_count": 8,
+          "media_count": 931,
+          "tweet_count": 15426
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-19T17:26:17.000Z",
+        "description": "We put AI to work. Hands-on AI training for teams, executive AI coaching, and custom workflows and agents. Cape Town 🇿🇦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "plainclever.com",
+                "end": 23,
+                "expanded_url": "https://plainclever.com",
+                "start": 0,
+                "url": "https://t.co/qZ4tUtWmoL"
+              }
+            ]
+          }
+        },
+        "id": "2123467913306701824",
+        "is_identity_verified": false,
+        "location": "Cape Town",
+        "most_recent_tweet_id": "2133552918347550766",
+        "name": "Iain MacRitchie | PlainClever",
+        "pinned_tweet_id": "2132540720233971802",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123467913306701824/1795700000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126988808126115840/v8HGlq-G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 279,
+          "like_count": 270,
+          "listed_count": 1,
+          "media_count": 34,
+          "tweet_count": 737
+        },
+        "url": "https://t.co/qZ4tUtWmoL",
+        "username": "plaincleverai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-11T02:45:16.000Z",
+        "description": "AGI 2028 - AI Insider / Reporter as featured in Axios • The Information • NYT • Techcrunch",
+        "id": "1613004034096381952",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2133546465196728636",
+        "name": "Chris",
+        "pinned_tweet_id": "2131645663578653095",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613004034096381952/1776816246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046736394152812544/LfmDgg0I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76717,
+          "following_count": 1735,
+          "like_count": 69047,
+          "listed_count": 1030,
+          "media_count": 6601,
+          "tweet_count": 40335
+        },
+        "url": "",
+        "username": "ChrisGPT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

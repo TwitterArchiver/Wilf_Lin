@@ -1,0 +1,611 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1297903923848572928",
+          "name": "CES"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1724509618271838208",
+          "name": "CES 2024"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1861836747824328705",
+          "name": "CES 2025"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297903923848572928",
+          "name": "CES"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2134565078389473293",
+    "created_at": "2026-12-20T08:22:27.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T09:22:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134565078389473293"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mylifcc/status…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/mylifcc/status/2134250139745423792",
+          "start": 11,
+          "url": "https://t.co/jccNRMHQaH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134565078389473293",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134250139745423792",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "硅谷版AI算力机骗局 https://t.co/jccNRMHQaH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2133835682460344320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZzoP2YaIAA11w4.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1297903923848572928",
+              "name": "CES"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1724509618271838208",
+              "name": "CES 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1861836747824328705",
+              "name": "CES 2025"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297903923848572928",
+              "name": "CES"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2134565078389473293",
+        "created_at": "2026-12-20T08:22:27.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T09:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134565078389473293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mylifcc/status…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/mylifcc/status/2134250139745423792",
+              "start": 11,
+              "url": "https://t.co/jccNRMHQaH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134565078389473293",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134250139745423792",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "硅谷版AI算力机骗局 https://t.co/jccNRMHQaH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133835682460344320"
+          ]
+        },
+        "author_id": "1486017329662423044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1297903923848572928",
+              "name": "CES"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1724509618271838208",
+              "name": "CES 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1861836747824328705",
+              "name": "CES 2025"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297903923848572928",
+              "name": "CES"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2134250139745423792",
+        "created_at": "2026-12-19T11:31:00.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T12:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134250139745423792"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f5iLn70frt",
+              "end": 175,
+              "expanded_url": "https://x.com/mylifcc/status/2134250139745423792/photo/1",
+              "media_key": "3_2133835682460344320",
+              "start": 152,
+              "url": "https://t.co/f5iLn70frt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134250139745423792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133835682460344320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "前几年靠“比特币矿机废热烧洗澡水”讲故事的硬件创业公司 Superheat，眼看 2026 年加密货币价格跌去一半、挖矿回本越来越难，赶在 CES 2027 开幕前换了一条更时髦的赛道，端出了一台塞着双显卡的家用 AI 算力热水器原型机 Superheat I2C。\n\n机器底座的硬件堆料相当扎眼：50 加仑家用储水箱底下直接塞进两张 Nvidia RTX 4090、一颗 AMD Ryzen 9 9950X3D 处理器、128 GB 内存和 6․5 TB NVMe 固态硬盘，通过液冷回路把跑本地大模型与云端推理产生的热量导进水箱。但 Tom's Hardware 编辑 Jowi Morales 把它的订阅条款、热力学功率和二手硬件行情摆在一起算完，整本商业账到处都是窟窿：\n\n• 押金 4,000 美元、年租 9,588 美元却不归你：这台热水器压根不提供买断价。住户得先交 4,000 美元可退押金排队，之后每月付 799 美元月租（一年固定租金 9,588 美元，官方甚至没写明租满多少年机器产权归住户）。Superheat 画的回本饼是把你家水箱底下的两张 4090 挂上他们自营的云端算力撮合平台卖推理 Token，宣称“每月最高返 600 美元、10 年累计赚 7․2 万美元”，同时在小字条款里免责注明收益随算力行情波动、实际净成本可能更高，且只字未提整机 24 小时满载吃掉的家庭电费账单。\n\n• 满载热功率不到普通电热水器的五分之一，度假还没处排热：一台美国家用 50 加仑普通电阻式电热水器在 Home Depot 整机买断只要 549 美元（全年电费约 500 美元），即便是高效热泵热水器连机带装也不过 4,000 到 6,500 美元、每年电费约 250 美元。更尴尬的是物理功率——美国家用 240V 标准电热水器加热功率高达 4,500W，而两张 RTX 4090 额定满载功耗加起来才 900W，连正常家庭连续洗澡的热负荷零头都顶不住；反过来要是全家出门度假一周不用一滴热水、水箱早就烧到上限了，官方也没交代这 1,000 多瓦的持续算力废热往哪儿排。\n\n• 拿停产四年的老架构显卡赌 10 年算力回本：RTX 4090 是 2022 年发布、早已停产四年的老卡，目前 eBay 二手成交价单张仍在 3,000 美元以上，整台 I2C 的硬件物料成本轻松超过 1․2 万美元。一边是创业公司只收 4,000 美元押金就要把价值上万美元的紧俏硬件寄进陌生人家里，另一边是租户得指望两张四年前的老显卡在未来 10 年里 100% 满负荷卖出高价推理 Token 来贴补自家洗澡水。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2934,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "前几年靠“比特币矿机废热烧洗澡水”讲故事的硬件创业公司 Superheat，眼看 2026 年加密货币价格跌去一半、挖矿回本越来越难，赶在 CES 2027 开幕前换了一条更时髦的赛道，端出了一台塞着双显卡的家用 AI 算力热水器原型机 Superheat I2C。\n\n机器底座的硬件堆料相当扎眼：50 https://t.co/f5iLn70frt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2134565078389473293",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2530,
+          "following_count": 2905,
+          "like_count": 194577,
+          "listed_count": 8,
+          "media_count": 936,
+          "tweet_count": 15512
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-25T16:45:32.000Z",
+        "description": "每天用 AI 写代码的工程师\nClaude Code ｜ Codex深度用户  ｜Agentic engineering\n在这里分享 AI 工具实测和开发者工作流，持续构建中\nBuilding： https://t.co/QVkmp7mikq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "fibo.page",
+                "end": 121,
+                "expanded_url": "http://fibo.page",
+                "start": 98,
+                "url": "https://t.co/QVkmp7mikq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/majiayu000",
+                "end": 23,
+                "expanded_url": "https://github.com/majiayu000",
+                "start": 0,
+                "url": "https://t.co/ufi5xkagnA"
+              }
+            ]
+          }
+        },
+        "id": "1486017329662423044",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134564963574567036",
+        "name": "lifcc",
+        "pinned_tweet_id": "2053385535658533072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1486017329662423044/1778929715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034239213487681536/2gjQXlXx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22687,
+          "following_count": 375,
+          "like_count": 10652,
+          "listed_count": 165,
+          "media_count": 2201,
+          "tweet_count": 25717
+        },
+        "url": "https://t.co/ufi5xkagnA",
+        "username": "mylifcc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

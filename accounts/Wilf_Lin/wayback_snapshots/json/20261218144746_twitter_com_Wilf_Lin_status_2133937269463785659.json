@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2133710169330643299",
+    "created_at": "2026-12-18T14:47:46.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T15:47:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133937269463785659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "15481850",
+          "start": 0,
+          "username": "geerlingguy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133937269463785659",
+    "in_reply_to_user_id": "15481850",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133710169330643299",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@geerlingguy ？"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19581,
+        "height": 720,
+        "media_key": "13_2133709964061347840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133709964061347840/img/Kxnp9zNTKzY7qbjg.jpg",
+        "public_metrics": {
+          "view_count": 7934
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133709964061347840/vid/avc1/480x270/SSyCz_L2MBp-TNJz.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133709964061347840/vid/avc1/640x360/cFppfE9iERz5QHin.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133709964061347840/vid/avc1/1280x720/zuZEd7zHVnkN_Qta.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133709964061347840/pl/vu2tl_5UPF7CJHED.m3u8?v=e89"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2133710169330643299",
+        "created_at": "2026-12-18T14:47:46.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T15:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133937269463785659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "15481850",
+              "start": 0,
+              "username": "geerlingguy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133937269463785659",
+        "in_reply_to_user_id": "15481850",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133710169330643299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@geerlingguy ？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133709964061347840"
+          ]
+        },
+        "author_id": "15481850",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1237004504219828224",
+              "name": "Computer hardware"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1361692529083621376",
+              "name": "Raspberry Pi"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1361716950590623744",
+              "name": "Microcontrollers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2133710169330643299",
+        "created_at": "2026-12-17T23:45:21.000Z",
+        "display_text_range": [
+          0,
+          263
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T00:45:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133710169330643299"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I8j4NkfvH2",
+              "end": 287,
+              "expanded_url": "https://x.com/geerlingguy/status/2133710169330643299/video/1",
+              "media_key": "13_2133709964061347840",
+              "start": 264,
+              "url": "https://t.co/I8j4NkfvH2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133710169330643299",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2133709964061347840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 90,
+          "impression_count": 18456,
+          "like_count": 615,
+          "quote_count": 8,
+          "reply_count": 14,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "macOS 27.2 running bare metal on a Raspberry Pi 5 with an AMD RX 460 GPU in an eGPU dock (to Pi via Oculink -&gt; M.2 PCIe adapter) extending display via CPU framebuffer.\n\nNVMe over same bus gets 450+ MB/sec reads/writes. Could probably do Aquantia 10 GbE native! https://t.co/I8j4NkfvH2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2133937269463785659",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2527,
+          "following_count": 2893,
+          "like_count": 193266,
+          "listed_count": 8,
+          "media_count": 933,
+          "tweet_count": 15463
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-07-18T15:07:06.000Z",
+        "description": "Father, author, developer, maker. Sometimes called \"an inflammatory enigma\". #stl #ansible #k8s #raspberrypi #crohns #ostomy",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 81,
+                "start": 77,
+                "tag": "stl"
+              },
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "ansible"
+              },
+              {
+                "end": 95,
+                "start": 91,
+                "tag": "k8s"
+              },
+              {
+                "end": 108,
+                "start": 96,
+                "tag": "raspberrypi"
+              },
+              {
+                "end": 116,
+                "start": 109,
+                "tag": "crohns"
+              },
+              {
+                "end": 124,
+                "start": 117,
+                "tag": "ostomy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "jeffgeerling.com",
+                "end": 23,
+                "expanded_url": "https://www.jeffgeerling.com/",
+                "start": 0,
+                "url": "https://t.co/65d9Kx4DCt"
+              }
+            ]
+          }
+        },
+        "id": "15481850",
+        "is_identity_verified": false,
+        "location": "St. Louis, MO",
+        "most_recent_tweet_id": "2133774072060195181",
+        "name": "Jeff Geerling",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/15481850/1632763455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989562239666282498/5Uk_V_cG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99466,
+          "following_count": 4850,
+          "like_count": 18907,
+          "listed_count": 929,
+          "media_count": 5248,
+          "tweet_count": 61107
+        },
+        "url": "https://t.co/65d9Kx4DCt",
+        "username": "geerlingguy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

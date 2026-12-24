@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1554803647909097472",
+    "conversation_id": "2128002882716995889",
+    "created_at": "2026-12-03T04:22:15.000Z",
+    "display_text_range": [
+      23,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T05:22:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128344036838670339"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "178567792",
+          "start": 0,
+          "username": "mumblinglewis"
+        },
+        {
+          "end": 22,
+          "id": "116355740",
+          "start": 15,
+          "username": "9hills"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128344036838670339",
+    "in_reply_to_user_id": "178567792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128021795718779153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mumblinglewis @9hills 输出量很少的话，主要成本是prefill，这种情况下，你用标准模型还是decision模型，成本不会有什么差距，但是速度确实会有一点差距，大概差半秒。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1554803647909097472",
+        "conversation_id": "2128002882716995889",
+        "created_at": "2026-12-03T04:22:15.000Z",
+        "display_text_range": [
+          23,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:22:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128344036838670339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "178567792",
+              "start": 0,
+              "username": "mumblinglewis"
+            },
+            {
+              "end": 22,
+              "id": "116355740",
+              "start": 15,
+              "username": "9hills"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128344036838670339",
+        "in_reply_to_user_id": "178567792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128021795718779153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mumblinglewis @9hills 输出量很少的话，主要成本是prefill，这种情况下，你用标准模型还是decision模型，成本不会有什么差距，但是速度确实会有一点差距，大概差半秒。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "178567792",
+        "conversation_id": "2128002882716995889",
+        "created_at": "2026-12-02T07:01:47.000Z",
+        "display_text_range": [
+          8,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:01:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128021795718779153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "116355740",
+              "start": 0,
+              "username": "9hills"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128021795718779153",
+        "in_reply_to_user_id": "116355740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2503,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128002882716995889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@9hills 这是什么弱智设计……这个年代我以为用regex+decision类模型做审核已经是标准实践了,agy的大粪真是一坨又一坨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-03T12:17:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ML",
+              "full_name": "Mali",
+              "geo": {
+                "coordinates": [
+                  -2.0,
+                  18.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "朔望月 | 正在前往塔尔西斯 | 匿名问答:https://t.co/6GiurlFWNJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wilf_lin",
+                "end": 45,
+                "expanded_url": "https://ngl.link/wilf_lin",
+                "start": 22,
+                "url": "https://t.co/6GiurlFWNJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wilflin.com",
+                "end": 23,
+                "expanded_url": "http://wilflin.com",
+                "start": 0,
+                "url": "https://t.co/QOeJWTXmnh"
+              }
+            ]
+          }
+        },
+        "id": "1554803647909097472",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2128344036838670339",
+        "name": "Wilf Lin",
+        "pinned_tweet_id": "2044899213352288436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554803647909097472/1777252044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950723982019432448/PfUig6RV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2465,
+          "following_count": 2695,
+          "like_count": 181350,
+          "listed_count": 8,
+          "media_count": 893,
+          "tweet_count": 14879
+        },
+        "url": "https://t.co/QOeJWTXmnh",
+        "username": "Wilf_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-08-15T03:22:23.000Z",
+        "description": "I make stuff\nhttps://t.co/5nDaC0kk9x\nhttps://t.co/gudqWWMgur\nhttps://t.co/jQoopbFQf8\nhttps://t.co/BSdSIOWAxN",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Aalab.com",
+                "end": 36,
+                "expanded_url": "http://Aalab.com",
+                "start": 13,
+                "url": "https://t.co/5nDaC0kk9x"
+              },
+              {
+                "display_url": "behance.net/LewisOrton",
+                "end": 60,
+                "expanded_url": "http://behance.net/LewisOrton",
+                "start": 37,
+                "url": "https://t.co/gudqWWMgur"
+              },
+              {
+                "display_url": "vimeo.com/lewisorton/",
+                "end": 84,
+                "expanded_url": "http://vimeo.com/lewisorton/",
+                "start": 61,
+                "url": "https://t.co/jQoopbFQf8"
+              },
+              {
+                "display_url": "instagram.com/lewisorton/",
+                "end": 108,
+                "expanded_url": "http://instagram.com/lewisorton/",
+                "start": 85,
+                "url": "https://t.co/BSdSIOWAxN"
+              }
+            ]
+          }
+        },
+        "id": "178567792",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2128039123701387439",
+        "name": "Lewis",
+        "pinned_tweet_id": "26347434210",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/892090297361907713/tWIcNR2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1795,
+          "following_count": 684,
+          "like_count": 4332,
+          "listed_count": 23,
+          "media_count": 245,
+          "tweet_count": 2173
+        },
+        "url": "",
+        "username": "mumblinglewis",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-02-22T04:48:14.000Z",
+        "description": "喜欢一切美好的事物。目前聚焦在大模型领域。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ninehills.tech",
+                "end": 23,
+                "expanded_url": "https://ninehills.tech/",
+                "start": 0,
+                "url": "https://t.co/tSd6HULcAF"
+              }
+            ]
+          }
+        },
+        "id": "116355740",
+        "is_identity_verified": false,
+        "location": "北京, 中华人民共和国",
+        "most_recent_tweet_id": "2128314758055272700",
+        "name": "九原客",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1509120377816969223/qzJBlcuS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29103,
+          "following_count": 1185,
+          "like_count": 5203,
+          "listed_count": 504,
+          "media_count": 604,
+          "tweet_count": 6521
+        },
+        "url": "https://t.co/tSd6HULcAF",
+        "username": "9hills",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
